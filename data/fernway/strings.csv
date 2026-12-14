@@ -1,0 +1,531 @@
+id,excerpt,kind,source_url,surface,stage,captured_on,method,hash
+21156425809a,Assistant for teams,title,https://fernway.example/blog/assistant-for-teams,blog,other,2026-12-14,crawl,adca4c94f9ca8c52
+3bdd6aa02a7d,Fernway Assistant answers questions using your team's notes and files.,sentence,https://fernway.example/blog/assistant-for-teams,blog,other,2026-12-14,crawl,7d9a7469bb59a108
+d3e58ef40040,,sentence,https://fernway.example/blog/assistant-for-teams,blog,other,2026-12-14,crawl,43fb54f30f5946f3
+0cb863c35c38,"Assistant finds them for you, and shows where the answer came from.",sentence,https://fernway.example/blog/assistant-for-teams,blog,other,2026-12-14,crawl,981e3aa59743c750
+99e5a58e0795,"Assistant is available on every plan, and Fernway Team adds shared collections so your whole team can ask about the …",sentence,https://fernway.example/blog/assistant-for-teams,blog,other,2026-12-14,crawl,d14626f6948161a2
+dc990b008f0a,Folders are now Collections,title,https://fernway.example/blog/folders-are-now-collections,blog,other,2026-12-14,crawl,53933f1e3c08bedf
+839a9e8ddd89,"Starting today, Folders are called Collections.",sentence,https://fernway.example/blog/folders-are-now-collections,blog,other,2026-12-14,crawl,d0b7c856558fcaf2
+deb9b3a5a2b5,,sentence,https://fernway.example/blog/folders-are-now-collections,blog,other,2026-12-14,crawl,572208be8215e30b
+cff2e090c284,,sentence,https://fernway.example/blog/folders-are-now-collections,blog,other,2026-12-14,crawl,66ae2cbe4937a9d0
+a31225f5abba,,sentence,https://fernway.example/blog/folders-are-now-collections,blog,other,2026-12-14,crawl,24b9597195fa2f6d
+b699f3056985,Links to your Folders still work.,sentence,https://fernway.example/blog/folders-are-now-collections,blog,other,2026-12-14,crawl,7eb16f14c2c7c191
+943dc8d05a84,,title,https://fernway.example/blog/introducing-routines,blog,other,2026-12-14,crawl,7433dc3dd5061bee
+6c4eb979048e,Automations are now Routines.,sentence,https://fernway.example/blog/introducing-routines,blog,other,2026-12-14,crawl,7a49eaf4f2d15556
+fe1c4d64c587,"A Routine asks Assistant the same question on a schedule, so the answer is waiting when you need it.",sentence,https://fernway.example/blog/introducing-routines,blog,other,2026-12-14,crawl,c5d51897c9f17a21
+abfbc2c08dde,,sentence,https://fernway.example/blog/introducing-routines,blog,other,2026-12-14,crawl,3a6a8332ca09c5a2
+6de840d71033,Routines are available on all paid plans.,sentence,https://fernway.example/blog/introducing-routines,blog,other,2026-12-14,crawl,3559fe6af891b296
+8fa84220cdc1,,title,https://fernway.example/brand/voice,brand,other,2026-12-14,crawl,594dcd7e4d382ba8
+76ca0cfd5b0a,,sentence,https://fernway.example/brand/voice,brand,other,2026-12-14,crawl,d6042bb60146093a
+270295a9b62e,,heading,https://fernway.example/brand/voice,brand,other,2026-12-14,crawl,83b12c2216efb4fd
+4fc90c4ef7a4,,sentence,https://fernway.example/brand/voice,brand,other,2026-12-14,crawl,87f6d8dbfc30d09a
+32424fa96391,,sentence,https://fernway.example/brand/voice,brand,other,2026-12-14,crawl,36d1d5765d4703c4
+c09d081486c8,,heading,https://fernway.example/brand/voice,brand,other,2026-12-14,crawl,ac40ae1e8d41291c
+7f9f50855537,,sentence,https://fernway.example/brand/voice,brand,other,2026-12-14,crawl,9cbc76f6907bbd32
+6b465ecd8fa4,,heading,https://fernway.example/brand/voice,brand,other,2026-12-14,crawl,38f6b83e2dc175c7
+6be28633fec6,,sentence,https://fernway.example/brand/voice,brand,other,2026-12-14,crawl,170769ad57e58d5a
+0349897ccd31,,heading,https://fernway.example/brand/voice,brand,other,2026-12-14,crawl,784959c309d157a3
+c1845303291a,,sentence,https://fernway.example/brand/voice,brand,other,2026-12-14,crawl,17ca5abc3867c551
+630926c51ab4,,sentence,https://fernway.example/brand/voice,brand,other,2026-12-14,crawl,92553b7ad8b851d8
+f568c3e40066,,heading,https://fernway.example/brand/voice,brand,other,2026-12-14,crawl,9ffa865f2bc6e850
+6c8185795b9a,,sentence,https://fernway.example/brand/voice,brand,other,2026-12-14,crawl,8fcbbcea8b422d1a
+7d9329185f79,,heading,https://fernway.example/brand/voice,brand,other,2026-12-14,crawl,391e405152779acc
+0eef1e741e16,Fernway Assistant answers questions using your team's notes and files.,sentence,https://fernway.example/brand/voice,brand,other,2026-12-14,crawl,7d9a7469bb59a108
+7cf64690933d,,title,https://fernway.example/changelog/2026-01,changelog,other,2026-12-14,crawl,9971403ed5240624
+e25bbed14c04,Routines,heading,https://fernway.example/changelog/2026-01,changelog,other,2026-12-14,crawl,61b7bb44e2b47b7c
+6bf78c45a329,Automations are now Routines.,sentence,https://fernway.example/changelog/2026-01,changelog,other,2026-12-14,crawl,7a49eaf4f2d15556
+6051ae0a52e2,Your existing Automations moved over automatically.,sentence,https://fernway.example/changelog/2026-01,changelog,other,2026-12-14,crawl,6595e05a43d051bb
+5a48d5284d2d,,heading,https://fernway.example/changelog/2026-01,changelog,other,2026-12-14,crawl,9f646dfa24f16fec
+0fc44981e140,"Workspace admins can now disable Assistant, Deep Search and Routines for everyone.",sentence,https://fernway.example/changelog/2026-01,changelog,other,2026-12-14,crawl,ce2be1f874542353
+6d7443ce0440,,title,https://fernway.example/changelog/2026-03,changelog,other,2026-12-14,crawl,83418699d1b61fd0
+3e5ad9a1660d,Folders are now Collections,heading,https://fernway.example/changelog/2026-03,changelog,other,2026-12-14,crawl,53933f1e3c08bedf
+126350b6614a,Folders are now Collections.,sentence,https://fernway.example/changelog/2026-03,changelog,other,2026-12-14,crawl,48d877e2d2f33ae5
+b71e7690694e,,sentence,https://fernway.example/changelog/2026-03,changelog,other,2026-12-14,crawl,8d800bf2cc2a4a32
+aaf5023adabb,,heading,https://fernway.example/changelog/2026-03,changelog,other,2026-12-14,crawl,05842a6f572d798d
+64cb14c39bc0,,sentence,https://fernway.example/changelog/2026-03,changelog,other,2026-12-14,crawl,e49813d8bea2af2d
+dd889fe53aa1,,title,https://fernway.example/changelog/2026-11,changelog,other,2026-12-14,crawl,727552c05123dbed
+52e6e0653a92,Deep Search in the API,heading,https://fernway.example/changelog/2026-11,changelog,other,2026-12-14,crawl,9989d165c651e819
+7b05b72e2c5a,Deep Search is now available in the Assistant API.,sentence,https://fernway.example/changelog/2026-11,changelog,other,2026-12-14,crawl,01ac14c104e9d2a7
+f67829718f17,,sentence,https://fernway.example/changelog/2026-11,changelog,other,2026-12-14,crawl,44487ee060d40593
+d62c078468a4,,heading,https://fernway.example/changelog/2026-11,changelog,other,2026-12-14,crawl,1746828823800230
+b4b721f3dfb6,,sentence,https://fernway.example/changelog/2026-11,changelog,other,2026-12-14,crawl,39b0ccc471436f75
+a2dd445a4987,,title,https://fernway.example/changelog/index,changelog,other,2026-12-14,crawl,ead07c84baac57a9
+504209b74dbd,API keys,title,https://fernway.example/docs/api-keys,docs,settings,2026-12-14,crawl,98aae89721022769
+a5f5c1e5e718,Every request to the Fernway API needs an API key.,sentence,https://fernway.example/docs/api-keys,docs,settings,2026-12-14,crawl,614a70cdf40d3c88
+dbeb58bce4d4,,sentence,https://fernway.example/docs/api-keys,docs,settings,2026-12-14,crawl,f1e46f36294d0a58
+93e50156cbc2,,heading,https://fernway.example/docs/api-keys,docs,settings,2026-12-14,crawl,e5d1878e981e8c28
+0d0c9d14afdd,Open the Developer Console.,sentence,https://fernway.example/docs/api-keys,docs,settings,2026-12-14,crawl,91cc7612b2ebc84b
+f5958db5742e,Create API Key,button,https://fernway.example/docs/api-keys,docs,settings,2026-12-14,crawl,e133f431df938989
+ff2b3ca097c0,Click Create API Key.,sentence,https://fernway.example/docs/api-keys,docs,settings,2026-12-14,crawl,023c1ddd7aac1483
+e2ab7a700148,,sentence,https://fernway.example/docs/api-keys,docs,settings,2026-12-14,crawl,b09c95795841c2a4
+f6b5bac598df,,button,https://fernway.example/docs/api-keys,docs,settings,2026-12-14,crawl,4759498ac2a719c6
+f5338cf5c88c,Create an API key in the Developer Console.,sentence,https://fernway.example/docs/api-keys,docs,settings,2026-12-14,crawl,bf8e6e1e4c4d9a08
+77ed5ce07587,,sentence,https://fernway.example/docs/api-keys,docs,settings,2026-12-14,crawl,cb573d818a56bc5f
+821d2094bcd8,,heading,https://fernway.example/docs/api-keys,docs,settings,2026-12-14,crawl,31e33d65d86272e6
+a9a609741e81,,sentence,https://fernway.example/docs/api-keys,docs,settings,2026-12-14,crawl,366babc1126314ee
+64ebff080637,"Create a new key, update your app, then disable the old key.",sentence,https://fernway.example/docs/api-keys,docs,settings,2026-12-14,crawl,00ae7615b96693c4
+74c088ef6412,A disabled API Key stops working at once.,sentence,https://fernway.example/docs/api-keys,docs,settings,2026-12-14,crawl,e1dbc08a1118556b
+8a6ea6aa06f3,,sentence,https://fernway.example/docs/api-keys,docs,settings,2026-12-14,crawl,cf39ec75134f73a0
+93ffd1526b42,Master keys,heading,https://fernway.example/docs/api-keys,docs,settings,2026-12-14,crawl,0a3399fba9f5c415
+247dd212c0ef,Workspaces on Fernway Enterprise can create a master key that can manage other keys.,sentence,https://fernway.example/docs/api-keys,docs,settings,2026-12-14,crawl,a77f1ead2951057f
+f5295205f954,,sentence,https://fernway.example/docs/api-keys,docs,settings,2026-12-14,crawl,fcafc879677ba943
+c959f7fede71,,heading,https://fernway.example/docs/api-keys,docs,settings,2026-12-14,crawl,c16f44714ce3f786
+cb67d43fb458,"To accept requests only from your servers, add their addresses to the IP whitelist in the Developer Console.",sentence,https://fernway.example/docs/api-keys,docs,settings,2026-12-14,crawl,ad88644766b48eda
+275675610d6a,Assistant API,title,https://fernway.example/docs/assistant-api,docs,other,2026-12-14,crawl,885fb5c92a82b7e7
+cc5cecc17545,,sentence,https://fernway.example/docs/assistant-api,docs,other,2026-12-14,crawl,2ecc94e6245e943d
+d16cea583596,Fernway Assistant is an AI agent that searches your team's notes and files and answers your question.,sentence,https://fernway.example/docs/assistant-api,docs,other,2026-12-14,crawl,93d20c3a87443771
+ab1561fdd8ff,,heading,https://fernway.example/docs/assistant-api,docs,other,2026-12-14,crawl,74e492d5d0df0bab
+309efb0746fb,Create a new API key in the API Dashboard.,sentence,https://fernway.example/docs/assistant-api,docs,other,2026-12-14,crawl,7619637f8e027a80
+1d5287f30d76,,heading,https://fernway.example/docs/assistant-api,docs,other,2026-12-14,crawl,3a533d7ef80f45c6
+b8065ececff5,,sentence,https://fernway.example/docs/assistant-api,docs,other,2026-12-14,crawl,efc8cfb28c98ffa9
+3926da8465f7,,sentence,https://fernway.example/docs/assistant-api,docs,other,2026-12-14,crawl,641b52bdf10905fd
+6715a99900cf,"Use Deep Search for a longer, more thorough answer.",sentence,https://fernway.example/docs/assistant-api,docs,other,2026-12-14,crawl,fd57ae42186b21e5
+760a12271048,,sentence,https://fernway.example/docs/assistant-api,docs,other,2026-12-14,crawl,dfa87dd08e64282e
+4314a6d4b61a,Deep search,heading,https://fernway.example/docs/assistant-api,docs,other,2026-12-14,crawl,3b27b10605829602
+73cda2ddfaac,Set deep_search to true to turn on Deep search.,sentence,https://fernway.example/docs/assistant-api,docs,other,2026-12-14,crawl,7a4ced1895733a6d
+aadd17353c2a,,sentence,https://fernway.example/docs/assistant-api,docs,other,2026-12-14,crawl,4c042c4704c6336e
+937d6c7178ed,DeepSearch is available on Fernway Plus and above.,sentence,https://fernway.example/docs/assistant-api,docs,other,2026-12-14,crawl,28e91e551b99c3da
+a0dd874ab4a0,,heading,https://fernway.example/docs/assistant-api,docs,other,2026-12-14,crawl,1d432f58690c2b4a
+2cf82af163c6,,sentence,https://fernway.example/docs/assistant-api,docs,other,2026-12-14,crawl,25d8b3ab30f4040b
+21880d28e545,Each thread keeps its history for 30 days.,sentence,https://fernway.example/docs/assistant-api,docs,other,2026-12-14,crawl,268dc04088c60401
+03a5a284931f,,title,https://fernway.example/docs/authentication,docs,other,2026-12-14,crawl,66880d2d8216260d
+d49c57e5990f,,sentence,https://fernway.example/docs/authentication,docs,other,2026-12-14,crawl,4baebb8653290610
+2dc78fdc7206,Generate an API key in the Dev Portal.,sentence,https://fernway.example/docs/authentication,docs,other,2026-12-14,crawl,2f4224806ccebb19
+281d38bbc7f5,,sentence,https://fernway.example/docs/authentication,docs,other,2026-12-14,crawl,de622ea1ce04fc6c
+6860333de5f8,,heading,https://fernway.example/docs/authentication,docs,other,2026-12-14,crawl,60a3e8a437a1327b
+5020adf72c44,,sentence,https://fernway.example/docs/authentication,docs,other,2026-12-14,crawl,9bfbd33817924727
+9f5fdfb1d180,Use them for a quick sanity check before you go live.,sentence,https://fernway.example/docs/authentication,docs,other,2026-12-14,crawl,9ab49ef951839b01
+5e1a36eba60c,,heading,https://fernway.example/docs/authentication,docs,other,2026-12-14,crawl,3bc44ac28dcdb64e
+a46ce4b90bdd,,sentence,https://fernway.example/docs/authentication,docs,other,2026-12-14,crawl,00df1206f77972ed
+52097f79f440,,sentence,https://fernway.example/docs/authentication,docs,other,2026-12-14,crawl,0256da473911896f
+e42649f16e76,,title,https://fernway.example/docs/changelog,changelog,other,2026-12-14,crawl,eff36046149a138b
+0b842e6bfa4e,,heading,https://fernway.example/docs/changelog,changelog,other,2026-12-14,crawl,146a623ac4a80121
+6bc62e29ab1c,,sentence,https://fernway.example/docs/changelog,changelog,other,2026-12-14,crawl,a0c71a5b84d4a571
+6e04bf08abb4,,heading,https://fernway.example/docs/changelog,changelog,other,2026-12-14,crawl,e12f91207641dae2
+26e122b70747,,sentence,https://fernway.example/docs/changelog,changelog,other,2026-12-14,crawl,8880aef13e8e6b6c
+2d77d61660dc,,heading,https://fernway.example/docs/changelog,changelog,other,2026-12-14,crawl,df548305d3b630dc
+6550d0a6ad68,,sentence,https://fernway.example/docs/changelog,changelog,other,2026-12-14,crawl,48d877e2d2f33ae5
+2466d16f81ad,,sentence,https://fernway.example/docs/changelog,changelog,other,2026-12-14,crawl,a1cc7bfef5a878cd
+ff4ffc715c11,,heading,https://fernway.example/docs/changelog,changelog,other,2026-12-14,crawl,b94a975b4c4909c3
+09ef07ffeb9c,,sentence,https://fernway.example/docs/changelog,changelog,other,2026-12-14,crawl,f21aa408dafd3493
+7f1d8bd71dd8,,title,https://fernway.example/docs/collections-api,docs,other,2026-12-14,crawl,ad42c72713f180ae
+6e18812c0a22,,sentence,https://fernway.example/docs/collections-api,docs,other,2026-12-14,crawl,a8aa5ffb08d51c0b
+2fdc85c6fdbe,,sentence,https://fernway.example/docs/collections-api,docs,other,2026-12-14,crawl,9f18929a2e72cef3
+a8630220dbb1,Collections were called Folders until March 2026.,sentence,https://fernway.example/docs/collections-api,docs,other,2026-12-14,crawl,9dd49ddf38edaecd
+54578cad8b03,,sentence,https://fernway.example/docs/collections-api,docs,other,2026-12-14,crawl,cdb546e3f8df61d4
+675edb095ceb,,heading,https://fernway.example/docs/collections-api,docs,other,2026-12-14,crawl,a91673572d15309e
+c17a4160c3ae,,heading,https://fernway.example/docs/collections-api,docs,other,2026-12-14,crawl,172026b4e1e9ff5c
+627c1ba63395,,sentence,https://fernway.example/docs/collections-api,docs,other,2026-12-14,crawl,3735f57cd7824422
+6ed32e40b32f,,sentence,https://fernway.example/docs/collections-api,docs,other,2026-12-14,crawl,6eb21a38160015d3
+035c24bb95c2,,heading,https://fernway.example/docs/collections-api,docs,other,2026-12-14,crawl,75f04046642f2156
+0e874ddaa70d,"To move a note to another Folder, update its collection_id.",sentence,https://fernway.example/docs/collections-api,docs,other,2026-12-14,crawl,b9628c89f0fc35b5
+a251752fb285,,title,https://fernway.example/docs/cookbook/meeting-notes,docs,other,2026-12-14,crawl,990ce7df067c2a6e
+6a53f639668d,,sentence,https://fernway.example/docs/cookbook/meeting-notes,docs,other,2026-12-14,crawl,e7455902f5c704f3
+71b47ed5d4f9,,sentence,https://fernway.example/docs/cookbook/meeting-notes,docs,other,2026-12-14,crawl,5162310a07d0fb06
+f8f42d35ab5b,,sentence,https://fernway.example/docs/cookbook/meeting-notes,docs,other,2026-12-14,crawl,f9e9bf0ce551b63d
+7d191809d59d,,title,https://fernway.example/docs/errors,docs,error,2026-12-14,crawl,cb702378f31507ef
+a2ef26771839,,sentence,https://fernway.example/docs/errors,docs,error,2026-12-14,crawl,c6084b22ef44047e
+77958fd39a99,,sentence,https://fernway.example/docs/errors,docs,error,2026-12-14,crawl,c0a339fdcbf04b71
+32db27fcd062,File too large. Maximum size is 50MB.,error,https://fernway.example/docs/errors,docs,error,2026-12-14,crawl,3fad6470c58b45b5
+fceae745b454,,sentence,https://fernway.example/docs/errors,docs,error,2026-12-14,crawl,67a283b47618bf02
+4d8f53678a22,"The API key is missing, wrong or disabled.",sentence,https://fernway.example/docs/errors,docs,error,2026-12-14,crawl,d5dac37e0b4ad42f
+192b4fbd6bac,This feature is disabled for your workspace.,sentence,https://fernway.example/docs/errors,docs,error,2026-12-14,crawl,f06e4ebeafe4750d
+0eb02c8ad141,,sentence,https://fernway.example/docs/errors,docs,error,2026-12-14,crawl,94058f90a2873664
+726b2058326c,The file is larger than the 50 MB limit.,sentence,https://fernway.example/docs/errors,docs,error,2026-12-14,crawl,57ce930fbefdd3ef
+186798ff6c62,,sentence,https://fernway.example/docs/errors,docs,error,2026-12-14,crawl,7a0467b8257f796c
+818030f87e57,,sentence,https://fernway.example/docs/errors,docs,error,2026-12-14,crawl,7c43eb81c0806060
+b9bf8e438e53,403: feature disabled,heading,https://fernway.example/docs/errors,docs,error,2026-12-14,crawl,8b1480a452642f19
+5dd2b016bd58,Routines are disabled for this workspace. Contact your administrator.,error,https://fernway.example/docs/errors,docs,error,2026-12-14,crawl,e826e73c7bda7826
+5a858c2e1b08,Contact your workspace admin to enable Routines.,sentence,https://fernway.example/docs/errors,docs,error,2026-12-14,crawl,bcd8ff68582fdcec
+3df6903fe133,,heading,https://fernway.example/docs/errors,docs,error,2026-12-14,crawl,cf24f7530df070e9
+337cb81f4c59,,sentence,https://fernway.example/docs/errors,docs,error,2026-12-14,crawl,157c8b9e13083ac3
+a1d9548bda45,,sentence,https://fernway.example/docs/errors,docs,error,2026-12-14,crawl,b5e3d11c2d873d42
+daedeb967385,Killed requests,heading,https://fernway.example/docs/errors,docs,error,2026-12-14,crawl,822f54fb43137ac5
+a8b5cb27d831,A request that runs longer than 60 seconds is killed.,sentence,https://fernway.example/docs/errors,docs,error,2026-12-14,crawl,7d461257f1e6cecd
+a58872b7c3a2,,sentence,https://fernway.example/docs/errors,docs,error,2026-12-14,crawl,267c258c76253085
+a872ffc5a593,,title,https://fernway.example/docs/integrations/slack-bot,docs,other,2026-12-14,crawl,fd4e0738802da353
+f5b81187a647,,sentence,https://fernway.example/docs/integrations/slack-bot,docs,other,2026-12-14,crawl,d7b9517ace29fdc9
+0e4c6dddd192,Create an API key in the Developer Console.,sentence,https://fernway.example/docs/integrations/slack-bot,docs,other,2026-12-14,crawl,bf8e6e1e4c4d9a08
+4921f799ea32,,heading,https://fernway.example/docs/integrations/slack-bot,docs,other,2026-12-14,crawl,e52f21ddd1296932
+4dddedaf6a21,,sentence,https://fernway.example/docs/integrations/slack-bot,docs,other,2026-12-14,crawl,68db067941096fc2
+3992094a6c3e,,sentence,https://fernway.example/docs/integrations/slack-bot,docs,other,2026-12-14,crawl,4c0a47e9ce2c3c88
+393549312447,,sentence,https://fernway.example/docs/integrations/slack-bot,docs,other,2026-12-14,crawl,e822e367c27659a8
+6b10fd8bee00,,heading,https://fernway.example/docs/integrations/slack-bot,docs,other,2026-12-14,crawl,886b1aa9a0bf2bbd
+f1bc11af43dc,"If Assistant returns a 403 error, Routines or Assistant are disabled for the workspace.",sentence,https://fernway.example/docs/integrations/slack-bot,docs,other,2026-12-14,crawl,062efab088e12021
+172f676ba109,,sentence,https://fernway.example/docs/integrations/slack-bot,docs,other,2026-12-14,crawl,a0e033d7b8cb6743
+2d54fffdd96c,,title,https://fernway.example/docs/migrate-from-folders-api,docs,other,2026-12-14,crawl,1683ea153be4247b
+438e6f838b94,,sentence,https://fernway.example/docs/migrate-from-folders-api,docs,other,2026-12-14,crawl,48d877e2d2f33ae5
+fc55a6e94ffd,,sentence,https://fernway.example/docs/migrate-from-folders-api,docs,other,2026-12-14,crawl,d8399d60e107e994
+99f82387d9ad,,heading,https://fernway.example/docs/migrate-from-folders-api,docs,other,2026-12-14,crawl,1bcbf1dcad4ffe49
+f6cdbccacbf9,,sentence,https://fernway.example/docs/migrate-from-folders-api,docs,other,2026-12-14,crawl,75741a8368a14f09
+1c789ca04a3f,,heading,https://fernway.example/docs/migrate-from-folders-api,docs,other,2026-12-14,crawl,1a4a097859f8659d
+73a1f48a8157,,sentence,https://fernway.example/docs/migrate-from-folders-api,docs,other,2026-12-14,crawl,27bcb7072c4aff2a
+9dce78b1b17f,,title,https://fernway.example/docs/quickstart,docs,first-use,2026-12-14,crawl,d3b2aefa7524f88c
+130207d96d4c,,sentence,https://fernway.example/docs/quickstart,docs,first-use,2026-12-14,crawl,735af4aeea67e46e
+3f722df08e1a,,heading,https://fernway.example/docs/quickstart,docs,first-use,2026-12-14,crawl,74e492d5d0df0bab
+02f54b083aea,,sentence,https://fernway.example/docs/quickstart,docs,first-use,2026-12-14,crawl,d781316bb34c1c7a
+b458180683e9,"The API is available on all paid plans, and the Free plan includes 100 requests a day.",sentence,https://fernway.example/docs/quickstart,docs,first-use,2026-12-14,crawl,56336f762560b21c
+817ed1c9d37c,,heading,https://fernway.example/docs/quickstart,docs,first-use,2026-12-14,crawl,97ca08c36526d457
+79e2966d556d,Create an API key in the Developer Console.,sentence,https://fernway.example/docs/quickstart,docs,first-use,2026-12-14,crawl,bf8e6e1e4c4d9a08
+c47b99ebb025,,sentence,https://fernway.example/docs/quickstart,docs,first-use,2026-12-14,crawl,674eadf12b94133d
+df484637563f,,sentence,https://fernway.example/docs/quickstart,docs,first-use,2026-12-14,crawl,f770f446e7088a9e
+286b290054ab,,heading,https://fernway.example/docs/quickstart,docs,first-use,2026-12-14,crawl,0c9d836ac51ddf50
+bef397455299,,sentence,https://fernway.example/docs/quickstart,docs,first-use,2026-12-14,crawl,804fdd5671c97139
+aa375e1bf812,,sentence,https://fernway.example/docs/quickstart,docs,first-use,2026-12-14,crawl,251b83c22fdfef11
+a9a7dbcc14df,,sentence,https://fernway.example/docs/quickstart,docs,first-use,2026-12-14,crawl,269c660978696485
+30746da781a0,,heading,https://fernway.example/docs/quickstart,docs,first-use,2026-12-14,crawl,dd00d3d3e9f73d27
+c2ebff4b68a6,,sentence,https://fernway.example/docs/quickstart,docs,first-use,2026-12-14,crawl,8329a1600f418c7a
+db8809f86e8f,,sentence,https://fernway.example/docs/quickstart,docs,first-use,2026-12-14,crawl,a6df4b2ad66c9d32
+3f255b80790a,Simply leverage the SDKs to get started even faster.,sentence,https://fernway.example/docs/quickstart,docs,first-use,2026-12-14,crawl,5ad7cce7728c8dc9
+b3d6bc95674c,,title,https://fernway.example/docs/rate-limits,docs,upgrade,2026-12-14,crawl,6ed021f7e822e17d
+51ca782039cf,,sentence,https://fernway.example/docs/rate-limits,docs,upgrade,2026-12-14,crawl,b9e3097f96eea9e5
+5c299c4d8aaf,,sentence,https://fernway.example/docs/rate-limits,docs,upgrade,2026-12-14,crawl,e32322a243757cd6
+b1ff786b325d,,sentence,https://fernway.example/docs/rate-limits,docs,upgrade,2026-12-14,crawl,514ea47a6d28c5b0
+58ff12b734a0,The Basic plan has the same limits as the Free plan.,sentence,https://fernway.example/docs/rate-limits,docs,upgrade,2026-12-14,crawl,22d2c88d335b9916
+3606c9fed12a,,sentence,https://fernway.example/docs/rate-limits,docs,upgrade,2026-12-14,crawl,45b9ae804bbadb8a
+152cf10a3a74,Our robust retry logic in the SDKs waits and tries again for you.,sentence,https://fernway.example/docs/rate-limits,docs,upgrade,2026-12-14,crawl,f32c7644a303547d
+929966d5df3f,"To see your usage, open the API Dashboard.",sentence,https://fernway.example/docs/rate-limits,docs,upgrade,2026-12-14,crawl,67f7676077ce0515
+87f22c539bb6,,title,https://fernway.example/docs/routines-api,docs,other,2026-12-14,crawl,bc95a59183479edd
+955062ae2ab9,,sentence,https://fernway.example/docs/routines-api,docs,other,2026-12-14,crawl,867088199b728a62
+ff70b385fa93,Routines were called Automations.,sentence,https://fernway.example/docs/routines-api,docs,other,2026-12-14,crawl,66d0a42edb62eea5
+a5d8aa267cd2,Existing Automations moved to Routines automatically.,sentence,https://fernway.example/docs/routines-api,docs,other,2026-12-14,crawl,af5a73115e3b02ba
+588ad5c8c134,,heading,https://fernway.example/docs/routines-api,docs,other,2026-12-14,crawl,8fcd077d4257d528
+e0258624a6ab,,sentence,https://fernway.example/docs/routines-api,docs,other,2026-12-14,crawl,356525399a97815a
+4502cbda3b18,,sentence,https://fernway.example/docs/routines-api,docs,other,2026-12-14,crawl,a9056b2353545fc2
+05b852c4378e,,sentence,https://fernway.example/docs/routines-api,docs,other,2026-12-14,crawl,cbd31977ecb38c64
+b35a10e8f6f2,,sentence,https://fernway.example/docs/routines-api,docs,other,2026-12-14,crawl,93ac0ebabb9d8424
+b9015c8c22af,,heading,https://fernway.example/docs/routines-api,docs,other,2026-12-14,crawl,8869bb3d1a64ebf9
+ca5042cc2c14,"To kill a routine, delete it.",sentence,https://fernway.example/docs/routines-api,docs,other,2026-12-14,crawl,65f6b36a0fea72d1
+4d1d45827543,,sentence,https://fernway.example/docs/routines-api,docs,other,2026-12-14,crawl,520a5302bde857e5
+c94d8b566bd9,Routines must be enabled by your workspace admin.,sentence,https://fernway.example/docs/routines-api,docs,other,2026-12-14,crawl,903946024b2f22ad
+1017c312b6ec,,title,https://fernway.example/docs/sdk-python,docs,other,2026-12-14,crawl,bc23eff0f817e53b
+42c3a662d0de,,sentence,https://fernway.example/docs/sdk-python,docs,other,2026-12-14,crawl,ea1e15cc9ae7b21e
+6cebe616b6cb,,sentence,https://fernway.example/docs/sdk-python,docs,other,2026-12-14,crawl,d9dd9e0ebb0710fd
+73cbd2ad9e62,,sentence,https://fernway.example/docs/sdk-python,docs,other,2026-12-14,crawl,17a38b4abc723b5d
+31d69c2a3dbe,,sentence,https://fernway.example/docs/sdk-python,docs,other,2026-12-14,crawl,6b4b426260dc84d5
+0a5a82d2cf17,,title,https://fernway.example/docs/sdk-typescript,docs,other,2026-12-14,crawl,40e053213503776c
+fd6ee491e4e3,,sentence,https://fernway.example/docs/sdk-typescript,docs,other,2026-12-14,crawl,e8fb472fe69626e2
+bfb8ba079184,Create an API key in the Dev Portal and set it as FERNWAY_API_KEY.,sentence,https://fernway.example/docs/sdk-typescript,docs,other,2026-12-14,crawl,34ea7c49f3d39668
+e7591151bb38,,sentence,https://fernway.example/docs/sdk-typescript,docs,other,2026-12-14,crawl,8ec89c7538953b44
+9cc4cf3cf847,Leveraging the SDK gives you comprehensive type safety.,sentence,https://fernway.example/docs/sdk-typescript,docs,other,2026-12-14,crawl,b81b5e17179a2744
+a924821332e6,,title,https://fernway.example/docs/webhooks,docs,other,2026-12-14,crawl,45808d75bf8911fa
+ff3b4713ebe3,,sentence,https://fernway.example/docs/webhooks,docs,other,2026-12-14,crawl,20deeed693a4f472
+368ab99ad3e5,"Create an API key in the Dev Portal, then add your webhook URL under Webhooks.",sentence,https://fernway.example/docs/webhooks,docs,other,2026-12-14,crawl,9caf23955f388f07
+0f27112f7221,,heading,https://fernway.example/docs/webhooks,docs,other,2026-12-14,crawl,8d14f6e72de8f18a
+03b023cb23e6,,sentence,https://fernway.example/docs/webhooks,docs,other,2026-12-14,crawl,b6ef12ebc674d38b
+c2e0d984ae7e,,sentence,https://fernway.example/docs/webhooks,docs,other,2026-12-14,crawl,e5242605b0497613
+45f561e8791c,,sentence,https://fernway.example/docs/webhooks,docs,other,2026-12-14,crawl,4be301f1578ea748
+cc22a89aa580,,sentence,https://fernway.example/docs/webhooks,docs,other,2026-12-14,crawl,e6e784147607dd42
+302c576b2ce2,,heading,https://fernway.example/docs/webhooks,docs,other,2026-12-14,crawl,9476e2406aff790e
+63dd1eb07a98,,sentence,https://fernway.example/docs/webhooks,docs,other,2026-12-14,crawl,4d1e5d9e0207f67c
+ef663df73491,,sentence,https://fernway.example/docs/webhooks,docs,other,2026-12-14,crawl,adb9e521abd4db73
+f19a68ecd25e,Our webhooks deliver events seamlessly to any HTTPS endpoint.,sentence,https://fernway.example/docs/webhooks,docs,other,2026-12-14,crawl,07626a23f7997fac
+2b275b0ea0d3,Cancel your subscription,title,https://fernway.example/help/cancel-subscription,help,other,2026-12-14,crawl,6b2cae59315c8dec
+4686adc60e99,You can cancel at any time.,sentence,https://fernway.example/help/cancel-subscription,help,other,2026-12-14,crawl,78a68ffb47239818
+83ab61797eea,,sentence,https://fernway.example/help/cancel-subscription,help,other,2026-12-14,crawl,dc20a111454cc3d1
+24c58bc0b858,Cancel,heading,https://fernway.example/help/cancel-subscription,help,other,2026-12-14,crawl,19766ed6ccb2f4a3
+503273bb9c22,,nav,https://fernway.example/help/cancel-subscription,help,other,2026-12-14,crawl,74a883a037bc227f
+91a8db2f8c3e,,sentence,https://fernway.example/help/cancel-subscription,help,other,2026-12-14,crawl,3f6782f4e10aacf9
+922e6b0554a9,Cancel subscription,button,https://fernway.example/help/cancel-subscription,help,other,2026-12-14,crawl,3f85967f7f8aa24f
+e6cf5137d714,Click Cancel subscription.,sentence,https://fernway.example/help/cancel-subscription,help,other,2026-12-14,crawl,3dacd0e8fa3ce9bf
+036d2c755b1c,,heading,https://fernway.example/help/cancel-subscription,help,other,2026-12-14,crawl,8f9b77e6e0b4eeba
+8216e3d20ba4,"When your subscription ends, your account moves to the Free plan.",sentence,https://fernway.example/help/cancel-subscription,help,other,2026-12-14,crawl,b46c38070326ac0f
+6131fe554b47,"After your subscription ends, your workspace is downgraded to the Basic plan and any Routines over the free limit are …",sentence,https://fernway.example/help/cancel-subscription,help,other,2026-12-14,crawl,487d1eead5e9c810
+e7c47c9d76b6,,title,https://fernway.example/help/collections,help,other,2026-12-14,crawl,9f9feade761d22f3
+3c2d2046f6ac,,sentence,https://fernway.example/help/collections,help,other,2026-12-14,crawl,a8aa5ffb08d51c0b
+3b24300a65c4,Collections were called Folders before March 2026.,sentence,https://fernway.example/help/collections,help,other,2026-12-14,crawl,710965849076b615
+18c355834768,,heading,https://fernway.example/help/collections,help,other,2026-12-14,crawl,172026b4e1e9ff5c
+3bc102501dd5,,button,https://fernway.example/help/collections,help,other,2026-12-14,crawl,cefd66fedb8ddd87
+5bde9696899d,,sentence,https://fernway.example/help/collections,help,other,2026-12-14,crawl,c4e2bb95e39f018f
+a1e87279af4c,,heading,https://fernway.example/help/collections,help,other,2026-12-14,crawl,2d63e896b612f7c5
+3ad4b2949307,,sentence,https://fernway.example/help/collections,help,other,2026-12-14,crawl,6eb21a38160015d3
+f2b7b9bf4cfc,,sentence,https://fernway.example/help/collections,help,other,2026-12-14,crawl,1883ec72d5b207d5
+1d1a0bed4979,,heading,https://fernway.example/help/collections,help,other,2026-12-14,crawl,bba732a9ed714b72
+28abfa51cfcf,,sentence,https://fernway.example/help/collections,help,other,2026-12-14,crawl,b2fd31908d68e982
+696952d3a305,Move notes between Folders,heading,https://fernway.example/help/collections,help,other,2026-12-14,crawl,3f05daa31ea9f513
+d948ee2cd5f5,,sentence,https://fernway.example/help/collections,help,other,2026-12-14,crawl,5ecbaab49c3be091
+44257040ef9a,,title,https://fernway.example/help/connect-github,help,other,2026-12-14,crawl,710b6695803e3751
+e33baf4fc92b,,sentence,https://fernway.example/help/connect-github,help,other,2026-12-14,crawl,1ae54ad04de08b7d
+c5abe29f3264,,heading,https://fernway.example/help/connect-github,help,other,2026-12-14,crawl,00ff22485ed6a6d6
+d500e676c913,,nav,https://fernway.example/help/connect-github,help,other,2026-12-14,crawl,74a883a037bc227f
+c33f65d4f064,"Open Settings, then Connectors.",sentence,https://fernway.example/help/connect-github,help,other,2026-12-14,crawl,12f727126fc6b879
+04283c148747,,button,https://fernway.example/help/connect-github,help,other,2026-12-14,crawl,f911e414cf6bdfc5
+c1eed31503fc,,sentence,https://fernway.example/help/connect-github,help,other,2026-12-14,crawl,40767387401606b1
+17706c246a2d,,sentence,https://fernway.example/help/connect-github,help,other,2026-12-14,crawl,98cf2e61e9b831b6
+947f74ed045a,,sentence,https://fernway.example/help/connect-github,help,other,2026-12-14,crawl,3bf124f04fb579fd
+1fc82161f5ee,,heading,https://fernway.example/help/connect-github,help,other,2026-12-14,crawl,82d9af69e1a18656
+40aa078d6a3a,"Available on Plus, Team and Enterprise plans.",sentence,https://fernway.example/help/connect-github,help,other,2026-12-14,crawl,bb20aa97cc47318f
+6448b3c74a86,,heading,https://fernway.example/help/connect-github,help,other,2026-12-14,crawl,ee5ef73aae180f3e
+f23314eef74f,We never train AI models on your workspace data.,sentence,https://fernway.example/help/connect-github,help,other,2026-12-14,crawl,c77f0e189bd426e2
+7cd010f81835,,heading,https://fernway.example/help/connect-github,help,other,2026-12-14,crawl,da3f72ef1d40b9c0
+a54775209d13,Ask your org admin to turn on Connectors.,sentence,https://fernway.example/help/connect-github,help,other,2026-12-14,crawl,1b52faba64c7fbb4
+03c859a0bd09,,title,https://fernway.example/help/connect-google-drive,help,other,2026-12-14,crawl,fcdc5c247f16c931
+4d211aae6fbb,,sentence,https://fernway.example/help/connect-google-drive,help,other,2026-12-14,crawl,56cbdddf1d1f9d6a
+5b4b8ca6fbf3,,heading,https://fernway.example/help/connect-google-drive,help,other,2026-12-14,crawl,00ff22485ed6a6d6
+574dad5c96b1,,nav,https://fernway.example/help/connect-google-drive,help,other,2026-12-14,crawl,74a883a037bc227f
+bd513d00524e,"Open Settings, then Connectors.",sentence,https://fernway.example/help/connect-google-drive,help,other,2026-12-14,crawl,12f727126fc6b879
+2e701e2ab7c6,,button,https://fernway.example/help/connect-google-drive,help,other,2026-12-14,crawl,915ef4bad59a1329
+176a2a649325,,sentence,https://fernway.example/help/connect-google-drive,help,other,2026-12-14,crawl,bce427846fa9ad1a
+834a844b0db8,,sentence,https://fernway.example/help/connect-google-drive,help,other,2026-12-14,crawl,f1361740d1c750a2
+9e053068e36a,,heading,https://fernway.example/help/connect-google-drive,help,other,2026-12-14,crawl,82d9af69e1a18656
+057dfb0a7604,Available on all paid plans.,sentence,https://fernway.example/help/connect-google-drive,help,other,2026-12-14,crawl,7b82ecebad934a4c
+3fc473693ac4,,heading,https://fernway.example/help/connect-google-drive,help,other,2026-12-14,crawl,ee5ef73aae180f3e
+c943bcacc2e2,,sentence,https://fernway.example/help/connect-google-drive,help,other,2026-12-14,crawl,30f5dd6af41f16ef
+039bac55aadf,,heading,https://fernway.example/help/connect-google-drive,help,other,2026-12-14,crawl,da3f72ef1d40b9c0
+f9953c725d6f,"If you can't connect Google Drive, ask your workspace admin to turn on Connectors.",sentence,https://fernway.example/help/connect-google-drive,help,other,2026-12-14,crawl,fd6017dfa9f3c63b
+9caa304a9d2a,,title,https://fernway.example/help/connect-microsoft-teams,help,other,2026-12-14,crawl,d507ff9d6ae228b0
+ddac8a481796,,sentence,https://fernway.example/help/connect-microsoft-teams,help,other,2026-12-14,crawl,c259c53c12cd745b
+dbca55b401e4,,heading,https://fernway.example/help/connect-microsoft-teams,help,other,2026-12-14,crawl,00ff22485ed6a6d6
+38ab1b00b80a,,nav,https://fernway.example/help/connect-microsoft-teams,help,other,2026-12-14,crawl,74a883a037bc227f
+6c24b3e599fb,"Open Settings, then Integrations.",sentence,https://fernway.example/help/connect-microsoft-teams,help,other,2026-12-14,crawl,9474e66764eb636e
+342c0cddda92,,button,https://fernway.example/help/connect-microsoft-teams,help,other,2026-12-14,crawl,a7b52b269a23c025
+5270337d96ae,,sentence,https://fernway.example/help/connect-microsoft-teams,help,other,2026-12-14,crawl,3de803501b15fa4b
+cfdb72e3ae7e,,heading,https://fernway.example/help/connect-microsoft-teams,help,other,2026-12-14,crawl,82d9af69e1a18656
+db792931929f,,sentence,https://fernway.example/help/connect-microsoft-teams,help,other,2026-12-14,crawl,7b82ecebad934a4c
+a20b7bfe8548,,heading,https://fernway.example/help/connect-microsoft-teams,help,other,2026-12-14,crawl,ee5ef73aae180f3e
+682a650b9417,Fernway does not use your data to train its models.,sentence,https://fernway.example/help/connect-microsoft-teams,help,other,2026-12-14,crawl,9bb8883e2dd32028
+a595dfc68ee8,,heading,https://fernway.example/help/connect-microsoft-teams,help,other,2026-12-14,crawl,da3f72ef1d40b9c0
+39b00c12d567,Ask your workspace administrator to enable Connectors.,sentence,https://fernway.example/help/connect-microsoft-teams,help,other,2026-12-14,crawl,c40d5bde02203804
+ab4a21525a7c,,title,https://fernway.example/help/connect-slack,help,other,2026-12-14,crawl,e443bac99507dcab
+4ab4d340df1a,,sentence,https://fernway.example/help/connect-slack,help,other,2026-12-14,crawl,af3fea0e6ecace2c
+a721c68534c5,,heading,https://fernway.example/help/connect-slack,help,other,2026-12-14,crawl,00ff22485ed6a6d6
+4c4e18ed5c41,,nav,https://fernway.example/help/connect-slack,help,other,2026-12-14,crawl,74a883a037bc227f
+6c7fe77ff15d,,sentence,https://fernway.example/help/connect-slack,help,other,2026-12-14,crawl,12f727126fc6b879
+0271448de323,,button,https://fernway.example/help/connect-slack,help,other,2026-12-14,crawl,b27fb38ba323745c
+f45d59712644,,sentence,https://fernway.example/help/connect-slack,help,other,2026-12-14,crawl,211881bb8a319fe6
+03efa48e19e9,,sentence,https://fernway.example/help/connect-slack,help,other,2026-12-14,crawl,f7a6820e8a274f14
+0bcbaf26dc14,,heading,https://fernway.example/help/connect-slack,help,other,2026-12-14,crawl,9ef6f740f4dd0e44
+56c9ebe7dab8,,sentence,https://fernway.example/help/connect-slack,help,other,2026-12-14,crawl,4cd2f6414552054c
+7b73c40f0fb6,,sentence,https://fernway.example/help/connect-slack,help,other,2026-12-14,crawl,70a617f9ad5414f1
+c5ced25369d4,,heading,https://fernway.example/help/connect-slack,help,other,2026-12-14,crawl,82d9af69e1a18656
+c1e788f7aaf2,"Available on Fernway Plus, Fernway Team and Fernway Enterprise.",sentence,https://fernway.example/help/connect-slack,help,other,2026-12-14,crawl,826a665a460e73d3
+10c87da90f22,,heading,https://fernway.example/help/connect-slack,help,other,2026-12-14,crawl,ee5ef73aae180f3e
+f04ebe69c193,Your data is never used to train AI models.,sentence,https://fernway.example/help/connect-slack,help,other,2026-12-14,crawl,45247695f79348a4
+82a925bee629,,heading,https://fernway.example/help/connect-slack,help,other,2026-12-14,crawl,da3f72ef1d40b9c0
+7371a1a3dc51,Slack is disabled by your workspace admin.,sentence,https://fernway.example/help/connect-slack,help,other,2026-12-14,crawl,8fc43e3e151a9eab
+2b0e2876e07c,Contact your workspace admin to enable Connectors.,sentence,https://fernway.example/help/connect-slack,help,other,2026-12-14,crawl,68edc551d30fd8b3
+d202432c47cf,,title,https://fernway.example/help/data-privacy,help,other,2026-12-14,crawl,284d5eb29ac1d28a
+4d29a3fe2fa2,Fernway never uses your workspace's data to train AI models.,sentence,https://fernway.example/help/data-privacy,help,other,2026-12-14,crawl,30f5dd6af41f16ef
+07c132320ee2,,heading,https://fernway.example/help/data-privacy,help,other,2026-12-14,crawl,aaea5391699ac9c7
+b8281f14977d,,sentence,https://fernway.example/help/data-privacy,help,other,2026-12-14,crawl,2f2cd1229cc5bc84
+5173af04d63d,,heading,https://fernway.example/help/data-privacy,help,other,2026-12-14,crawl,763c6688dba65993
+0f4078659909,,sentence,https://fernway.example/help/data-privacy,help,other,2026-12-14,crawl,02a312080f1fc211
+debb603732c0,,heading,https://fernway.example/help/data-privacy,help,other,2026-12-14,crawl,173da0b24ea04e8f
+fb9440414d4a,,sentence,https://fernway.example/help/data-privacy,help,other,2026-12-14,crawl,96a8f23667bd7e04
+1602be78e047,,sentence,https://fernway.example/help/data-privacy,help,other,2026-12-14,crawl,c8e8cc0a18a6ad3c
+1c0e7ee1daf1,Our comprehensive privacy program,heading,https://fernway.example/help/data-privacy,help,other,2026-12-14,crawl,0d65bc4899c93e24
+5f25cd03c347,"We take a robust approach to privacy, with regular audits.",sentence,https://fernway.example/help/data-privacy,help,other,2026-12-14,crawl,4e2012cfdfc16a95
+de52258ccba0,,title,https://fernway.example/help/deep-search,help,other,2026-12-14,crawl,b13025bdfca3b3b4
+1b700b00becb,,sentence,https://fernway.example/help/deep-search,help,other,2026-12-14,crawl,55c40cc4bc9ab644
+fe3aa51207b1,,sentence,https://fernway.example/help/deep-search,help,other,2026-12-14,crawl,ca56692b8585793f
+8cc8c5514b04,,heading,https://fernway.example/help/deep-search,help,other,2026-12-14,crawl,2b5c0e6203c2590c
+7448c25f38fc,,button,https://fernway.example/help/deep-search,help,other,2026-12-14,crawl,b13025bdfca3b3b4
+211fb5811578,,sentence,https://fernway.example/help/deep-search,help,other,2026-12-14,crawl,07fb98ebb4e3103e
+10dcebf13f08,,heading,https://fernway.example/help/deep-search,help,other,2026-12-14,crawl,c75114d6f6035609
+77adedf9e2fb,A deep search takes up to a minute.,sentence,https://fernway.example/help/deep-search,help,other,2026-12-14,crawl,891cea8b67b8fb23
+c064e204428e,,sentence,https://fernway.example/help/deep-search,help,other,2026-12-14,crawl,bea2d6f19e09a925
+01d0055a1a8a,,heading,https://fernway.example/help/deep-search,help,other,2026-12-14,crawl,dffb64dc70011ecf
+93a92a4d5351,"Deep-Search is available on Fernway Plus, Fernway Team and Fernway Enterprise.",sentence,https://fernway.example/help/deep-search,help,other,2026-12-14,crawl,f5df4eb6f2aaf195
+557d0d0ca144,The Free plan includes three Deep Searches a day.,sentence,https://fernway.example/help/deep-search,help,other,2026-12-14,crawl,5bf26bd52787a1b7
+16394153f37f,"If Deep Search is disabled, ask your org admin to turn on Deep Search.",sentence,https://fernway.example/help/deep-search,help,other,2026-12-14,crawl,99978f3ec014dc7e
+b19928f74877,,title,https://fernway.example/help/desktop-app,help,other,2026-12-14,crawl,7102842054a4a55b
+b9560079e2d7,,sentence,https://fernway.example/help/desktop-app,help,other,2026-12-14,crawl,9d7548d6dd39b6d6
+69e1d88478c9,,heading,https://fernway.example/help/desktop-app,help,other,2026-12-14,crawl,e023a4a8796be1ef
+415964fa346c,,sentence,https://fernway.example/help/desktop-app,help,other,2026-12-14,crawl,51aed20bdca761aa
+bf7b975c9c2d,,heading,https://fernway.example/help/desktop-app,help,other,2026-12-14,crawl,314f334a169b089b
+378fcd173e0d,,sentence,https://fernway.example/help/desktop-app,help,other,2026-12-14,crawl,cda2260ef40a639b
+256782a993de,,sentence,https://fernway.example/help/desktop-app,help,other,2026-12-14,crawl,4191ff1aed785475
+5d158702cae2,,heading,https://fernway.example/help/desktop-app,help,other,2026-12-14,crawl,f7efa7bc1fc535ab
+b5ffe9ed3fb8,,sentence,https://fernway.example/help/desktop-app,help,other,2026-12-14,crawl,5e8350f6475583c0
+f03a44d98af5,,title,https://fernway.example/help/file-uploads,help,other,2026-12-14,crawl,c5811bf7c6311eec
+45fff090be1e,,sentence,https://fernway.example/help/file-uploads,help,other,2026-12-14,crawl,5b58c6edfb10406e
+e3d5b6e1e72c,,heading,https://fernway.example/help/file-uploads,help,other,2026-12-14,crawl,e44f3a85acf5fb04
+ecae12e543d9,,button,https://fernway.example/help/file-uploads,help,other,2026-12-14,crawl,865e89de78d94c74
+17b89826357d,,sentence,https://fernway.example/help/file-uploads,help,other,2026-12-14,crawl,8d3828990643d18f
+c6fe4ae8269a,,heading,https://fernway.example/help/file-uploads,help,other,2026-12-14,crawl,754927224c32d980
+4662590658bb,This file is too large.,sentence,https://fernway.example/help/file-uploads,help,other,2026-12-14,crawl,ec0b794ddf89e55c
+3ce6f6d25406,,sentence,https://fernway.example/help/file-uploads,help,other,2026-12-14,crawl,8ff47e345feb354c
+8aae65d1a758,,sentence,https://fernway.example/help/file-uploads,help,other,2026-12-14,crawl,6ffbbebe5b6dc4cf
+1560595ce4e9,,sentence,https://fernway.example/help/file-uploads,help,other,2026-12-14,crawl,a29af38146db787b
+8889767f6fd4,,heading,https://fernway.example/help/file-uploads,help,other,2026-12-14,crawl,479c91ffa85f838e
+2e83d6ba3c7f,File Uploads are available on all plans.,sentence,https://fernway.example/help/file-uploads,help,other,2026-12-14,crawl,1620c9122f2b7d2b
+5055a80da693,"Fernway Plus and above can upload up to 1,000 files.",sentence,https://fernway.example/help/file-uploads,help,other,2026-12-14,crawl,c5d333047078a491
+d34e458d103d,,title,https://fernway.example/help/getting-started,help,first-use,2026-12-14,crawl,831d0f72d242b7d1
+a4ca97c2d5f2,,sentence,https://fernway.example/help/getting-started,help,first-use,2026-12-14,crawl,2d9252c6ccbc008f
+d6ffb1e22bac,,sentence,https://fernway.example/help/getting-started,help,first-use,2026-12-14,crawl,2113121b8f300796
+08f04ed54851,,heading,https://fernway.example/help/getting-started,help,first-use,2026-12-14,crawl,954bd1fe66b41f78
+e007fc3b9105,,sentence,https://fernway.example/help/getting-started,help,first-use,2026-12-14,crawl,183d0e57761545ec
+27775111b454,,sentence,https://fernway.example/help/getting-started,help,first-use,2026-12-14,crawl,6538ef4b53f4f865
+cc6734488452,,heading,https://fernway.example/help/getting-started,help,first-use,2026-12-14,crawl,fcba53f089365a0b
+c062e568ff73,,sentence,https://fernway.example/help/getting-started,help,first-use,2026-12-14,crawl,f8e2c190b69a5899
+078f5079de17,,heading,https://fernway.example/help/getting-started,help,first-use,2026-12-14,crawl,ccb9d4cbb33162fb
+830a2bb8b8fa,,button,https://fernway.example/help/getting-started,help,first-use,2026-12-14,crawl,b8c209cdead61a09
+ebd93d4248c7,Fernway Assistant is an AI helper that answers questions from your team's notes.,sentence,https://fernway.example/help/getting-started,help,first-use,2026-12-14,crawl,4ac495ec0b562082
+1bf0ba85532b,,sentence,https://fernway.example/help/getting-started,help,first-use,2026-12-14,crawl,6fa00bb36dab65e9
+8b0e0004ef31,Organize with Folders,heading,https://fernway.example/help/getting-started,help,first-use,2026-12-14,crawl,a3d0c34cb06735ef
+8172bdbdc2e8,Group notes into Folders so the right people can find them.,sentence,https://fernway.example/help/getting-started,help,first-use,2026-12-14,crawl,d18e696c166d3d00
+fb2f3242489c,,heading,https://fernway.example/help/getting-started,help,first-use,2026-12-14,crawl,8caa939a811754ad
+d559fd66688c,,nav,https://fernway.example/help/getting-started,help,first-use,2026-12-14,crawl,74a883a037bc227f
+3374aa66d683,,button,https://fernway.example/help/getting-started,help,first-use,2026-12-14,crawl,1fd9ae1607aa3d80
+43441ec7a3ba,,sentence,https://fernway.example/help/getting-started,help,first-use,2026-12-14,crawl,3164fcb4a55ed60d
+04dc47411a0a,,title,https://fernway.example/help/plans-and-billing,help,upgrade,2026-12-14,crawl,e22e8dd70959303b
+e9f7174382b0,,sentence,https://fernway.example/help/plans-and-billing,help,upgrade,2026-12-14,crawl,b2022d04f479d25e
+297f64ceb35e,,sentence,https://fernway.example/help/plans-and-billing,help,upgrade,2026-12-14,crawl,5fb8bc2f2afe2643
+6630271708d4,,sentence,https://fernway.example/help/plans-and-billing,help,upgrade,2026-12-14,crawl,17bf278a1f7a7e82
+1b93964c0965,,sentence,https://fernway.example/help/plans-and-billing,help,upgrade,2026-12-14,crawl,a359aedecdc3075a
+63927f85ea42,,sentence,https://fernway.example/help/plans-and-billing,help,upgrade,2026-12-14,crawl,cd14bb50bb392eba
+4f48dd8152a9,,heading,https://fernway.example/help/plans-and-billing,help,upgrade,2026-12-14,crawl,0d7761373186511a
+cf75a68afcf4,,nav,https://fernway.example/help/plans-and-billing,help,upgrade,2026-12-14,crawl,74a883a037bc227f
+3f59295d1ce6,,button,https://fernway.example/help/plans-and-billing,help,upgrade,2026-12-14,crawl,b4669779339df3d1
+b09a1f1f03cc,,sentence,https://fernway.example/help/plans-and-billing,help,upgrade,2026-12-14,crawl,8887309335b5285a
+6e444671c771,When your subscription ends,heading,https://fernway.example/help/plans-and-billing,help,upgrade,2026-12-14,crawl,68bcfa23ad01d3e6
+e98b8fa819d1,"When your subscription ends, your workspace moves to the Free plan.",sentence,https://fernway.example/help/plans-and-billing,help,upgrade,2026-12-14,crawl,2cac638cd99471c6
+3b163eb3388e,,sentence,https://fernway.example/help/plans-and-billing,help,upgrade,2026-12-14,crawl,40372d6da19bd9c0
+cf0492dad1bf,Basic plan,heading,https://fernway.example/help/plans-and-billing,help,upgrade,2026-12-14,crawl,cf1745d5c1b6a91d
+00089fb4f3fc,The Basic plan is now called the Free plan.,sentence,https://fernway.example/help/plans-and-billing,help,upgrade,2026-12-14,crawl,c33874aa55679b78
+c3c553d6a0b0,,title,https://fernway.example/help/roles,help,settings,2026-12-14,crawl,17060310ffb1e91b
+496ecfd43c2f,,sentence,https://fernway.example/help/roles,help,settings,2026-12-14,crawl,39f96c0dd36f9b57
+7a7fb4bbbbd9,,sentence,https://fernway.example/help/roles,help,settings,2026-12-14,crawl,5161cce6217e358e
+c3fefeadfeb6,,sentence,https://fernway.example/help/roles,help,settings,2026-12-14,crawl,281473dcf1de9be7
+68bad5351a78,,sentence,https://fernway.example/help/roles,help,settings,2026-12-14,crawl,4f49fcee86e991bd
+bd90ec41efe3,,sentence,https://fernway.example/help/roles,help,settings,2026-12-14,crawl,12df90aab393c9b8
+b73787799d24,,heading,https://fernway.example/help/roles,help,settings,2026-12-14,crawl,aae079e5b54ae554
+361bb14fc903,,sentence,https://fernway.example/help/roles,help,settings,2026-12-14,crawl,65168cb35f45d5eb
+d7856e0b9f68,Workspace Administrator tasks,heading,https://fernway.example/help/roles,help,settings,2026-12-14,crawl,b30b15767a25eb2f
+1567e79d9925,"A workspace administrator can turn features on or off for everyone, such as Routines, Deep Search and connectors.",sentence,https://fernway.example/help/roles,help,settings,2026-12-14,crawl,6fbb3b5a790cf486
+317e300cf536,Org admins on Enterprise,heading,https://fernway.example/help/roles,help,settings,2026-12-14,crawl,1e7a9b3f4c0ea0aa
+07a0fdcf9a5c,"On Fernway Enterprise, the org admin manages several workspaces from one place.",sentence,https://fernway.example/help/roles,help,settings,2026-12-14,crawl,131da9b4e8d939ec
+8b60918a6466,,title,https://fernway.example/help/routines,help,other,2026-12-14,crawl,61b7bb44e2b47b7c
+a571a24260e0,,sentence,https://fernway.example/help/routines,help,other,2026-12-14,crawl,d06cb7a60c6f89bf
+08cffbadd2e1,Routines replaced Automations in January 2026.,sentence,https://fernway.example/help/routines,help,other,2026-12-14,crawl,6334f0cb874b8527
+aee4f338a65f,Your existing Automations moved to Routines automatically.,sentence,https://fernway.example/help/routines,help,other,2026-12-14,crawl,4f6bcb6fc0a6931c
+3acc075a69ff,,heading,https://fernway.example/help/routines,help,other,2026-12-14,crawl,7112a8aba7fceae4
+ca534d797290,,button,https://fernway.example/help/routines,help,other,2026-12-14,crawl,61b7bb44e2b47b7c
+13a7d42f0155,,sentence,https://fernway.example/help/routines,help,other,2026-12-14,crawl,6ca9c564ae36f43b
+44758b118c60,,button,https://fernway.example/help/routines,help,other,2026-12-14,crawl,0878477350ed5def
+bdecee99b15b,,sentence,https://fernway.example/help/routines,help,other,2026-12-14,crawl,1b8f7be681f43d09
+2b277b02a646,,sentence,https://fernway.example/help/routines,help,other,2026-12-14,crawl,eca56afb8362f6ec
+7d4e5c1a0b93,,heading,https://fernway.example/help/routines,help,other,2026-12-14,crawl,5691c0a49b329e5a
+317e0549b6f0,,sentence,https://fernway.example/help/routines,help,other,2026-12-14,crawl,3cc758bef8cb6f42
+cb4638917423,,heading,https://fernway.example/help/routines,help,other,2026-12-14,crawl,79e80288113e9c29
+63f6a94256ef,,sentence,https://fernway.example/help/routines,help,other,2026-12-14,crawl,7b82ecebad934a4c
+c1a49e10a8bf,,sentence,https://fernway.example/help/routines,help,other,2026-12-14,crawl,f28fea39163f1640
+1d358a3dfeb0,Ask your workspace admin to turn on Routines.,sentence,https://fernway.example/help/routines,help,other,2026-12-14,crawl,c1b235f3c0a46201
+fed05ae8e4d3,,title,https://fernway.example/help/single-sign-on,help,other,2026-12-14,crawl,3bc44ac28dcdb64e
+4d5da939dd2f,,sentence,https://fernway.example/help/single-sign-on,help,other,2026-12-14,crawl,72dbb853455a2dfe
+88c8897348ce,,heading,https://fernway.example/help/single-sign-on,help,other,2026-12-14,crawl,8bf926d1ef325cb5
+8de2471d8678,,nav,https://fernway.example/help/single-sign-on,help,other,2026-12-14,crawl,74a883a037bc227f
+1e7e3ea00db0,,sentence,https://fernway.example/help/single-sign-on,help,other,2026-12-14,crawl,51c4cfb2ed6cf522
+c75455bb899f,,button,https://fernway.example/help/single-sign-on,help,other,2026-12-14,crawl,8bf926d1ef325cb5
+b42ce5a3c987,,sentence,https://fernway.example/help/single-sign-on,help,other,2026-12-14,crawl,c7894141ee8b0ddb
+5cb9198a1fa3,,sentence,https://fernway.example/help/single-sign-on,help,other,2026-12-14,crawl,9a412dc68142f0d6
+1f6a282a3c01,Enterprise-grade security,heading,https://fernway.example/help/single-sign-on,help,other,2026-12-14,crawl,c198759070c0bb88
+7c321d32ec3f,"Fernway Enterprise includes Enterprise-grade security, SOC 2 Type II certification and data encryption at rest and in transit.",sentence,https://fernway.example/help/single-sign-on,help,other,2026-12-14,crawl,5ce441d9020ae2e6
+1117ec9d5741,Your data is never used to train AI models.,sentence,https://fernway.example/help/single-sign-on,help,other,2026-12-14,crawl,45247695f79348a4
+e82a4e450f92,,title,https://fernway.example/help/troubleshooting,help,error,2026-12-14,crawl,c3af076f92c5ed8d
+32a6ad7f619e,,heading,https://fernway.example/help/troubleshooting,help,error,2026-12-14,crawl,8b0ae6dc718b333c
+208dee95fe41,,sentence,https://fernway.example/help/troubleshooting,help,error,2026-12-14,crawl,4034fd51415d034e
+6d66b9f7141a,,sentence,https://fernway.example/help/troubleshooting,help,error,2026-12-14,crawl,383118f3054dc945
+400fe552c0ad,,heading,https://fernway.example/help/troubleshooting,help,error,2026-12-14,crawl,5a009fe40995de68
+68eb04a0e97c,,nav,https://fernway.example/help/troubleshooting,help,error,2026-12-14,crawl,74a883a037bc227f
+428f0905e313,,button,https://fernway.example/help/troubleshooting,help,error,2026-12-14,crawl,bf8a9eab9e7e141b
+fc7af1a381e7,,sentence,https://fernway.example/help/troubleshooting,help,error,2026-12-14,crawl,5ec55471ec1c830b
+5f5f96ba4779,,sentence,https://fernway.example/help/troubleshooting,help,error,2026-12-14,crawl,2e17d0ba7df481d9
+55c68603fdf4,,heading,https://fernway.example/help/troubleshooting,help,error,2026-12-14,crawl,d698fa40f470a980
+63c8e4c0f12d,"If a feature is disabled, ask your workspace admin to turn it on.",sentence,https://fernway.example/help/troubleshooting,help,error,2026-12-14,crawl,e9d63830222df2e1
+f39ff9ee9545,,heading,https://fernway.example/help/troubleshooting,help,error,2026-12-14,crawl,b4735cafe2ab7568
+85cddbe341c2,The file exceeds the 50 MB limit.,sentence,https://fernway.example/help/troubleshooting,help,error,2026-12-14,crawl,c8da8c65fc6e7624
+b2411ca8daff,,sentence,https://fernway.example/help/troubleshooting,help,error,2026-12-14,crawl,8ff47e345feb354c
+28cf46b72fb9,,title,https://fernway.example/help/what-is-assistant,help,other,2026-12-14,crawl,bdcaeb0910b32758
+387948d89ad0,,sentence,https://fernway.example/help/what-is-assistant,help,other,2026-12-14,crawl,7d9a7469bb59a108
+1929ceb751e5,,sentence,https://fernway.example/help/what-is-assistant,help,other,2026-12-14,crawl,22829599efc3c7d9
+f7913df1622c,,sentence,https://fernway.example/help/what-is-assistant,help,other,2026-12-14,crawl,1eeedf3a8a0e40ba
+4e23c615cc55,,heading,https://fernway.example/help/what-is-assistant,help,other,2026-12-14,crawl,36b8faaaf7bc6d10
+5a7fa2d2b9da,,sentence,https://fernway.example/help/what-is-assistant,help,other,2026-12-14,crawl,1e27833326ec436e
+b09577b7fba1,,sentence,https://fernway.example/help/what-is-assistant,help,other,2026-12-14,crawl,98e852debbccc8b5
+9d51812c9642,,heading,https://fernway.example/help/what-is-assistant,help,other,2026-12-14,crawl,281428aba1d85c26
+f1d519f05f4c,,sentence,https://fernway.example/help/what-is-assistant,help,other,2026-12-14,crawl,0e7aeca7e9c700eb
+34c5eaf48e92,Ask a follow-up in the same thread and Assistant remembers what you asked before.,sentence,https://fernway.example/help/what-is-assistant,help,other,2026-12-14,crawl,cd0449937658c096
+7232933e164f,,heading,https://fernway.example/help/what-is-assistant,help,other,2026-12-14,crawl,b13025bdfca3b3b4
+35d8cab15836,,sentence,https://fernway.example/help/what-is-assistant,help,other,2026-12-14,crawl,e10992c19823fc60
+c8cac6aee8f4,,sentence,https://fernway.example/help/what-is-assistant,help,other,2026-12-14,crawl,e62d3fc3071f7186
+3685194cab57,,heading,https://fernway.example/help/what-is-assistant,help,other,2026-12-14,crawl,82d9af69e1a18656
+f9dbcd71d671,,sentence,https://fernway.example/help/what-is-assistant,help,other,2026-12-14,crawl,8b3bcbb7f77412cc
+3bc2ae2b026c,,sentence,https://fernway.example/help/what-is-assistant,help,other,2026-12-14,crawl,96d2af8dd35eab85
+81da057b35b1,,title,https://fernway.example/help/workspace-settings,help,settings,2026-12-14,crawl,5ebc59145b59b496
+38b7982afdc5,,sentence,https://fernway.example/help/workspace-settings,help,settings,2026-12-14,crawl,82e7d4fb8fb4b434
+569c1703b211,,heading,https://fernway.example/help/workspace-settings,help,settings,2026-12-14,crawl,728a60935d43d12f
+2dd2d479ab94,,nav,https://fernway.example/help/workspace-settings,help,settings,2026-12-14,crawl,74a883a037bc227f
+aeb2d1c754c6,,sentence,https://fernway.example/help/workspace-settings,help,settings,2026-12-14,crawl,0f6b94366cf4a2a9
+256a6c081fa4,,heading,https://fernway.example/help/workspace-settings,help,settings,2026-12-14,crawl,d897422db0039eeb
+f224259e2d3a,,sentence,https://fernway.example/help/workspace-settings,help,settings,2026-12-14,crawl,5aded605d3f81183
+17794cc76898,,heading,https://fernway.example/help/workspace-settings,help,settings,2026-12-14,crawl,f922b18e0c5eee9c
+b6319ab56ee7,Add a domain to the blacklist to stop members from sharing notes with it.,sentence,https://fernway.example/help/workspace-settings,help,settings,2026-12-14,crawl,3c1bbd115760c905
+56361058deb6,,title,https://fernway.example/pricing,pricing,upgrade,2026-12-14,crawl,dfe95783edfef791
+9f0d08e96eab,,heading,https://fernway.example/pricing,pricing,upgrade,2026-12-14,crawl,899e2f1f2abf2879
+ad50c70d4565,,sentence,https://fernway.example/pricing,pricing,upgrade,2026-12-14,crawl,6f48da214d48551f
+2d5eab1a0562,,sentence,https://fernway.example/pricing,pricing,upgrade,2026-12-14,crawl,6d7029362ac58b14
+14d2937bbeb1,,heading,https://fernway.example/pricing,pricing,upgrade,2026-12-14,crawl,b9271d9fa9280706
+369d51e8eecc,,sentence,https://fernway.example/pricing,pricing,upgrade,2026-12-14,crawl,bec129016e23532f
+ed736d08854d,,sentence,https://fernway.example/pricing,pricing,upgrade,2026-12-14,crawl,f9e159a22afe6bb0
+2a9cae348b7f,,heading,https://fernway.example/pricing,pricing,upgrade,2026-12-14,crawl,35c4678b1fe40e5f
+091868982330,,sentence,https://fernway.example/pricing,pricing,upgrade,2026-12-14,crawl,d7146a5531ce1bca
+b93921e1cb97,,sentence,https://fernway.example/pricing,pricing,upgrade,2026-12-14,crawl,3bb445bd6e451a89
+490435320f50,,heading,https://fernway.example/pricing,pricing,upgrade,2026-12-14,crawl,020c758b7b0851f6
+336820c1d299,"Everything in Team, with SSO, admin controls and Enterprise-grade security.",sentence,https://fernway.example/pricing,pricing,upgrade,2026-12-14,crawl,be4b50ac5e463860
+7392d8d39737,,heading,https://fernway.example/pricing,pricing,upgrade,2026-12-14,crawl,9a72221a27476f3e
+188dfe7f518f,,heading,https://fernway.example/pricing,pricing,upgrade,2026-12-14,crawl,3a83a0d5c3e56a13
+f9ef6ac4c1f3,"Once your subscription expires, you will be moved to the free plan.",sentence,https://fernway.example/pricing,pricing,upgrade,2026-12-14,crawl,ca9f9f319b8355f5
+22afc28607f3,,heading,https://fernway.example/pricing,pricing,upgrade,2026-12-14,crawl,c3459eb580c51b8d
+b46c520ff0f9,,sentence,https://fernway.example/pricing,pricing,upgrade,2026-12-14,crawl,30f5dd6af41f16ef
+5a891a430a60,Create your workspace,title,"web app, sign-up screen",web-app,sign-up,2026-12-14,typed,632cca79ab3e0e47
+2854a2e4cc4a,Continue with Google,button,"web app, sign-up screen",web-app,sign-up,2026-12-14,typed,cce937e891444a74
+3acf5042d3ad,Continue with email,button,"web app, sign-up screen",web-app,sign-up,2026-12-14,typed,8c99a08652d20738
+928375bb211f,Name your workspace,label,"web app, sign-up screen",web-app,sign-up,2026-12-14,typed,e83f5566770436da
+852a0082ced7,Invite your team,title,"web app, onboarding",web-app,first-use,2026-12-14,typed,8caa939a811754ad
+5243c2a40c4a,Skip for now,button,"web app, onboarding",web-app,first-use,2026-12-14,typed,b58eb52c8810b978
+e40aa83e2acd,Ask Assistant anything about your notes,label,"web app, ask box",web-app,answering,2026-12-14,typed,d0199c7a882cad75
+2a46590a54bb,Ask,button,"web app, ask box",web-app,answering,2026-12-14,typed,b8c209cdead61a09
+af699eef57c5,Deep Search,button,"web app, ask box",web-app,answering,2026-12-14,typed,b13025bdfca3b3b4
+520f1679c8d2,Reading 12 notes…,label,"web app, answer",web-app,answering,2026-12-14,typed,3a5a2482c8ec846a
+77d0061f52b1,Sources,heading,"web app, answer",web-app,answering,2026-12-14,typed,caf85b0888d78f1f
+7972d463027a,Ask a follow-up,label,"web app, answer",web-app,answering,2026-12-14,typed,281428aba1d85c26
+577ddb0e1b9a,New conversation,button,"web app, sidebar",web-app,answering,2026-12-14,typed,396c946f0c795aa6
+948d06ddc3be,Folders,nav,"web app, sidebar",web-app,other,2026-12-14,typed,c4d6bb200f4c058a
+a3fb8d62c706,New collection,button,"web app, sidebar",web-app,other,2026-12-14,typed,cefd66fedb8ddd87
+bdcf8cdce09c,Routines,nav,"web app, sidebar",web-app,other,2026-12-14,typed,61b7bb44e2b47b7c
+6647e4ea33bb,New Routine,button,"web app, Routines page",web-app,other,2026-12-14,typed,0878477350ed5def
+7719a3499c70,You don't have any Automations yet.,label,"web app, Routines page",web-app,first-use,2026-12-14,typed,1a3b03bad9bd60ce
+68182b53a82b,Settings,nav,"web app, sidebar",web-app,settings,2026-12-14,typed,74a883a037bc227f
+ee0394bcd158,Members,nav,"web app, settings",web-app,settings,2026-12-14,typed,1044a4c056d0d685
+0e083d27ba97,Connectors,nav,"web app, settings",web-app,settings,2026-12-14,typed,c3d2e79ebdd046c6
+ce4c297cc7a8,Features,nav,"web app, settings",web-app,settings,2026-12-14,typed,5697d03daef4de9c
+dc87d9422147,Billing,nav,"web app, settings",web-app,settings,2026-12-14,typed,3ac8bbca9a74cfbd
+87e76bcc555f,Turned off by your workspace admin,label,"web app, settings, Features",web-app,settings,2026-12-14,typed,a66f397bc8f7e0a2
+2fcdbc10927c,Disabled by your org admin,label,"web app, settings, Connectors",web-app,settings,2026-12-14,typed,4d0a8a2e7c33aa60
+393e29de3f65,Enable Deep Search for everyone,label,"web app, settings, Features",web-app,settings,2026-12-14,typed,2a4c346192449e6c
+afd97110536d,Upgrade to Fernway Plus,button,"web app, sidebar",web-app,upgrade,2026-12-14,typed,9efda6438630fc96
+deabc04a4e28,You've used your 20 free questions today. Upgrade to Fernway Plus for unlimited questions.,label,"web app, ask box",web-app,upgrade,2026-12-14,typed,f5110009bb5da370
+eb5a01dd2812,Change plan,button,"web app, settings, Billing",web-app,upgrade,2026-12-14,typed,b4669779339df3d1
+62f92066681c,Cancel subscription,button,"web app, settings, Billing",web-app,settings,2026-12-14,typed,3f85967f7f8aa24f
+6061a15d6a8d,Your subscription ends on the date below. Then your workspace moves to the Free plan.,label,"web app, settings, Billing",web-app,settings,2026-12-14,typed,95896923c3bfd4e5
+74263908688b,File too large. Maximum size is 50MB.,error,"web app, upload dialog",web-app,error,2026-12-14,typed,3fad6470c58b45b5
+37a44541d893,Something went wrong. Try again.,error,"web app, answer",web-app,error,2026-12-14,typed,4def98c892406e31
+cbd9c023d200,Assistant couldn't find an answer in your notes.,error,"web app, answer",web-app,error,2026-12-14,typed,bcb43605df44065e
+f45fcf28fb38,Ask your workspace admin to turn on Connectors.,label,"web app, settings, Connectors",web-app,settings,2026-12-14,typed,b77f41c080e0b132
+6e4166310d71,Ask anything,label,"iOS app, home screen",ios-app,answering,2026-12-14,typed,4aff15de2f313404
+162aa481abdd,Deep search,button,"iOS app, ask box",ios-app,answering,2026-12-14,typed,3b27b10605829602
+d28b4c3a8343,Collections,nav,"iOS app, tab bar",ios-app,other,2026-12-14,typed,9f9feade761d22f3
+fe560c0e82ed,Upgrade plan,button,"iOS app, home screen",ios-app,upgrade,2026-12-14,typed,39b7ec1e84022198
+c1f7ca7532ef,Upload failed: file is larger than 50 MB.,error,"iOS app, upload",ios-app,error,2026-12-14,typed,39c988c7f3a2af85
+df5bca251056,Routines are turned off for your workspace.,label,"iOS app, Routines tab",ios-app,settings,2026-12-14,typed,3b77c342eaf8eb31
+fc514dd088f3,Sign in again to continue.,error,"iOS app, sign-in",ios-app,error,2026-12-14,typed,40f531d6cd857aca
+ae0e374e8168,Ask Fernway,button,"desktop app, sidebar",desktop-app,answering,2026-12-14,typed,897522859b5909b7
+c4515d1c3243,Open Assistant sidebar,label,"desktop app, menu bar",desktop-app,first-use,2026-12-14,typed,8858b156b3afb294
+a89795388bea,Press Ctrl+Space to ask from any app,label,"desktop app, onboarding",desktop-app,first-use,2026-12-14,typed,f05296466b321a25
+e624232d8433,Ask about this screen,button,"desktop app, sidebar",desktop-app,answering,2026-12-14,typed,4a8829951f1d96fb
+8849fa967616,You're offline. Assistant needs a connection.,error,"desktop app, sidebar",desktop-app,error,2026-12-14,typed,ffbb0b9f37b44529
+984912b8ebd1,Disable Assistant sidebar,label,"desktop app, settings",desktop-app,settings,2026-12-14,typed,34f64f3c92ebbb23
+26e49ec4fd76,Launch at login,label,"desktop app, settings",desktop-app,settings,2026-12-14,typed,7f88308e1fcda4ca
+2ba6a2e80859,Your account moves to the Basic plan when your trial ends.,label,"Fernway email, trial ending",email,upgrade,2026-12-14,typed,67de2cb955db9908
+f82771d71ca4,Your Routine has an answer,title,"Fernway email, Routine finished",email,answering,2026-12-14,typed,d3a5a2967260e27a

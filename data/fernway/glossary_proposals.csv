@@ -1,0 +1,9 @@
+section,term,change,status,use_instead,definition,basis,source_url,evidence_id,note,decision
+replacements,Dev Portal,add,avoid,Developer Console,,recommendation,,2dc78fdc7206,Docs pages call the Developer Console the Dev Portal on three pages. The API keys page and the quickstart say Developer Console.,applied
+replacements,API Dashboard,add,avoid,Developer Console,,recommendation,,309efb0746fb,"The Assistant API and rate limits pages say API Dashboard. No other page names it, so it reads as the same place.",applied
+replacements,workspace administrator,add,avoid,workspace admin,,recommendation,,39b00c12d567,The roles table names the role 'Workspace admin'. Two help pages spell it out.,applied
+replacements,org admin,add,avoid,workspace admin,,recommendation,,2fcdbc10927c,Members see the workspace admin role. 'Org admin' appears on help pages and in one app label.,applied
+retired names,Folders,add,deprecated,Collections,,published,https://fernway.example/blog/folders-are-now-collections,948d06ddc3be,Announced on the blog in March 2026. Help pages and the sidebar still say Folders.,applied
+retired names,Automations,add,deprecated,Routines,,published,https://fernway.example/blog/introducing-routines,7719a3499c70,Announced on the blog in January 2026. The empty Routines page still says Automations.,applied
+retired names,Basic plan,add,deprecated,Free plan,,published,https://fernway.example/help/plans-and-billing,2ba6a2e80859,The plans page says the Basic plan is now the Free plan. The trial email and the cancel page still say Basic.,applied
+replacements,thread,add,avoid,conversation,,recommendation,,34c5eaf48e92,"The help says 'conversation' for a question and its follow-ups, and the app's button says 'New conversation'. Threads in Slack and email keep their name.",applied

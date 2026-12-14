@@ -551,11 +551,11 @@ def test_other_meaning_pages_skip_a_word_that_names_something_else(tmp_path: Pat
 
 
 def test_a_longer_term_claims_its_words_only_where_it_is_a_use() -> None:
-    terms_ = ["API Portal", "portal"]
-    text = "See the old API Portal page, then the API Portal."
-    exceptions = {"API Portal": ["old API Portal"]}
+    terms_ = ["Dev Portal", "portal"]
+    text = "See the old Dev Portal page, then the Dev Portal."
+    exceptions = {"Dev Portal": ["old Dev Portal"]}
     spans = matching.longer_spans("portal", terms_, text, "Example", exceptions)
-    assert [text[s:e] for s, e in spans] == ["API Portal"]
-    assert spans[0][0] == text.rindex("API Portal")
+    assert [text[s:e] for s, e in spans] == ["Dev Portal"]
+    assert spans[0][0] == text.rindex("Dev Portal")
     # The longer term doesn't claim words for itself or for terms longer than it.
-    assert matching.longer_spans("API Portal", terms_, text, "Example", {}) == []
+    assert matching.longer_spans("Dev Portal", terms_, text, "Example", {}) == []

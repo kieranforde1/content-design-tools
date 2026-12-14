@@ -4,8 +4,8 @@ docs/index.html is a copy of `content view --evidence-only`, committed so Pages 
 it from main. A copy can go stale, so this rebuilds the page from committed data and
 compares. If it fails, run:
 
-    uv run content view --target perplexity --evidence-only
-    cp viewer/perplexity/evidence.html docs/index.html
+    uv run content view --target fernway --evidence-only
+    cp viewer/fernway/evidence.html docs/index.html
 """
 
 import re
@@ -23,7 +23,7 @@ def test_pages_copy_matches_a_fresh_evidence_build() -> None:
     # The build date is part of the page, so rebuild with the date the copy was made.
     found = re.search(r'"today": "(\d{4}-\d{2}-\d{2})"', published)
     assert found, "docs/index.html has no build date"
-    target = config.load("perplexity", REPO_ROOT)
+    target = config.load("fernway", REPO_ROOT)
     fresh = view.render(target, evidence_only=True, today=date.fromisoformat(found[1]))
     assert published == fresh, "docs/index.html is stale: see this file's docstring"
 

@@ -311,15 +311,17 @@ def test_front_page_numbers(tmp_path: Path) -> None:
 
 def test_about_counts_come_from_the_files(tmp_path: Path) -> None:
     target = make_target(tmp_path)
-    assert view.build_data(target, date(2026, 11, 26))["about"] == {"candidates": 0, "sample": 0}
+    about = view.build_data(target, date(2026, 11, 26))["about"]
+    assert about == {"candidates": 0, "sample": 0, "drawn": 0}
     write_csv(target.data_dir / "term_candidates.csv", terms.CANDIDATE_COLUMNS, [
         {"key": "widget", "decision": "proposed"}, {"key": "gadget", "decision": "rejected"},
     ])
-    # Only the strings a person has marked count.
+    # Only the strings a person has marked count as marked. Every drawn string counts as drawn.
     write_csv(target.precision_sample, precision.COLUMNS, [
         {"standard_id": "glossary:Widget", "right": "yes"}, {"standard_id": "glossary:Gadget"},
     ])
-    assert view.build_data(target, date(2026, 11, 26))["about"] == {"candidates": 2, "sample": 1}
+    about = view.build_data(target, date(2026, 11, 26))["about"]
+    assert about == {"candidates": 2, "sample": 1, "drawn": 2}
 
 
 PATTERN = {
@@ -399,7 +401,7 @@ def test_a_pattern_says_why_where_the_glossary_does() -> None:
 
 def test_a_hyphenated_word_is_one_word() -> None:
     text = "Expert level research"
-    spans = view.unused_words(text, "Perplexity Max: Expert-level research and data analysis.")
+    spans = view.unused_words(text, "Fernway Plus: Expert-level research and data analysis.")
     assert [text[start:end] for start, end in spans] == ["Expert level"]
 
 

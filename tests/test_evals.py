@@ -1,4 +1,4 @@
-"""Tests for evals/pplx-content.eval.json. The `script` cases run the skill's check script
+"""Tests for evals/content-skill.eval.json. The `script` cases run the skill's check script
 on invented text, so they run here. The `writing` cases need a model to write the text, so
 this test only checks that each one is well formed and names real glossary terms."""
 
@@ -11,8 +11,8 @@ from types import ModuleType
 import pytest
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-EVAL_FILE = REPO_ROOT / "evals" / "pplx-content.eval.json"
-SCRIPT = REPO_ROOT / "pplx-content" / "scripts" / "check_text.py"
+EVAL_FILE = REPO_ROOT / "evals" / "content-skill.eval.json"
+SCRIPT = REPO_ROOT / "content-skill" / "scripts" / "check_text.py"
 KEBAB = re.compile(r"^[a-z]+(-[a-z]+)*$")
 
 

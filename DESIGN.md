@@ -1,20 +1,20 @@
 ---
-name: Perplexity content design tools
-description: The design language of the viewer, a prototype that shows a glossary, a check and patterns for Perplexity's public text. Unofficial.
+name: Content design tools
+description: The design language of the viewer, a prototype that shows a glossary, a check and patterns for a product's published text, here for Fernway, a fictional company.
 colors:
-  off-white: "#FAF8F5"
-  off-black: "#121516"
-  turquoise-200: "#92DCE2"
-  turquoise-300: "#35BDC8"
-  turquoise-500: "#20808D"
-  turquoise-600: "#1A6872"
-  turquoise-700: "#114F56"
-  warm-orange-2: "#FFB693"
-  warm-orange-6: "#9C451C"
-  muted: "#585959"
-  line: "#DEDDDA"
-  control-line: "#858483"
-  chip: "#ECEAE7"
+  paper: "#F7F7F8"
+  ink: "#16181D"
+  blue-200: "#B6CCFA"
+  blue-300: "#7FA3F0"
+  blue-500: "#3D6BD4"
+  blue-600: "#2B52AE"
+  blue-700: "#1F3C82"
+  red-2: "#FFB4AB"
+  red-6: "#B3261E"
+  muted: "#5B5D63"
+  line: "#DCDDE0"
+  control-line: "#84868C"
+  chip: "#EBECEE"
 typography:
   display:
     fontFamily: ui-serif, Charter, Georgia, serif
@@ -53,25 +53,25 @@ spacing:
   xl: 48px
 components:
   button-primary:
-    backgroundColor: "{colors.turquoise-600}"
-    textColor: "{colors.off-white}"
+    backgroundColor: "{colors.blue-600}"
+    textColor: "{colors.paper}"
     rounded: "{rounded.sm}"
     padding: 8px
   chip:
     backgroundColor: "{colors.chip}"
-    textColor: "{colors.off-black}"
+    textColor: "{colors.ink}"
     rounded: "{rounded.full}"
     padding: 4px
   tile:
-    backgroundColor: "{colors.off-white}"
-    textColor: "{colors.off-black}"
+    backgroundColor: "{colors.paper}"
+    textColor: "{colors.ink}"
     rounded: "{rounded.md}"
     padding: 12px
 ---
 
-# Perplexity content design tools
+# Content design tools
 
-This file follows the [DESIGN.md format](https://github.com/google-labs-code/design.md). It describes the viewer in this repo, and it is unofficial: no part of it comes from Perplexity, except the published Brand Hub colors.
+This file follows the [DESIGN.md format](https://github.com/google-labs-code/design.md). It describes the viewer in this repo.
 
 ## Overview
 
@@ -79,16 +79,16 @@ A reference page for a content designer: quiet, flat and made to be read. The ne
 
 ## Colors
 
-The palette is Perplexity's published Brand Hub colors, with greys mixed from Off Black and Off White, so no new hues are added.
+A neutral palette: one blue, one red, and greys mixed from Ink and Paper, so no other hues are added.
 
-- **Off White (#FAF8F5)** is the page, and **Off Black (#121516)** is the text. Dark mode swaps them.
-- **Turquoise 600 (#1A6872)** is for links and the main button. Turquoise 500 is for borders and focus rings, because it is too light for small text. Headings and page intros stay in the text color, so turquoise marks links, the active tab, suggested strings and edges. Dark mode uses Turquoise 300 and 200.
-- **Warm Orange (#9C451C, or #FFB693 in dark mode)** marks a problem, and only a problem. Words that break a term or pattern are underlined in it.
+- **Paper (#F7F7F8)** is the page, and **Ink (#16181D)** is the text. Dark mode swaps them.
+- **Blue 600 (#2B52AE)** is for links and the main button. Blue 500 is for borders and focus rings, because it is too light for small text. Headings and page intros stay in the text color, so blue marks links, the active tab, suggested strings and edges. Dark mode uses Blue 300 and 200.
+- **Red (#B3261E, or #FFB4AB in dark mode)** marks a problem, and only a problem. Words that break a term or pattern are underlined in it.
 - **Muted, line and chip greys** are for secondary text, dividers and chips. Form controls use a darker edge, so they meet 3:1.
 
 ## Typography
 
-No brand typefaces are bundled, because they are licensed. Headings use the system serif, body text uses the system interface sans, and counts, dates and short labels use the system mono, so nothing is downloaded. Body text is 16px at a 1.6 line height, and prose stays under 70 characters wide.
+No typefaces are bundled. Headings use the system serif, body text uses the system interface sans, and counts, dates and short labels use the system mono, so nothing is downloaded. Body text is 16px at a 1.6 line height, and prose stays under 70 characters wide.
 
 ## Layout
 
@@ -96,72 +96,57 @@ One column, 1,120px at most, with 16px side gutters at phone width. Tables scrol
 
 ## Elevation & Depth
 
-Flat. Depth comes from 1px lines and a tint, not from shadows or gradients, which the brand's own guidance avoids. Motion is limited to hover and focus states.
+Flat. Depth comes from 1px lines and a tint, not from shadows or gradients. Motion is limited to hover and focus states.
 
 ## Shapes
 
 Controls have 6px corners. Cards, tiles and table boxes have 8px corners. Chips and badges are fully round.
 
-<!-- generated from pplx-content/design-md-section.md by `content skill`: start -->
+<!-- generated from content-skill/design-md-section.md by `content skill`: start -->
 ## Voice & Content Strategy
 
-Built from Perplexity's public text by `content skill`, unofficially. It covers terms and shared strings. Tone of voice and brand expression belong to the Brand Hub.
+Built from Fernway's published text by `content skill`. It covers terms and shared strings. Tone of voice and brand expression belong to the brand guidelines.
 
-- **Terminology:** Use the glossary's term for every product, feature, plan, role and setting. 101 terms are settled in `pplx-content/references/glossary.csv`. Pick one word per concept and keep it.
+- **Terminology:** Use the glossary's term for every product, feature, plan, role and setting. 45 terms are settled in `content-skill/references/glossary.csv`. Pick one word per concept and keep it.
 - **Retired names:** Write the current name.
-  - Use "Agent API", not "Sonar"
-  - Use "Choose sources", not "Focus"
-  - Use "effort level", not "preset"
-  - Use "fast", not "fast-search"
-  - Use "Microsoft 365 connector", not "OneDrive connector" or "SharePoint connector"
-  - Use "Microsoft Entra ID", not "Azure AD"
-  - Use "Project", not "Space"
-  - Use "Skills", not "Workflows"
-  - Use "usage limits", not "seat-tier caps"
+  - Use "Collections", not "Folders"
+  - Use "Free plan", not "Basic plan"
+  - Use "Routines", not "Automations"
 - **Words to avoid:** Write what the glossary says to use instead.
-  - Use "API Console", not "API Portal" or "portal"
-  - Use "API project", not "API Group"
-  - Use "approved list", not "whitelist"
-  - Use "Assistant panel", not "sidecar"
-  - Use "audit log API key", not "Audit API key"
-  - Use "automatic top-up", not "Auto reload" or "auto top-up"
-  - Use "Comet Assistant queries", not "Browser Agent (Comet Assistant) Queries" or "browser agent queries"
+  - Use "allowlist", not "whitelist"
+  - Use "Assistant", not "AI helper"
+  - Use "blocklist", not "blacklist"
   - Use "complete" or "full", not "comprehensive"
-  - Use "Free plan", not "Free (Standard) plan" or "free Standard tier"
-  - Use "gaps" or "can't see", not "blind"
-  - Use "main switch", not "master"
-  - Use "organization admin", not "Enterprise admin", "Enterprise administrator", "org admin" or "organization administrator"
-  - Use "organization analytics API key", not "Analytics API key"
+  - Use "Connectors", not "Integrations"
+  - Use "conversation", not "thread"
+  - Use "Developer Console", not "API Dashboard" or "Dev Portal"
+  - Use "main", not "master"
   - Use "quick check", not "sanity check"
   - Use "reliable", not "robust"
-  - Use "secondary", not "slave"
-  - Use "session", not "thread"
   - Use "stop" or "end", not "kill"
+  - Use "stopped" or "ended", not "killed"
   - Use "turn off", not "disable"
-  - Use "turn on" or "lets", not "enable"
-  - Use "turned off", not "Disabled"
-  - Use "turned on", not "Enabled"
+  - Use "turn on", not "enable"
+  - Use "turned off", not "disabled"
+  - Use "turned on", not "enabled"
   - Use "turning off", not "disabling"
-  - Use "turning on", not "enabling"
   - Use "use", not "leverage"
   - Use "using", not "leveraging"
-  - Reword without "Enterprise-grade" or "simply"
-- **Shared strings:** 10 messages have one string to reuse, in `pplx-content/references/patterns.csv`. Use it word for word and fill only its slots.
-  - `api-key-setup`: To call the API, create an API key in the API Console.
-  - `ask-organization-admin`: You can't fix this yourself, so ask your organization admin and say what to ask for.
-  - `plan-one-liners`: One line says what Perplexity Pro gives and who it's for.
-  - `computer-documents`: The Computer feature list says what files Computer can make.
-  - `computer-apps`: The Computer feature list says Computer connects to your apps.
-  - `teammates-definition`: One line says what Teammates are.
-  - `teammates-availability`: One line says who can use Teammates.
-  - `enterprise-data-protection`: Connector pages say which security protections Enterprise organizations get.
-  - `plans-that-include`: Connector pages say the connector is on every paid plan.
-  - `subscription-ends`: When a paid subscription ends, the account moves to the Free plan.
-<!-- generated from pplx-content/design-md-section.md by `content skill`: end -->
+  - Use "workspace admin", not "administrator", "org admin" or "workspace administrator"
+  - Reword without "Enterprise-grade", "seamlessly" or "simply"
+- **Shared strings:** 7 messages have one string to reuse, in `content-skill/references/patterns.csv`. Use it word for word and fill only its slots.
+  - `assistant-definition`: One line says what Fernway Assistant does.
+  - `api-key-setup`: Before the first request, create an API key in the Developer Console.
+  - `ask-workspace-admin`: When a feature is turned off, say who can turn it on and what to ask for.
+  - `plans-that-include`: Feature pages say which plans include the feature.
+  - `subscription-ends`: When a paid subscription ends, the workspace moves to the Free plan.
+  - `no-training`: Pages about data say Fernway doesn't train AI models on it.
+  - `file-too-large`: An upload over the size limit says the limit and what to do.
+<!-- generated from content-skill/design-md-section.md by `content skill`: end -->
 
 ## Components
 
-- **Buttons** are turquoise with Off White text, and a secondary button is an outline.
+- **Buttons** are blue with Paper text, and a secondary button is an outline.
 - **Chips** name a surface or a kind of problem, and carry no action.
 - **Tiles** count a kind of problem, and clicking one filters the table.
 - **Stats, cards and bars** show the eval results. Every bar has its count in words beside it.
@@ -173,5 +158,5 @@ Built from Perplexity's public text by `content skill`, unofficially. It covers 
 - Do keep text and background at WCAG AA contrast (4.5:1 for body text, 3:1 for control edges).
 - Do show the reason beside every instruction to change a word.
 - Don't use shadows, gradients, logos, brand fonts or screenshots.
-- Don't use the orange for anything but a problem.
+- Don't use the red for anything but a problem.
 - Don't load anything from the web, so the page works offline.

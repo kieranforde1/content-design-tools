@@ -1,7 +1,7 @@
 [project]
-name = "perplexity-content-design-tools"
+name = "content-design-tools"
 version = "0.1.0"
-description = "Unofficial: no affiliation with Perplexity. Content rules for published product language, built from public sources, and the tools that check them."
+description = "Tools that collect a product's published text, settle its terms in a glossary, check the text against it, and turn the result into a skill. Shown on Fernway, a fictional company."
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.12,<3.13"

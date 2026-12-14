@@ -11,7 +11,7 @@ for the team. It doesn't need to be perfect or ready for production.
 
 | Step | Commands | What a person does |
 | --- | --- | --- |
-| 1. Collect | `fetch`, `extract`, `typed` | Types in app text from normal use |
+| 1. Collect | `fetch`, `extract`, `typed` | Types in app text from normal use. Fernway's site and app text are invented, in `sample-site/` |
 | 2. Settle the terms | `terms`, `review`, `glossary --check` | Accepts or rejects terms, writes the glossary |
 | 3. Check | `check` | Nothing: the same text always gives the same result |
 | 4. Find repeated messages | `patterns`, `patterns --check` | Picks the real patterns and writes one string for each |
@@ -27,7 +27,6 @@ the Patterns tab shows each message's versions beside the string to reuse.
 - **More checks** from a standards register: heading case by surface, error messages
   that say what happened and what to do, button labels, reading level by stage.
 - **A review tab for pattern proposals.** For now, a person copies accepted rows into `patterns.csv` by hand.
-- **An example target**, so someone new can run the tool on invented data.
 
 ## Dropped
 
@@ -82,13 +81,11 @@ rec_id, goal, level (`string`, `pattern` or `system`), change, finding_ids, reac
 state facts as facts and never present a guess about the reasons behind a choice as a
 fact.
 
-### `content skill` → `pplx-content/`
+### `content skill` → `content-skill/`
 
-The pplx-content skill applies the glossary and the patterns to new text. It's
-generated from the committed data, and its check script carries the check's own matching
+The skill applies the glossary and the patterns to new text. It's generated from the
+committed data, and its check script carries the check's own matching
 (`src/content/matching.py`) word for word, so the two judge text the same way. Its
-`SKILL.md` follows the order of Perplexity's public `pplx-graph` skill package (downloaded
-once from the Brand Hub, read for its structure and deleted): principles first, when to
-load it, routing, tracks, an operating flow and a QA report. The changelog, critique
-language and test prompts moved to `references/` to keep `SKILL.md` under 150 lines. Perplexity's `pplx-brand`
-skill needs a sign-in, so it wasn't used.
+`SKILL.md` runs principles first, then when to load it, routing, tracks, an operating flow
+and a QA report. The changelog, critique language and test prompts are in `references/`
+to keep `SKILL.md` under 150 lines.

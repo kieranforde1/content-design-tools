@@ -13,4 +13,4 @@ jobs:
         with:
           python-version: "3.12"
       # Checks every string in each changed strings file against the glossary.
-      - run: python pplx-content/scripts/check_text.py --json $(git diff --name-only origin/${{ github.base_ref }}... -- '**/en.json')
+      - run: python content-skill/scripts/check_text.py --json $(git diff --name-only origin/${{ github.base_ref }}... -- '**/en.json')

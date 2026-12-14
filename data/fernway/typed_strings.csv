@@ -1,0 +1,52 @@
+text,kind,source_url,surface,stage,captured_on
+Create your workspace,title,"web app, sign-up screen",web-app,sign-up,2026-12-14
+Continue with Google,button,"web app, sign-up screen",web-app,sign-up,2026-12-14
+Continue with email,button,"web app, sign-up screen",web-app,sign-up,2026-12-14
+Name your workspace,label,"web app, sign-up screen",web-app,sign-up,2026-12-14
+Invite your team,title,"web app, onboarding",web-app,first-use,2026-12-14
+Skip for now,button,"web app, onboarding",web-app,first-use,2026-12-14
+Ask Assistant anything about your notes,label,"web app, ask box",web-app,answering,2026-12-14
+Ask,button,"web app, ask box",web-app,answering,2026-12-14
+Deep Search,button,"web app, ask box",web-app,answering,2026-12-14
+Reading 12 notes…,label,"web app, answer",web-app,answering,2026-12-14
+Sources,heading,"web app, answer",web-app,answering,2026-12-14
+Ask a follow-up,label,"web app, answer",web-app,answering,2026-12-14
+New conversation,button,"web app, sidebar",web-app,answering,2026-12-14
+Folders,nav,"web app, sidebar",web-app,other,2026-12-14
+New collection,button,"web app, sidebar",web-app,other,2026-12-14
+Routines,nav,"web app, sidebar",web-app,other,2026-12-14
+New Routine,button,"web app, Routines page",web-app,other,2026-12-14
+You don't have any Automations yet.,label,"web app, Routines page",web-app,first-use,2026-12-14
+Settings,nav,"web app, sidebar",web-app,settings,2026-12-14
+Members,nav,"web app, settings",web-app,settings,2026-12-14
+Connectors,nav,"web app, settings",web-app,settings,2026-12-14
+Features,nav,"web app, settings",web-app,settings,2026-12-14
+Billing,nav,"web app, settings",web-app,settings,2026-12-14
+Turned off by your workspace admin,label,"web app, settings, Features",web-app,settings,2026-12-14
+Disabled by your org admin,label,"web app, settings, Connectors",web-app,settings,2026-12-14
+Enable Deep Search for everyone,label,"web app, settings, Features",web-app,settings,2026-12-14
+Upgrade to Fernway Plus,button,"web app, sidebar",web-app,upgrade,2026-12-14
+You've used your 20 free questions today. Upgrade to Fernway Plus for unlimited questions.,label,"web app, ask box",web-app,upgrade,2026-12-14
+Change plan,button,"web app, settings, Billing",web-app,upgrade,2026-12-14
+Cancel subscription,button,"web app, settings, Billing",web-app,settings,2026-12-14
+Your subscription ends on the date below. Then your workspace moves to the Free plan.,label,"web app, settings, Billing",web-app,settings,2026-12-14
+File too large. Maximum size is 50MB.,error,"web app, upload dialog",web-app,error,2026-12-14
+Something went wrong. Try again.,error,"web app, answer",web-app,error,2026-12-14
+Assistant couldn't find an answer in your notes.,error,"web app, answer",web-app,error,2026-12-14
+Ask your workspace admin to turn on Connectors.,label,"web app, settings, Connectors",web-app,settings,2026-12-14
+Ask anything,label,"iOS app, home screen",ios-app,answering,2026-12-14
+Deep search,button,"iOS app, ask box",ios-app,answering,2026-12-14
+Collections,nav,"iOS app, tab bar",ios-app,other,2026-12-14
+Upgrade plan,button,"iOS app, home screen",ios-app,upgrade,2026-12-14
+Upload failed: file is larger than 50 MB.,error,"iOS app, upload",ios-app,error,2026-12-14
+Routines are turned off for your workspace.,label,"iOS app, Routines tab",ios-app,settings,2026-12-14
+Sign in again to continue.,error,"iOS app, sign-in",ios-app,error,2026-12-14
+Ask Fernway,button,"desktop app, sidebar",desktop-app,answering,2026-12-14
+Open Assistant sidebar,label,"desktop app, menu bar",desktop-app,first-use,2026-12-14
+Press Ctrl+Space to ask from any app,label,"desktop app, onboarding",desktop-app,first-use,2026-12-14
+Ask about this screen,button,"desktop app, sidebar",desktop-app,answering,2026-12-14
+You're offline. Assistant needs a connection.,error,"desktop app, sidebar",desktop-app,error,2026-12-14
+Disable Assistant sidebar,label,"desktop app, settings",desktop-app,settings,2026-12-14
+Launch at login,label,"desktop app, settings",desktop-app,settings,2026-12-14
+Your account moves to the Basic plan when your trial ends.,label,"Fernway email, trial ending",email,upgrade,2026-12-14
+Your Routine has an answer,title,"Fernway email, Routine finished",email,answering,2026-12-14

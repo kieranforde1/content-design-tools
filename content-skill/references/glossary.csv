@@ -1,0 +1,46 @@
+term,status,use_instead,reason,definition,basis,source_url
+Fernway Assistant,use,,,The AI assistant that answers questions using a team's notes and files. Shortened to Assistant after first use.,published,https://fernway.example/brand/voice
+Assistant,use,,,Short for Fernway Assistant.,observed,https://fernway.example/help/what-is-assistant
+AI helper,avoid,Assistant,it's a description where the product has a name,,recommendation,
+Collections,use,,,Groups of notes and files that choose who can see them and what Assistant reads. Called Folders before March 2026. A collection in general is lower case.,published,https://fernway.example/blog/folders-are-now-collections
+Folders,deprecated,Collections,Folders were renamed Collections in March 2026,,published,https://fernway.example/blog/folders-are-now-collections
+Routines,use,,,A question Assistant asks on a schedule. Existing Automations moved to Routines automatically.,published,https://fernway.example/blog/introducing-routines
+Automations,deprecated,Routines,Automations were renamed Routines in January 2026,,published,https://fernway.example/blog/introducing-routines
+Deep Search,use,,,"An Assistant mode that reads more of the workspace before it answers, for questions that need many notes.",observed,https://fernway.example/help/deep-search
+Connectors,use,,,"Links to other apps, such as Google Drive and Slack, so Assistant can read them. A connector in general is lower case.",observed,https://fernway.example/help/connect-google-drive
+Integrations,avoid,Connectors,the settings page and the help call them Connectors,,recommendation,
+conversation,use,,,"A question and its follow-ups. People see ""conversation"" in the app.",observed,https://fernway.example/help/what-is-assistant
+thread,avoid,conversation,the app calls it a conversation,,recommendation,
+Developer Console,use,,,Where developers create API keys and see usage.,observed,https://fernway.example/docs/api-keys
+Dev Portal,avoid,Developer Console,it's another name for the Developer Console,,recommendation,
+API Dashboard,avoid,Developer Console,it's another name for the Developer Console,,recommendation,
+API key,use,,,A secret that lets a program call the Fernway API for one workspace.,observed,https://fernway.example/docs/api-keys
+workspace,use,,,"Where a team's notes, files and collections live. Everyone invited joins the same workspace.",observed,https://fernway.example/help/getting-started
+workspace admin,use,,,"A member who can invite people, manage billing and turn features on or off.",observed,https://fernway.example/help/roles
+workspace administrator,avoid,workspace admin,the roles table calls it workspace admin,,recommendation,
+org admin,avoid,workspace admin,members only see the workspace admin role,,recommendation,
+administrator,avoid,workspace admin,it doesn't say which admin,,recommendation,
+Free plan,use,,,The plan with no charge. Called the Basic plan before.,observed,https://fernway.example/help/plans-and-billing
+Basic plan,deprecated,Free plan,the Basic plan is now called the Free plan,,published,https://fernway.example/help/plans-and-billing
+Fernway Plus,use,,,The paid plan for one person who uses Assistant every day.,observed,https://fernway.example/pricing
+Fernway Team,use,,,The paid plan for teams who share collections.,observed,https://fernway.example/pricing
+Fernway Enterprise,use,,,"The plan for organizations, with SSO and admin controls.",observed,https://fernway.example/pricing
+file uploads,use,,,"Files added to a note or collection so Assistant can read them. A generic feature, so lower case.",observed,https://fernway.example/help/file-uploads
+Enterprise-grade,avoid,,"it claims a standard without saying which. Name the controls instead, such as SSO or SOC 2",,recommendation,
+disable,avoid,turn off,"it could have ableist connotations, and 'turn off' is plainer",,recommendation,
+disabled,avoid,turned off,"it could have ableist connotations, and 'turned off' is plainer",,recommendation,
+disabling,avoid,turning off,"it could have ableist connotations, and 'turning off' is plainer",,recommendation,
+enable,avoid,turn on,'turn on' is plainer and matches 'turn off',,recommendation,
+enabled,avoid,turned on,'turned on' is plainer and matches 'turned off',,recommendation,
+whitelist,avoid,allowlist,it ties good and bad to white and black,,recommendation,
+blacklist,avoid,blocklist,it ties good and bad to white and black,,recommendation,
+master,avoid,main,it carries the history of slavery,,recommendation,
+sanity check,avoid,quick check,it can be hurtful to people with mental illness,,recommendation,
+kill,avoid,"stop, end",it's violent where a plainer word works,,recommendation,
+killed,avoid,"stopped, ended",it's violent where a plainer word works,,recommendation,
+leverage,avoid,use,it's jargon for 'use',,recommendation,
+leveraging,avoid,using,it's jargon for 'use',,recommendation,
+simply,avoid,,"it tells people a task is easy, which they may not find. Delete the word",,recommendation,
+seamlessly,avoid,,it promises an experience instead of saying what happens. Delete the word or say what happens,,recommendation,
+comprehensive,avoid,"complete, full",it doesn't say what's covered,,recommendation,
+robust,avoid,reliable,it doesn't say what makes it reliable,,recommendation,

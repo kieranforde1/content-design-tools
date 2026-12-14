@@ -1,19 +1,19 @@
 {
-  "_comment": "Invented UI strings for the CI gate. Every string here follows the pplx-content glossary, so check_text.py must pass this file.",
-  "sessions": {
-    "title": "Sessions",
-    "empty": "No sessions yet. Ask a question to start one.",
-    "share": "Share this session with your team."
+  "_comment": "Invented UI strings for the CI gate. Every string here follows the content-skill glossary, so check_text.py must pass this file.",
+  "conversations": {
+    "title": "Conversations",
+    "empty": "No conversations yet. Ask a question to start one.",
+    "share": "Share this conversation with your team."
   },
-  "projects": {
-    "title": "Projects",
-    "intro": "A project keeps related sessions, files and instructions together."
+  "collections": {
+    "title": "Collections",
+    "intro": "A collection keeps related notes and files together."
   },
   "settings": {
-    "incognito": "Turn on Incognito mode to keep this search out of your history.",
-    "admin": "An organization admin has turned this off."
+    "deep_search": "Turn on Deep Search to read more of your workspace before Assistant answers.",
+    "admin": "Turned off by your workspace admin."
   },
   "integrations": {
-    "slack": "Reply in the Slack thread to continue the same session."
+    "slack": "Reply in the Slack thread to continue the same conversation."
   }
 }

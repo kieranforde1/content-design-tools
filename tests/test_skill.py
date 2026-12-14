@@ -139,7 +139,7 @@ def test_examples_are_added_only_when_the_company_has_them(tmp_path: Path) -> No
 
 def test_committed_do_examples_pass_the_check_script(tmp_path: Path) -> None:
     """The skill mustn't tell a writer to write something its own script flags."""
-    folder = skill.skill_dir(config.load("perplexity", REPO_ROOT))
+    folder = skill.skill_dir(config.load("fernway", REPO_ROOT))
     lines = (folder / "references" / "examples.md").read_text().splitlines()
     rows = [line.strip("|").split("|") for line in lines if line.startswith("| ")]
     good = [c[1].strip() for c in rows if c[0].strip() not in ("Don't", "---")]
@@ -163,7 +163,7 @@ def test_words_to_avoid_are_in_alphabetical_order(built: Path) -> None:
 def test_the_config_names_the_skill_and_its_folder(tmp_path: Path) -> None:
     target = write_target(tmp_path)
     assert skill.skill_dir(target) == tmp_path / "content-standards"
-    assert config.load("perplexity", REPO_ROOT).skill_name == "pplx-content"
+    assert config.load("fernway", REPO_ROOT).skill_name == "content-skill"
 
 
 def test_script_flags_each_case(built: Path) -> None:
@@ -300,12 +300,12 @@ def test_script_and_check_agree(built: Path, tmp_path: Path) -> None:
 
 # The committed skill.
 
-COMMITTED = REPO_ROOT / config.load("perplexity", REPO_ROOT).skill_name
+COMMITTED = REPO_ROOT / config.load("fernway", REPO_ROOT).skill_name
 
 
 def test_committed_skill_matches_a_fresh_build() -> None:
-    """If this fails, run `uv run content skill --target perplexity` and commit the result."""
-    fresh = skill.render(config.load("perplexity", REPO_ROOT))
+    """If this fails, run `uv run content skill --target fernway` and commit the result."""
+    fresh = skill.render(config.load("fernway", REPO_ROOT))
     on_disk = {
         str(p.relative_to(COMMITTED)): p.read_text(encoding="utf-8")
         for p in COMMITTED.rglob("*")
@@ -331,10 +331,10 @@ def test_committed_skill_quotes_are_short(name: str) -> None:
 
 
 def test_committed_skill_has_no_long_excerpt_from_the_cache() -> None:
-    """No run of 21 words in the skill matches the full text of any Perplexity string.
+    """No run of 21 words in the skill matches the full text of any company string.
 
     Only runs where the local cache is there (it's gitignored, so not in CI)."""
-    full_text = config.load("perplexity", REPO_ROOT).full_text
+    full_text = config.load("fernway", REPO_ROOT).full_text
     if not full_text.exists():
         pytest.skip("no local cache")
     size = strings.EXCERPT_MAX_WORDS + 1
@@ -353,12 +353,12 @@ def test_committed_skill_has_no_long_excerpt_from_the_cache() -> None:
 # Ordinary sentences a writer might send. Each word here is in the glossary, but means
 # something else in this sentence, so the committed skill must pass all of them.
 ORDINARY = [
-    "Focus on the sources you trust.",
+    "Save it to a folder on your desktop.",
     "This enables you to save time.",
     "Reply in the Slack thread.",
-    "Sign in to the admin portal.",
+    "Reply to the email thread.",
     "Master the basics first.",
-    "Turn on Incognito mode.",
+    "Turn on Deep Search.",
 ]
 
 
@@ -393,7 +393,7 @@ def test_skill_md_stays_short(built: Path) -> None:
     guidance for rare jobs live in references/. The committed copy is held to the same limit."""
     limit = 150
     assert len((built / "SKILL.md").read_text().splitlines()) <= limit
-    committed = REPO_ROOT / "pplx-content" / "SKILL.md"
+    committed = REPO_ROOT / "content-skill" / "SKILL.md"
     assert len(committed.read_text().splitlines()) <= limit
 
 

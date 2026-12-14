@@ -1,5 +1,5 @@
 // The "Test a line of copy" box on the Words to fix tab. This is a JavaScript copy of the matching in
-// matching.py, which the check uses and the pplx-content skill ships. A test runs both over
+// matching.py, which the check uses and the content-skill skill ships. A test runs both over
 // every committed excerpt and fails if they ever disagree, so change the two files together.
 // `content view` pastes this file into the viewer, so it can't contain a closing script tag.
 function checkText(text, entries, company, exceptions) {
@@ -38,7 +38,7 @@ function checkText(text, entries, company, exceptions) {
     return new RegExp("\\b(?:" + escapeRegex(company) + "\\s+)?" + body + "(?:es|s)?\\b", "gi");
   }
 
-  // A match inside a file name, URL or code ID ("sonar-pro") isn't prose.
+  // A match inside a file name, URL or code ID ("helper-pro") isn't prose.
   function insideIdentifier(t, start, end) {
     var before = start > 0 ? t.charAt(start - 1) : "";
     var after = end < t.length ? t.charAt(end) : "";
@@ -98,7 +98,7 @@ function checkText(text, entries, company, exceptions) {
     if (start === 0 || SENTENCE_BREAK.test(t.slice(0, start))) allowed.push(upperFirst(base));
     if (heading) allowed.push(words(base).map(upperFirst).join(" "));
     var lowered = allowed.map(function (a) { return a.toLowerCase(); });
-    // "Pro Searches" loses only its "s" in shape(), leaving "Pro Searche".
+    // "Deep Searches" loses only its "s" in shape(), leaving "Deep Searche".
     if (written.slice(-1) === "e" && lowered.indexOf(written.slice(0, -1).toLowerCase()) !== -1) {
       written = written.slice(0, -1);
     }
@@ -138,7 +138,7 @@ function checkText(text, entries, company, exceptions) {
     entries.forEach(function (entry) {
       var term = entry.term;
       var status = entry.status;
-      // A longer glossary term that contains this one ("API Portal" holds "portal")
+      // A longer glossary term that contains this one ("Dev Portal" holds "portal")
       // already reports those words, so they aren't reported twice. As in
       // matching.longer_spans, it only claims words where it is itself a use.
       var longer = [];
@@ -197,7 +197,7 @@ function checkText(text, entries, company, exceptions) {
   return { lines: lines, problems: found };
 }
 
-// The replacement in the same form as the flagged word, so "Spaces" becomes "Projects" and
+// The replacement in the same form as the flagged word, so "Folders" becomes "Collections" and
 // "enables" becomes "turns on". Used for the suggested fixes on the Words to fix tab.
 var VERBS = ["enable", "disable", "kill", "leverage"];
 
@@ -209,7 +209,7 @@ function agree(form, term, option, company) {
   var t = squash(term);
   var prefix = "";
   if (c && f.indexOf(c) === 0 && t.indexOf(c) !== 0) {
-    // A company name in front of the flagged word stays: "Perplexity enables" keeps it.
+    // A company name in front of the flagged word stays: "Fernway enables" keeps it.
     f = f.slice(c.length);
     if (squash(option).indexOf(c) !== 0) prefix = company + " ";
   } else if (c && t.indexOf(c) === 0 && f.indexOf(c) !== 0 && option === term) {

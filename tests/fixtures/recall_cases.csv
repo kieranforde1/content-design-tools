@@ -1,53 +1,48 @@
 text,expected_terms
-Disabled accounts can't sign in.,Disabled
-This setting is disabled for your plan.,Disabled
+Disabled accounts can't sign in.,disabled
+This setting is disabled for your plan.,disabled
 Enable the toggle to continue.,enable
-Enabling this option shares your location.,enabling
+Disabling this option hides your notes.,disabling
 Simply tap the icon.,simply
-Your Spaces are now Projects.,Space
-Open the API Portal to copy your key.,API Portal
-Visit the portal to manage billing.,portal
+Your Folders are now Collections.,Folders
+Open the Dev Portal to copy your key.,Dev Portal
+See usage in the API Dashboard.,API Dashboard
 Add the domain to the whitelist.,whitelist
+Add the domain to the blacklist.,blacklist
 The master switch is on the left.,master
 Run a sanity check before you send.,sanity check
 We kill the process if it hangs.,kill
-A comprehensive guide to Projects.,comprehensive
+The request was killed after a minute.,killed
+A comprehensive guide to collections.,comprehensive
 We leverage several sources.,leverage
+Leveraging your notes saves time.,leveraging
 A robust answer engine.,robust
+Answers arrive seamlessly.,seamlessly
 Start a new thread to continue.,thread
-Ask your Enterprise admin for access.,Enterprise admin
-Ask your organization administrator for access.,organization administrator
-Ask your org admin.,org admin
-Create an API Group for your team.,API Group
-Create an Audit API key.,Audit API key
-Open the sidecar to keep chatting.,sidecar
-Turn on Auto reload to avoid running out.,Auto reload
-Sonar models are retired.,Sonar
-Use Focus to pick sources.,Focus
-Choose a preset for your task.,preset
-Connect your SharePoint connector.,SharePoint connector
-Sign in with Azure AD.,Azure AD
-Browse the Workflows page.,Workflows
+Ask your org admin for access.,org admin
+Ask your workspace administrator for access.,workspace administrator
+Contact your administrator.,administrator
+Set up Automations for your team.,Automations
+Your plan moves to the Basic plan.,Basic plan
+Ask the AI helper a question.,AI helper
 Enterprise-grade security for teams.,Enterprise-grade
+Open Integrations in Settings.,Integrations
 Create an API Key in the console.,API key
 Send it in the Api-key header.,API key
-Try Deep research today.,Deep Research
-Open Comet Browser.,Comet browser
-Open your Pro search results.,Pro Search
+Try Deep search today.,Deep Search
 Check File Uploads limits.,file uploads
-Visit the Help center.,Help Center
-Run an MCP Server locally.,MCP server
-Ask a question and get a cited answer.,
-Turn on notifications for Computer.,
-Your organization admin turned this off.,
-Open Settings to manage your Projects.,
+Open the Developer console.,Developer Console
+Ask a question and get an answer from your notes.,
+Turn on notifications for Routines.,
+Your workspace admin turned this off.,
+Open Settings to manage your Collections.,
 Use `enable_search` in the request body.,
 Join the Slack thread for updates.,
-Pro and Max plans include Computer.,
-Create a new project.,
-Leave a space between the words.,
+Fernway Plus and Fernway Team include Routines.,
+Create a new collection.,
+Put the notes in a folder on your computer.,
 Simply put we shipped it.,simply
-Status: DISABLED,Disabled
-Two Spaces remain.,Space
+Status: DISABLED,disabled
+Two Folders remain.,Folders
 Enable and disable the toggle.,enable;disable
 Your API keys are listed on the page.,

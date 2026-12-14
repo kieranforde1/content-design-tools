@@ -27,7 +27,7 @@ NOT_BUILT = "Not built yet. See ROADMAP.md"
 
 
 def _add_target(p: argparse.ArgumentParser) -> None:
-    p.add_argument("--target", default="perplexity", help="Config name in targets/")
+    p.add_argument("--target", default="fernway", help="Config name in targets/")
     p.add_argument("--root", type=Path, default=Path("."), help=argparse.SUPPRESS)
 
 
@@ -131,6 +131,14 @@ def main(argv: Sequence[str] | None = None) -> int:
     try:
         if args.command == "fetch":
             target = config.load(args.target, args.root)
+            if target.sample_site:
+                # Invented pages on this computer: no site owner to contact, no wait.
+                report = fetch.run(
+                    target, "sample site", get=fetch.folder_getter(target.sample_site),
+                    throttle=fetch.NoWait(), dry_run=args.dry_run, limit=args.limit,
+                    refresh=args.refresh,
+                )
+                return 1 if report.failed else 0
             contact = fetch.contact_from_env()
             report = fetch.run(
                 target, contact, dry_run=args.dry_run, limit=args.limit, refresh=args.refresh

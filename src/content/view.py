@@ -112,7 +112,7 @@ def string_parts(text: str, spans: list[tuple[int, int]]) -> list[tuple[str, boo
 
 
 # A word on the Patterns tab: letters and digits, with any hyphen, apostrophe or underscore
-# inside it, so "Expert-level" and "Perplexity's" are one word each.
+# inside it, so "Expert-level" and "Fernway's" are one word each.
 WORD = re.compile(r"\w+(?:['’-]\w+)*")
 
 
@@ -284,7 +284,7 @@ def how_to_use(note: str) -> str:
 
 
 # The surfaces a person reads inside the product, which the viewer can filter to.
-PRODUCT_SURFACES = ("web-app", "ios-app", "comet")
+PRODUCT_SURFACES = ("web-app", "ios-app", "desktop-app")
 
 
 def pattern_reasons(
@@ -306,7 +306,7 @@ def pattern_reasons(
             )
         ]
         for start, end, entry in hits:
-            # "portal" inside "API Portal" belongs to the longer term.
+            # "portal" inside "Dev Portal" belongs to the longer term.
             if any(s <= start and end <= e and e - s > end - start for s, e, _ in hits):
                 continue
             found.setdefault(
@@ -416,6 +416,7 @@ def build_data(
         "about": {
             "candidates": len(read_csv(target.data_dir / "term_candidates.csv")),
             "sample": sum(1 for r in precision.read(target) if r.get("right")),
+            "drawn": len(precision.read(target)),
         },
         "glossary": glossary_rows,
         "try_samples": list(target.try_samples),

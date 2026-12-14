@@ -161,7 +161,7 @@ def test_patterns_check_command(tmp_path: Path, capsys: pytest.CaptureFixture[st
 
 
 def test_places_belong_to_a_pattern_and_pass_the_glossary(tmp_path: Path) -> None:
-    target = config.load("perplexity")
+    target = config.load("fernway")
     places = pattern_table.read_places(target.pattern_places)
     ids = {p["pattern_id"] for p in pattern_table.read(target.pattern_table)}
     assert places and set(places) <= ids

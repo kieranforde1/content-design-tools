@@ -163,12 +163,12 @@ def patterns_section(
 
 
 def design_md_section(
-    entries: list[dict[str, str]], rows: list[dict[str, str]], company: str
+    entries: list[dict[str, str]], rows: list[dict[str, str]], company: str, skill_name: str
 ) -> str:
     """The "Voice & Content Strategy" section of a DESIGN.md (the format at
     github.com/google-labs-code/design.md), for a design system's own file. It is prose
     only, and covers what the glossary and the patterns settle: terms and shared strings.
-    Tone of voice is the Brand Hub's."""
+    Tone of voice belongs to the brand guidelines."""
 
     def quoted(words: list[str]) -> str:
         names = [f'"{w}"' for w in words]
@@ -194,11 +194,11 @@ def design_md_section(
     lines = [
         "## Voice & Content Strategy",
         "",
-        f"Built from {company}'s public text by `content skill`, unofficially. It covers terms and "
-        "shared strings. Tone of voice and brand expression belong to the Brand Hub.",
+        f"Built from {company}'s published text by `content skill`. It covers terms and "
+        "shared strings. Tone of voice and brand expression belong to the brand guidelines.",
         "",
         f"- **Terminology:** Use the glossary's term for every product, feature, plan, role and "
-        f"setting. {len(entries)} terms are settled in `pplx-content/references/glossary.csv`. "
+        f"setting. {len(entries)} terms are settled in `{skill_name}/references/glossary.csv`. "
         "Pick one word per concept and keep it.",
         "- **Retired names:** Write the current name.",
         *uses("deprecated"),
@@ -206,7 +206,7 @@ def design_md_section(
         *uses("avoid"),
         *([f"  - Reword without {quoted(reworded)}"] if reworded else []),
         f"- **Shared strings:** {len(rows)} messages have one string to reuse, in "
-        "`pplx-content/references/patterns.csv`. Use it word for word and fill only its slots.",
+        f"`{skill_name}/references/patterns.csv`. Use it word for word and fill only its slots.",
         *[f"  - `{r['pattern_id']}`: {r['message']}" for r in rows],
     ]
     return "\n".join(lines) + "\n"
@@ -241,7 +241,7 @@ def benchmark_prompts(
         word = list(avoided.values())[3]
         prompts.append(f"A request asks for '{word}' on a settings page. Answer as the rules say.")
     for e in entries:
-        # The company name in front doesn't count, so "Perplexity Pro" is one word here.
+        # The company name in front doesn't count, so "Fernway Plus" is one word here.
         words_in = e["term"].split()
         if words_in[0].lower() == company.lower():
             words_in = words_in[1:]
@@ -314,7 +314,7 @@ def render(target: Target) -> dict[str, str]:
     return {
         **split_template(text),
         **({"references/examples.md": examples.strip() + "\n"} if examples else {}),
-        "design-md-section.md": design_md_section(entries, rows, company),
+        "design-md-section.md": design_md_section(entries, rows, company, target.skill_name),
         "references/glossary.csv": to_csv(glossary.COLUMNS, entries),
         "references/patterns.csv": to_csv(PATTERN_COLUMNS, rows),
         "references/exceptions.csv": to_csv(EXCEPTION_COLUMNS, exception_rows(target)),
