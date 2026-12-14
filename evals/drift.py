@@ -8,8 +8,8 @@ from pathlib import Path
 from content import config, extract, glossary
 
 ROOT = Path(__file__).resolve().parent.parent
-target = config.load("perplexity", ROOT)
-DOCS = "https://docs.perplexity.ai"
+target = config.load("fernway", ROOT)
+DOCS = "https://fernway.example/docs/"
 
 fresh, full = extract.strings_from_cache(target)
 fresh = [s for s in fresh if s.source_url.startswith(DOCS)]

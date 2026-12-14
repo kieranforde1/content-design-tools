@@ -13,16 +13,16 @@ SENTENCES = {
         ("title", "Search API"),
         ("sentence", "Use the Search API to find pages with a query."),
         ("sentence", "Results come back with titles and with dates."),
-        ("sentence", "Move from Sonar to the Agent API when you can."),
+        ("sentence", "Move from Helper to the Assistant API when you can."),
         ("sentence", "Open SKILL.md to read the skill file."),
     ],
     "https://docs.example.com/b.md": [
         ("sentence", "Call the Search API with a filter."),
         ("sentence", "The search API returns ranked results with strings."),
-        ("sentence", "Every Agent API run can call tools with a budget."),
+        ("sentence", "Every Assistant API run can call tools with a budget."),
         ("sentence", "Check twice, With care, then test results with a script."),
-        ("sentence", "Code in Python calls the Agent API with one request."),
-        ("sentence", "The old sonar-pro model still answers Sonar requests."),
+        ("sentence", "Code in Python calls the Assistant API with one request."),
+        ("sentence", "The old helper-pro model still answers Helper requests."),
     ],
     "https://docs.example.com/cookbook/app.md": [
         ("sentence", "This tutorial uses the Search Api with an example app."),
@@ -41,11 +41,11 @@ def write_target(root: Path) -> config.Target:
         "    index: https://docs.example.com/llms.txt\n"
         "analysis_exclude: [/cookbook/]\n"
         "terms:\n"
-        "  seeds: [Agent API, Spaces]\n"
+        "  seeds: [Assistant API, Folders]\n"
         "  not_terms: [Python]\n"
         "  legacy_names:\n"
-        "    - old: Sonar\n"
-        "      current: Agent API\n"
+        "    - old: Helper\n"
+        "      current: Assistant API\n"
         "      source: https://docs.example.com/migrate.md\n"
     )
     target = config.load("example", root)
@@ -79,22 +79,22 @@ def test_variants_share_a_key() -> None:
 
 def test_identifiers_are_not_uses() -> None:
     assert inside_identifier("Open SKILL.md now", 5, 10)
-    assert inside_identifier("Use sonar-deep-research here", 10, 23)
-    assert inside_identifier("Set model to sonar-pro now", 13, 22)
-    assert not inside_identifier("Use Deep Research here", 4, 17)
+    assert inside_identifier("Use helper-deep-search here", 10, 23)
+    assert inside_identifier("Set model to helper-pro now", 13, 22)
+    assert not inside_identifier("Use Deep Search here", 4, 17)
 
 
 def test_possessives_share_the_key() -> None:
-    assert term_key("Agent API's", "Example") == term_key("Agent API", "Example")
-    assert term_key("Computer’s", "Example") == term_key("Computer", "Example")
+    assert term_key("Assistant API's", "Example") == term_key("Assistant API", "Example")
+    assert term_key("Collection’s", "Example") == term_key("Collection", "Example")
 
 
 def test_preferred_form_skips_surfaces_with_only_lowercase() -> None:
     cluster = terms.Cluster("deepresearch")
     cluster.form_by_surface["pricing"]["deep research"] = 1
-    cluster.form_by_surface["docs"]["Deep Research"] = 50
-    cluster.uses.update({"deep research": 1, "Deep Research": 50})
-    assert terms.preferred_form(cluster, "Example") == "Deep Research"
+    cluster.form_by_surface["docs"]["Deep Search"] = 50
+    cluster.uses.update({"deep research": 1, "Deep Search": 50})
+    assert terms.preferred_form(cluster, "Example") == "Deep Search"
 
 
 def test_names_are_proposed_with_their_variants(tmp_path: Path) -> None:
@@ -112,8 +112,8 @@ def test_names_are_proposed_with_their_variants(tmp_path: Path) -> None:
 def test_legacy_names_raise_a_question(tmp_path: Path) -> None:
     target = write_target(tmp_path)
     rows = by_term(terms.run(target, log=lambda _: None))
-    assert "'Sonar' still appears on 2 pages" in rows["Agent API"]["question"]
-    assert "https://docs.example.com/migrate.md" in rows["Agent API"]["question"]
+    assert "'Helper' still appears on 2 pages" in rows["Assistant API"]["question"]
+    assert "https://docs.example.com/migrate.md" in rows["Assistant API"]["question"]
 
 
 def test_general_words_and_not_terms_are_rejected_with_a_reason(tmp_path: Path) -> None:
@@ -123,7 +123,7 @@ def test_general_words_and_not_terms_are_rejected_with_a_reason(tmp_path: Path) 
     assert found["with"]["decision"] == "rejected"
     assert "general word" in found["with"]["reason"]
     assert found["python"]["reason"] == "on the not_terms list"
-    assert found["space"]["reason"] == "seed not found in first-party strings"
+    assert found["folder"]["reason"] == "seed not found in first-party strings"
     assert "skill" not in found or found["skill"]["decision"] != "proposed"
 
 
@@ -250,12 +250,12 @@ def test_a_form_counts_once_per_page_and_excerpt(tmp_path: Path) -> None:
     target = write_target(tmp_path)
     url = "https://docs.example.com/twice.md"
     add_rows(target, [
-        ("sentence", "The Agent API calls the Agent API again for you.", url),
-        ("heading", "The Agent API calls the Agent API again for you.", url),
+        ("sentence", "The Assistant API calls the Assistant API again for you.", url),
+        ("heading", "The Assistant API calls the Assistant API again for you.", url),
     ])
     before = int(by_term(terms.run(write_target(tmp_path / "plain"), log=lambda _: None))
-                 ["Agent API"]["uses"])
-    after = int(by_term(terms.run(target, log=lambda _: None))["Agent API"]["uses"])
+                 ["Assistant API"]["uses"])
+    after = int(by_term(terms.run(target, log=lambda _: None))["Assistant API"]["uses"])
     assert after == before + 1
 
 
@@ -312,12 +312,14 @@ def test_a_rejected_page_title_still_counts_the_term_inside_it(tmp_path: Path) -
     target = write_target(tmp_path)
     yaml_path = tmp_path / "targets" / "example.yaml"
     yaml_path.write_text(
-        yaml_path.read_text().replace("not_terms: [Python]", "not_terms: [Python, Agent API Guide]")
+        yaml_path.read_text().replace(
+            "not_terms: [Python]", "not_terms: [Python, Assistant API Guide]"
+        )
     )
     target = config.load("example", tmp_path)
     pages = [f"https://docs.example.com/guide{i}.md" for i in range(3)]
-    add_rows(target, [("nav", "Agent API Guide", u) for u in pages])
+    add_rows(target, [("nav", "Assistant API Guide", u) for u in pages])
     rows = by_term(terms.run(target, log=lambda _: None))
-    assert candidates(target)["agentapiguide"]["decision"] == "rejected"
+    assert candidates(target)["assistantapiguide"]["decision"] == "rejected"
     # Two pages from the shared fixture, plus the three guide pages.
-    assert rows["Agent API"]["pages"] == "5"
+    assert rows["Assistant API"]["pages"] == "5"

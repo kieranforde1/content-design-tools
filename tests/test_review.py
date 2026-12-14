@@ -170,7 +170,7 @@ def test_bad_app_strings_are_refused(
 GLOSSARY = [
     {"term": "Search API", "status": "use", "use_instead": "", "definition": "",
      "basis": "observed", "source_url": "https://docs.example.com/a"},
-    {"term": "Spaces", "status": "deprecated", "use_instead": "Projects", "definition": "",
+    {"term": "Folders", "status": "deprecated", "use_instead": "Collections", "definition": "",
      "basis": "observed", "source_url": ""},
 ]
 PROPOSAL_COLUMNS = ["section", "term", "change", *glossary.COLUMNS, "evidence_id", "note",
@@ -259,7 +259,7 @@ def test_applying_accepted_rows_updates_and_adds(server: tuple[str, config.Targe
     assert status == 200
     assert isinstance(result, dict) and result["applied"] == 2
     rows = glossary.read(target.glossary)
-    assert [r["term"] for r in rows] == ["Search API", "Spaces", "whitelist"]
+    assert [r["term"] for r in rows] == ["Search API", "Folders", "whitelist"]
     assert rows[0]["definition"] == "Returns ranked web results."
     assert rows[0]["source_url"] == "https://docs.example.com/a"
     assert rows[2]["use_instead"] == "allowlist"

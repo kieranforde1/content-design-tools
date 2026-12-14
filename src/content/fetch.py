@@ -23,9 +23,9 @@ from urllib.parse import quote, urlsplit
 from urllib.robotparser import RobotFileParser
 
 from content import REPO_URL, __version__
-from content.config import Target
+from content.config import SampleSite, Target
 
-BOT_NAME = "perplexity-content-design-tools"
+BOT_NAME = "content-design-tools"
 MAX_BYTES = 5_000_000
 MANIFEST_COLUMNS = ("url", "file", "surface", "fetched_on", "content_type")
 
@@ -75,6 +75,25 @@ def http_get(url: str, user_agent: str) -> Response:
         raise FetchError(f"Could not reach {url}: {e}") from e
 
 
+def folder_getter(site: SampleSite) -> Getter:
+    """Reads a sample site's pages from its folder, so a fictional company can be
+    collected like a real one, offline. /docs/quickstart is docs/quickstart.md, and a
+    path that already ends in .txt or .md is read as it is. A page that isn't there is a
+    404, like on the web, so the folder needs no robots.txt."""
+
+    def get(url: str, user_agent: str) -> Response:
+        path = urlsplit(url).path.strip("/") or "index"
+        if not path.endswith((".txt", ".md")):
+            path += ".md"
+        file = site.folder / path
+        if not file.is_file():
+            return Response(404, "text/plain", "")
+        content_type = "text/plain" if path.endswith(".txt") else "text/markdown"
+        return Response(200, content_type, file.read_text(encoding="utf-8"))
+
+    return get
+
+
 def contact_from_env() -> str:
     contact = os.environ.get("FETCH_CONTACT", "").strip()
     if not contact:
@@ -110,6 +129,13 @@ class Throttle:
             if remaining > 0:
                 self._sleep(remaining)
         self._last[host] = self._clock()
+
+
+class NoWait(Throttle):
+    """A throttle for a folder on this computer, where there's no server to be polite to."""
+
+    def wait(self, url: str, delay: float) -> None:
+        pass
 
 
 class Robots:

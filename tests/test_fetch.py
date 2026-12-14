@@ -222,3 +222,36 @@ def test_throttle_spaces_requests_per_host() -> None:
     throttle.wait("https://a.example.com/2", 1.5)
     throttle.wait("https://b.example.com/1", 1.5)
     assert slept == [1.5]
+
+
+def test_a_sample_site_is_read_from_its_folder(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """A fictional company's pages live in the repo, so fetch reads them from the folder,
+    offline, with no contact address needed."""
+    site = tmp_path / "site"
+    (site / "docs").mkdir(parents=True)
+    (site / "docs" / "llms.txt").write_text("- [A](https://example.test/docs/a): first\n")
+    (site / "docs" / "a.md").write_text("# A\n\nPage A says hello to everyone.")
+    (tmp_path / "targets").mkdir()
+    (tmp_path / "targets" / "example.yaml").write_text(
+        "name: example\n"
+        "sample_site:\n"
+        "  url: https://example.test/\n"
+        "  folder: site\n"
+        "sources:\n"
+        "  - name: docs\n"
+        "    surface: docs\n"
+        "    index: https://example.test/docs/llms.txt\n"
+    )
+    monkeypatch.delenv("FETCH_CONTACT", raising=False)
+    from content import cli
+
+    assert cli.main(["fetch", "--target", "example", "--root", str(tmp_path)]) == 0
+    t = config.load("example", tmp_path)
+    manifest = fetch.read_manifest(t.cache_dir)
+    assert list(manifest) == ["https://example.test/docs/a"]
+    page = t.cache_dir / manifest["https://example.test/docs/a"]["file"]
+    assert "hello" in page.read_text()
+    get = fetch.folder_getter(t.sample_site) if t.sample_site else None
+    assert get is not None and get("https://example.test/missing", "").status == 404

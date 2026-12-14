@@ -204,8 +204,8 @@ def chain(count: int, pairs: Iterable[tuple[int, int]]) -> list[list[int]]:
 
 def one_slot(variants: list[tuple[str, ...]]) -> bool:
     """True when every variant has the same words before and after one short gap, and
-    only the gap changes, as in "Connect Slack to Perplexity" and "Connect Google Drive
-    to Perplexity"."""
+    only the gap changes, as in "Connect Slack to Fernway" and "Connect Google Drive
+    to Fernway"."""
     shortest = min(len(v) for v in variants)
     start = 0
     while start < shortest and len({v[start] for v in variants}) == 1:
@@ -221,7 +221,7 @@ def reason_for(sentences: list[Sentence]) -> str:
     """link_text, template or message (rule 3).
 
     A group that holds a page title is the name of a page: the title itself, and the ways
-    other pages link to it ("See What is Pro Search?"). Names belong in terms, so the group
+    other pages link to it ("See What is Deep Search?"). Names belong in terms, so the group
     is link text. So is a group made only of navigation links.
     """
     if any("title" in s.kinds for s in sentences) or all(s.kinds == {"nav"} for s in sentences):
@@ -236,9 +236,9 @@ def plan_forms(
 ) -> dict[tuple[str, ...], str]:
     """Words to look for, and the plan each one names.
 
-    Each plan name also counts without the company name ("pro" for "Perplexity Pro"),
+    Each plan name also counts without the company name ("plus" for "Fernway Plus"),
     because the text often drops it. Other glossary terms map to "" so they can win a
-    longer match: "pro search" is Pro Search, not the Pro plan.
+    longer match: "team workspace" is a glossary term, not the Team plan.
     """
     forms: dict[tuple[str, ...], str] = {clean(t): "" for t in other_terms}
     for name in plan_names:
@@ -250,8 +250,8 @@ def plan_forms(
 
 
 def plans_in(words: tuple[str, ...], forms: dict[tuple[str, ...], str]) -> set[str]:
-    """Plan names in a sentence. The longest match wins, so "enterprise pro" is
-    Enterprise Pro, not Perplexity Pro."""
+    """Plan names in a sentence. The longest match wins, so "fernway team" is
+    Fernway Team, not a team in general."""
     found = set()
     longest = sorted((f for f in forms if f), key=len, reverse=True)
     i = 0

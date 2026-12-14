@@ -2,15 +2,15 @@
 
 How it works, step by step:
 
-1. **Candidates.** A run of capitalized words ("Search API", "Deep Research") is a
+1. **Candidates.** A run of capitalized words ("Search API", "Deep Search") is a
    candidate if it's capitalized mid-sentence, or in a page title or nav label. Seeds from
    the config are always considered. Parameter names are listed separately.
 2. **Cluster.** Forms that differ only by case, hyphens, spaces, a plural "s", a
-   possessive "'s" or a leading company name share one key. "Perplexity Search APIs" and
+   possessive "'s" or a leading company name share one key. "Fernway Search APIs" and
    "search API's" are both forms of "Search API".
 3. **Count** every form in every analyzed string, using the full text, not the excerpt.
    Each form counts once per page and excerpt. Matches inside file names, URLs and code
-   IDs (like "sonar-pro") don't count. Approved boilerplate counts on one page only.
+   IDs (like "helper-pro") don't count. Approved boilerplate counts on one page only.
 4. **Propose** a term if it's in a title or nav label, or on 2 or more pages, or on 2 or
    more surfaces. It's rejected if it's on the not_terms or third_party list, if it's a
    single word that is a month, unit or file format, if it's usually lowercase
@@ -46,14 +46,14 @@ from content.matching import (
 )
 from content.strings import String
 
-# When sources disagree, the higher one wins. The Brand Hub is the company's own published
+# When sources disagree, the higher one wins. The brand page is the company's own published
 # guidance, so it comes first. Changelog sits with the blog.
 AUTHORITY = (
-    "brand", "pricing", "docs", "help", "blog", "changelog", "web-app", "ios-app", "comet",
+    "brand", "pricing", "docs", "help", "blog", "changelog", "web-app", "ios-app", "desktop-app",
     "email",
 )
 
-# No apostrophes inside a word, so "Agent API's" is read as "Agent API".
+# No apostrophes inside a word, so "Assistant API's" is read as "Assistant API".
 CAP_WORD = r"[A-Z][A-Za-z0-9]*(?:-[A-Za-z0-9]+)*"
 CAP_RUN = re.compile(rf"\b{CAP_WORD}(?:[ -]{CAP_WORD}){{0,3}}\b")
 TOKEN = re.compile(r"[a-z0-9]+")
@@ -215,13 +215,13 @@ def count_uses(
 ) -> None:
     """Count every form of every cluster.
 
-    Each form counts once per page and excerpt, so a heading that says "Agent API Agent
+    Each form counts once per page and excerpt, so a heading that says "Assistant API Agent
     API" counts once. Text a person has approved as repeated boilerplate (the config's
     repeated_text) counts on one page only, not once per page it appears on.
 
     `not_names` are cluster keys from the not_terms list. They aren't names, so they don't
-    hide the names inside them: rejecting the page title "Agent API Quickstart" still lets
-    it count as a use of "Agent API".
+    hide the names inside them: rejecting the page title "Assistant API Quickstart" still lets
+    it count as a use of "Assistant API".
     """
     skip_claim = set(not_names)
     approved = {" ".join(r.split()) for r in repeated}
@@ -232,8 +232,8 @@ def count_uses(
 
     company_prefix = re.compile(rf"^{re.escape(company)}\s+", re.IGNORECASE)
     # Longer names are counted first and claim their place in the text. Example: in
-    # "Call the Agent API Models endpoint", "Agent API Models" is counted and claims those
-    # characters, so "Agent API" and "Agent" don't count the same words again.
+    # "Call the Assistant API Models endpoint", "Assistant API Models" is counted and claims those
+    # characters, so "Assistant API" and "Agent" don't count the same words again.
     claimed: dict[int, list[tuple[int, int]]] = defaultdict(list)
     longest_first = sorted(clusters.values(), key=lambda c: -len(c.label.split()))
 
@@ -254,8 +254,8 @@ def count_uses(
                     continue
                 form = match.group()
                 name_part = company_prefix.sub("", form)
-                # Only a written-as-a-name match claims its place. "with Comet" mustn't hide
-                # a use of "Comet". This happens before the checks below, so a skipped
+                # Only a written-as-a-name match claims its place. "with Slack" mustn't hide
+                # a use of "Slack". This happens before the checks below, so a skipped
                 # duplicate still stops shorter names counting inside it.
                 if (
                     len(words) > 1

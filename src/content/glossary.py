@@ -5,10 +5,10 @@ glossary_proposals.csv and click "Apply accepted" on the review page. No other c
 writes to it. It's what later checks test the public text against.
 
 Each row says how sure we can be about it:
-- published: Perplexity said it publicly, such as a migration guide that retires a name.
+- published: the company said it publicly, such as a migration guide that retires a name.
   source_url must point to where it said so.
-- observed: Perplexity's own public text uses the term this way.
-- recommendation: the reviewer's suggestion. It's never presented as Perplexity's rule.
+- observed: the company's own public text uses the term this way.
+- recommendation: the reviewer's suggestion. It's never presented as the company's rule.
 """
 
 from __future__ import annotations

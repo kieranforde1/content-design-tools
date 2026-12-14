@@ -50,8 +50,8 @@ def form_pattern(term: str, company: str) -> re.Pattern[str]:
 
 def inside_identifier(text: str, start: int, end: int) -> bool:
     """True for a match that's part of a file name, URL or code ID rather than prose:
-    the "SKILL" in "SKILL.md", the "deep-research" in "sonar-deep-research", and
-    "sonar-pro" on its own (a lowercase name joined by a hyphen is a model or tool ID)."""
+    the "SKILL" in "SKILL.md", the "deep-search" in "helper-deep-search", and
+    "helper-pro" on its own (a lowercase name joined by a hyphen is a model or tool ID)."""
     matched = text[start:end]
     before = text[start - 1] if start > 0 else ""
     after = text[end] if end < len(text) else ""
@@ -88,7 +88,7 @@ def longer_spans(
 ) -> list[tuple[int, int]]:
     """Where longer glossary terms that contain this one are used in the text.
 
-    "API Portal" and "portal" are both in the glossary. The words of "API Portal" belong
+    "Dev Portal" and "portal" are both in the glossary. The words of "Dev Portal" belong
     to the longer term, so "portal" inside it isn't reported as well. A longer term only
     claims words where it is itself a use: not inside an identifier, and not inside a
     phrase that names something else."""
@@ -189,7 +189,7 @@ def spelling_problem(
     if labels:
         allowed.add(title_case(base))
     lowered = {a.lower() for a in allowed}
-    # "Pro Searches" loses only its "s" in shape(), leaving "Pro Searche".
+    # "Deep Searches" loses only its "s" in shape(), leaving "Deep Searche".
     if written.endswith("e") and written[:-1].lower() in lowered:
         written = written[:-1]
     if written in allowed:

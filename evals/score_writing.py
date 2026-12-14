@@ -10,7 +10,7 @@ from pathlib import Path
 from content import config, glossary
 
 ROOT = Path(__file__).resolve().parent.parent
-target = config.load("perplexity", ROOT)
+target = config.load("fernway", ROOT)
 script = ROOT / "src" / "content" / "skill_check_text.py"
 spec = importlib.util.spec_from_file_location("ct", script)
 assert spec and spec.loader

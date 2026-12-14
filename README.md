@@ -1,20 +1,22 @@
-Unofficial: no affiliation with Perplexity.
+[See it live](https://kieranforde1.github.io/content-design-tools/)
 
-[See it live](https://kieranforde1.github.io/perplexity-content-design-tools/)
+# Content design tools
 
-# Perplexity content design tools
+Tools for keeping a product's language consistent. They find where the words don't agree
+(one thing with two names, a retired name still in use, the same message written five
+ways) and help new text get it right the first time.
 
-Tools for keeping Perplexity's product language consistent. They find where the words
-don't agree (one thing with two names, a retired name still in use, the same message
-written five ways) and help new text get it right the first time. They only use pages
-anyone can read without signing in.
+They run here on **Fernway**, a fictional company. Its docs, Help Center, blog, pricing
+and app text were written for this repo, with those problems planted in them, and live in
+[`sample-site/`](sample-site/README.md). Point the tools at a real company by adding a
+config in `targets/` that lists its public pages.
 
 | Tool | What it does | Where it is |
 | --- | --- | --- |
-| Glossary | The settled terms: what to use, what to avoid, what's retired and what each one means | [`data/perplexity/glossary.csv`](data/perplexity/glossary.csv) |
-| Check | Finds the public strings that break the glossary or a pattern, and can fail a build on new ones. The same text always gives the same result | `content check` |
-| Pattern finder | Finds messages written several ways, so each can become one string | `content patterns` and [`data/perplexity/patterns.csv`](data/perplexity/patterns.csv) |
-| pplx-content | A skill for writing new text with the glossary and the patterns, with a script that checks a draft | [`pplx-content/`](pplx-content/SKILL.md) |
+| Glossary | The settled terms: what to use, what to avoid, what's retired and what each one means | [`data/fernway/glossary.csv`](data/fernway/glossary.csv) |
+| Check | Finds the strings that break the glossary or a pattern, and can fail a build on new ones. The same text always gives the same result | `content check` |
+| Pattern finder | Finds messages written several ways, so each can become one string | `content patterns` and [`data/fernway/patterns.csv`](data/fernway/patterns.csv) |
+| content-skill | A skill for writing new text with the glossary and the patterns, with a script that checks a draft | [`content-skill/`](content-skill/SKILL.md) |
 | DESIGN.md | The viewer's design language in the [DESIGN.md format](https://github.com/google-labs-code/design.md), with a terms and strings section that `content skill` generates | [`DESIGN.md`](DESIGN.md) |
 | Viewer | Everything in one page: how it works, a test box, the terms with problems, the patterns, the glossary, the evals, a case study, the source data and how the tools were made | Open [`docs/index.html`](docs/index.html) in a browser |
 
@@ -22,12 +24,12 @@ anyone can read without signing in.
 
 ```mermaid
 flowchart LR
-  pages["Public pages<br>and typed app text"] --> table["Strings table"]
+  pages["Published pages<br>and app text"] --> table["Strings table"]
   table --> found["Words that vary<br>(content terms)"]
   found -- a person decides --> glossary["Glossary<br>+ patterns<br>+ exceptions"]
   glossary --> rules["One copy of the matching<br>(matching.py)"]
   rules --> site["content check<br>on the site"]
-  rules --> skill["pplx-content skill<br>on a draft"]
+  rules --> skill["content-skill<br>on a draft"]
   rules --> gate["Pre-commit and CI<br>on a strings file"]
   site --> sample["Precision sample<br>(a person marks it)"]
 ```
@@ -36,8 +38,9 @@ The glossary, the patterns and the exceptions are the source of truth, and a per
 writes all three. Everything to the right of them is generated and runs the same way
 each time.
 
-1. **Collect.** Crawl the public pages and split them into strings, each with a link to
-   where it came from. App text is transcribed from screenshots of normal use.
+1. **Collect.** Crawl the published pages and split them into strings, each with a link
+   to where it came from. App text is typed in or transcribed from screenshots of normal
+   use. For Fernway, the pages come from `sample-site/` and the app text is invented.
 2. **Define.** The tool lists the terms that are written more than one way. A person
    decides which to use, which to avoid and what each one means, and why. That's the
    glossary.
@@ -47,8 +50,8 @@ each time.
 4. **Patterns.** The tool groups sentences that say the same thing in different words. A
    person picks the real ones and writes one string to reuse, so a change made once
    reaches every page. The check then reports the pages that still say it another way.
-5. **Skills.** `content skill` turns the glossary and the patterns into the pplx-content
-   skill, so the glossary and patterns used to check the public text are the same ones used to write new
+5. **Skills.** `content skill` turns the glossary and the patterns into the
+   content-skill, so the glossary and patterns used to check the public text are the same ones used to write new
    text. Anyone can run its script on UI text in a prototype or in code, or build it into
    code review tools, such as PR checks.
 
@@ -61,21 +64,21 @@ Working on this with an AI tool, or contributing? Start with [AGENTS.md](AGENTS.
 The same check runs in four places, so a term the check flags on the site is flagged in a
 draft, before it ships:
 
-- **On any file.** `python pplx-content/scripts/check_text.py draft.md en.json` checks
+- **On any file.** `python content-skill/scripts/check_text.py draft.md en.json` checks
   Markdown, text and JSON strings files (each string by its key) and exits 1 if a word
   breaks the glossary. `--json` prints the problems for another tool to read. It needs
   only Python 3.9 or later.
-- **In another AI tool.** `pplx-content/instructions-for-other-tools.md` is a short
+- **In another AI tool.** `content-skill/instructions-for-other-tools.md` is a short
   version to copy into that tool's own instructions file, such as
   `.github/copilot-instructions.md` for GitHub Copilot and its code review, a Cursor rules
   file, `AGENTS.md` or `CLAUDE.md`. It tells the tool to run the script on changed text.
-- **Before a commit.** Another repo can add the `pplx-content` hook from
+- **Before a commit.** Another repo can add the `content-skill` hook from
   [`.pre-commit-hooks.yaml`](.pre-commit-hooks.yaml).
 - **In CI.** This repo's CI runs the script on
   [`tests/fixtures/sample_strings.json`](tests/fixtures/sample_strings.json), the way a
   product repo would.
 
-For the public site, `content check --baseline data/perplexity/findings.csv` writes nothing
+For the public site, `content check --baseline data/fernway/findings.csv` writes nothing
 and exits 1 only if a string has a problem that the committed findings don't already
 list. So the check can be switched on before the backlog is fixed. Phrases that contain a
 glossary word but mean something else ("Slack thread") are listed once in the config, and
@@ -83,12 +86,13 @@ the check, the script and the viewer's test box all skip them.
 
 ## Limits
 
-- Outside-in. Everything here comes from public, first-party pages, so the reasons behind
-  a choice aren't known. Where only the team can answer, the tools ask.
+- Fernway is invented. Its pages were written with the problems in them, so the demo
+  shows how the tools work, not how often a real site goes wrong.
+- Outside-in. On a real company, everything comes from public, first-party pages, so the
+  reasons behind a choice aren't known. Where only the team can answer, the tools ask.
 - A snapshot. Pages change. Each string records the date it was captured.
-- Paid-only features are covered only through their public help pages and launch posts.
 - App text is typed in by hand from normal use, or transcribed from screenshots of normal
-  use. Nothing automates the app, and screenshots aren't committed.
+  use. Nothing automates an app, and screenshots aren't committed.
 
 ## Status
 
@@ -97,16 +101,12 @@ All five steps work. Recommendations and scoring tone were scoped and then dropp
 
 Next, in order:
 
-1. **Add a pattern for the AI training answer** on connector pages. It needs the full cache.
-2. **Catch lowercase hyphenated words to avoid**, such as "auto top-up", which the check skips as code IDs.
+1. **Mark the precision sample**, so the evals can say how often the check is right.
+2. **Run the writing evals** on the Fernway glossary, with and without the skill.
 
-Open questions that only the Perplexity team can answer:
+Open questions for Fernway's team are on each pattern and in `data/fernway/terms.csv`.
 
-- Is "Pro Search" a name people should still learn, or only a plan limit?
-- Is the free Pro Search limit five a day or three?
-- Is "Ask thread" a deliberate name?
-
-[EVALS.md](EVALS.md) has four evals, which test whether the tools give right answers, with
+[EVALS.md](EVALS.md) has the evals, which test whether the tools give right answers, with
 each one's results and limits.
 
 ## Run it
@@ -118,20 +118,20 @@ your Python's list of trusted certificates may be out of date. Point `SSL_CERT_F
 current one, such as the one Homebrew's OpenSSL installs.
 
 ```bash
-export FETCH_CONTACT=you@example.com   # sent in the user agent so site owners can reach you
-uv run content fetch --target perplexity --dry-run
-uv run content fetch --target perplexity
-uv run content extract --target perplexity
-uv run content terms --target perplexity
-uv run content check --target perplexity
-uv run content view --target perplexity    # then open viewer/perplexity/index.html
-uv run content skill --target perplexity   # rebuilds pplx-content/
+uv run content fetch --target fernway      # reads sample-site/, no network needed
+uv run content extract --target fernway
+uv run content terms --target fernway
+uv run content check --target fernway
+uv run content view --target fernway    # then open viewer/fernway/index.html
+uv run content skill --target fernway   # rebuilds content-skill/
 ```
 
 `uv run content --help` lists the steps in order.
 
-`fetch` reads robots.txt and obeys it, waits at least a second between requests, and
-saves full pages to `cache/`, which is never committed. `extract` builds the strings
+For a real site, `fetch` needs `FETCH_CONTACT` set to an email address, which goes in the
+user agent so site owners can reach you. It reads robots.txt and obeys it, waits at least
+a second between requests, and saves full pages to `cache/`, which is never committed. A
+config with a `sample_site` folder, like Fernway's, is read from disk instead. `extract` builds the strings
 table from those pages. `terms` writes `data/<target>/terms.csv` for review and
 `term_candidates.csv`, which lists every candidate with its decision and the reason, so
 nothing is dropped silently.
@@ -142,7 +142,7 @@ the committed data alone. Its first tab, Try it, has a test box and explains the
 ### Review terms and add app strings
 
 ```bash
-uv run content review --target perplexity    # opens http://127.0.0.1:8765
+uv run content review --target fernway    # opens http://127.0.0.1:8765
 ```
 
 This opens the viewer with editing switched on:
@@ -164,8 +164,8 @@ for an avoid or retired row (the check quotes it), a definition, and its basis (
 recommendation). Only a person edits it.
 
 ```bash
-uv run content glossary --check --target perplexity   # reports problems by line
-uv run content check --target perplexity              # writes data/<target>/findings.csv
+uv run content glossary --check --target fernway   # reports problems by line
+uv run content check --target fernway              # writes data/<target>/findings.csv
 ```
 
 `check` reports where words to avoid and retired names still appear, one finding per
@@ -182,8 +182,8 @@ A pattern is a message said in more than one place that should read the same eac
 such as an instruction or a plan description.
 
 ```bash
-uv run content patterns --target perplexity           # writes cache/<target>/pattern_candidates.csv
-uv run content patterns --check --target perplexity   # checks the two pattern files by line
+uv run content patterns --target fernway           # writes cache/<target>/pattern_candidates.csv
+uv run content patterns --check --target fernway   # checks the two pattern files by line
 ```
 
 The candidate list quotes whole sentences, so it stays in `cache/`. A person decides
@@ -200,7 +200,7 @@ where you saw it: a web address, or a short description like "web app, sign-up s
 
 ```bash
 uv run content typed --template                  # the CSV header and two example rows
-uv run content typed --check --target perplexity # reports problems by line
+uv run content typed --check --target fernway # reports problems by line
 ```
 
 After adding strings, run `extract` and `terms` again to include them.
@@ -208,8 +208,8 @@ After adding strings, run `extract` and `terms` again to include them.
 ### How often the check is right
 
 ```bash
-uv run content sample --target perplexity            # draws data/<target>/precision_sample.csv
-uv run content sample --score --target perplexity    # counts the marked rows, by kind of problem
+uv run content sample --target fernway            # draws data/<target>/precision_sample.csv
+uv run content sample --score --target fernway    # counts the marked rows, by kind of problem
 ```
 
 The sample is about 100 flagged strings, the same every time it's drawn, with every kind
@@ -221,13 +221,9 @@ spreadsheet.
 
 ## Keep the work safe
 
-- **`cache/` holds the full text of the strings.** It's gitignored, because the repo
-  commits evidence (20 words at most per string), not a copy of the company's pages. The
-  capture from 2026-11-25 to 27 was lost, and the copy rebuilt on 2026-12-02 is partial,
-  because www.perplexity.ai challenges the crawler. Don't run `content extract`, `terms`
-  or `check` on the committed tables until the cache is complete, because they would count
-  from the partial copy. `view`, `review`, `skill` and the tests run from the committed
-  data. Keep a backup of `cache/` outside the repo.
+- **`cache/` holds the full text of the strings.** It's gitignored, because for a real
+  company the repo commits evidence (20 words at most per string), not a copy of its
+  pages. For Fernway, `content fetch` rebuilds it from `sample-site/` in a second.
 - **Set up another computer.** Run `uv sync`.
   Install Node, because the test that holds the viewer's JavaScript to the Python matching
   is skipped without it. Then run `uv run pytest -q`, `uv run ruff check .` and
@@ -235,12 +231,11 @@ spreadsheet.
 - **Rebuild the live page** after any change to the viewer or committed data:
 
   ```bash
-  uv run content view --target perplexity --evidence-only
-  cp viewer/perplexity/evidence.html docs/index.html
+  uv run content view --target fernway --evidence-only
+  cp viewer/fernway/evidence.html docs/index.html
   ```
 
 - **The viewer is published** with GitHub Pages from `docs/` on `main`, with a noindex tag.
-  The repo has no homepage link, so check the setting after any repo setting change.
 
 ## The strings table
 

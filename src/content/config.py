@@ -33,6 +33,15 @@ class Source:
 
 
 @dataclass(frozen=True)
+class SampleSite:
+    """A folder of invented pages that stands in for a website. `content fetch` reads a
+    page from the folder instead of the web when its URL starts with `url`."""
+
+    url: str
+    folder: Path
+
+
+@dataclass(frozen=True)
 class StageRule:
     match: str
     stage: str
@@ -113,6 +122,8 @@ class Target:
     # The skill's folder name (at the top of the repo) and its title.
     skill_name: str = "content-standards"
     skill_title: str = "Content standards"
+    # A fictional company's site, kept as files in the repo. None for a real website.
+    sample_site: SampleSite | None = None
 
     def stage_for(self, url: str) -> str:
         """First rule whose `match` text appears in the URL wins. No match means 'other'."""
@@ -260,6 +271,15 @@ def load(name: str, root: Path = Path(".")) -> Target:
         first=str(raw_patterns.get("first", "")),
     )
 
+    raw_site: dict[str, Any] = raw.get("sample_site") or {}
+    sample_site = None
+    if raw_site:
+        if not raw_site.get("url") or not raw_site.get("folder"):
+            raise ConfigError("sample_site needs a url and a folder")
+        sample_site = SampleSite(
+            url=str(raw_site["url"]).rstrip("/"), folder=root / raw_site["folder"]
+        )
+
     return Target(
         name=raw.get("name", name),
         display_name=raw.get("display_name", name),
@@ -278,4 +298,5 @@ def load(name: str, root: Path = Path(".")) -> Target:
         try_samples=tuple(raw.get("try_samples", [])),
         skill_name=str((raw.get("skill") or {}).get("name", Target.skill_name)),
         skill_title=str((raw.get("skill") or {}).get("title", Target.skill_title)),
+        sample_site=sample_site,
     )

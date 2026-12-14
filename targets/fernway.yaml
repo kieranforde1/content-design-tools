@@ -1,0 +1,227 @@
+# Target: Fernway, a fictional company. Its site is the folder sample-site/, so the tools
+# can be shown end to end without copying any real company's text.
+name: fernway
+display_name: Fernway
+
+# The site lives in the repo. `content fetch` reads these files instead of the web.
+sample_site:
+  url: https://fernway.example
+  folder: sample-site
+
+# Seconds between requests to the same site. Never lower than 1. Unused for a sample site.
+delay_seconds: 1.5
+
+# Sources in priority order.
+sources:
+  - name: api-docs
+    surface: docs
+    index: https://fernway.example/docs/llms.txt
+  - name: api-changelog
+    surface: changelog
+    urls:
+      - https://fernway.example/docs/changelog
+  - name: product-changelog
+    surface: changelog
+    urls:
+      - https://fernway.example/changelog/index
+      - https://fernway.example/changelog/2026-11
+      - https://fernway.example/changelog/2026-03
+      - https://fernway.example/changelog/2026-01
+  - name: help-center
+    surface: help
+    index: https://fernway.example/help/llms.txt
+  - name: pricing
+    surface: pricing
+    urls:
+      - https://fernway.example/pricing
+  - name: brand
+    surface: brand
+    urls:
+      - https://fernway.example/brand/voice
+  - name: blog
+    surface: blog
+    urls:
+      - https://fernway.example/blog/folders-are-now-collections
+      - https://fernway.example/blog/introducing-routines
+      - https://fernway.example/blog/assistant-for-teams
+
+# Which stage a page belongs to, matched against its URL. First match wins.
+# Anything unmatched is "other".
+stages:
+  - match: /quickstart
+    stage: first-use
+  - match: /getting-started
+    stage: first-use
+  - match: /pricing
+    stage: upgrade
+  - match: /plans-and-billing
+    stage: upgrade
+  - match: /rate-limits
+    stage: upgrade
+  - match: /errors
+    stage: error
+  - match: /troubleshooting
+    stage: error
+  - match: /api-keys
+    stage: settings
+  - match: /workspace-settings
+    stage: settings
+  - match: /roles
+    stage: settings
+
+# Lines repeated on every page that aren't product language.
+boilerplate: []
+
+# Pages that are collected but left out of analysis (terms, checks). Cookbook pages are
+# example apps, not product language.
+analysis_exclude:
+  - /docs/cookbook/
+
+terms:
+  # Names to look for even if they're never capitalized mid-sentence. A seed is only
+  # proposed if first-party strings actually use it.
+  seeds:
+    - Assistant
+    - Collections
+    - Routines
+    - Deep Search
+    - Connectors
+    - Developer Console
+  # Older names next to the name that replaced them, each with a first-party source.
+  legacy_names:
+    - old: Folders
+      current: Collections
+      source: https://fernway.example/blog/folders-are-now-collections
+    - old: Automations
+      current: Routines
+      source: https://fernway.example/blog/introducing-routines
+  # Capitalized words that aren't this company's terms: generic technical words,
+  # standards and formats. Logged as rejected, never dropped silently.
+  not_terms:
+    - API
+    - SDK
+    - HTTP
+    - HTTPS
+    - URL
+    - ID
+    - UTC
+    - AI
+    - IP
+    - JSON
+    - Python
+    - TypeScript
+    - Node
+    - Mac
+    - Windows
+    - Ctrl
+    - Cmd
+    - Space
+    - PDF
+    - Authorization
+    - Retry-After
+    - SOC
+    - Type II
+    - SSO
+    - SAML
+    - SCIM
+    - Member
+    - Owner
+    - Settings
+    - Members
+    - Features
+    - Billing
+    - Security
+    - Production
+    - Webhooks
+    - Upload
+    - Ask
+    - Invite
+    - Connect
+    - Create
+    - Reconnect
+    - Clear
+    - Brief
+    - Calm
+    - Honest
+    - Human
+  # Other companies' products and services.
+  third_party:
+    - Google
+    - Google Drive
+    - Slack
+    - GitHub
+    - Microsoft Teams
+    - Teams
+  # Excerpts approved as boilerplate: each counts on one page only, not once per page.
+  repeated_text: []
+  max_proposed: 60
+  # A term on fewer pages than this is "too few to tell", not "consistent".
+  consistent_min_pages: 3
+
+# Exceptions for `content check`, where a match isn't a mistake.
+check:
+  # A changelog records the past, so an old name there was right when it was written.
+  history_surfaces:
+    - changelog
+  # Pages about moving off an old name have to say it. The page that announces a rename
+  # (the glossary row's source_url) is skipped without being listed here.
+  rename_pages:
+    - /migrate-from-folders-api
+  # Glossary term -> phrases that contain the term but name something else.
+  other_things:
+    # Threads in other apps. Fernway calls its own a conversation.
+    thread:
+      - Slack thread
+      - email thread
+    # "Lets", not switching something on.
+    enable:
+      - enables you to
+    # A Git branch name, which the reader has to type as it is, and the verb.
+    master:
+      - main or master
+      - master the
+  # Glossary term -> pages that list it as a value shown on screen. Those pages have to
+  # match the product, so the change belongs on the screen first.
+  screen_value_pages:
+    enabled:
+      - /workspace-settings
+    disabled:
+      - /workspace-settings
+  # Glossary term -> pages where the word names something else all the way through.
+  other_meaning_pages:
+    thread:
+      # Slack threads, and the API's thread_id.
+      - /integrations/slack-bot
+      - /help/connect-slack
+
+# Settings for `content patterns`, which groups look-alike sentences.
+patterns:
+  min_overlap: 0.75
+  # The viewer lists this pattern first, because it's the strongest example.
+  first: assistant-definition
+  # Plan names from the glossary. Variants that name different plans disagree on a fact.
+  plan_names:
+    - Free plan
+    - Fernway Plus
+    - Fernway Team
+    - Fernway Enterprise
+
+# The committed strings table only fills in excerpts for evidence rows. The pages are
+# invented, so the cap only keeps the committed table the same shape as for a real company.
+max_committed_excerpts: 1000
+evidence_per_finding: 5
+
+# The strings offered under the viewer's test box, one of each kind of problem: a retired
+# name, capitals and a word to avoid. Each is a committed string from a public page.
+try_samples:
+  - Organize with Folders
+  - DeepSearch is available on Fernway Plus and above.
+  - Simply leverage the SDKs to get started even faster.
+
+# Invented app strings, written as if typed in from the web app, iOS app and desktop app.
+typed_strings: data/fernway/typed_strings.csv
+
+# The skill `content skill` builds, in a folder of this name at the top of the repo.
+skill:
+  name: content-skill
+  title: Fernway content

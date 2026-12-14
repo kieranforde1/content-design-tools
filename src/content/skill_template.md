@@ -1,6 +1,6 @@
 ---
 name: {{skill_name}}
-description: "Load when writing, checking, repairing or reviewing product text for {{display_name}}: navigation labels, buttons, headings, error messages, empty states, settings, docs pages and help articles. Also load when naming, renaming or retiring a feature, when a message is said in more than one place, and when checking a draft against the glossary. Brand voice and visual identity go to {{display_name}}'s published Brand Hub. Charts and data visuals go to {{display_name}}'s own chart skill, pplx-graph. Built from public sources, from the outside in. Unofficial."
+description: "Load when writing, checking, repairing or reviewing product text for {{display_name}}: navigation labels, buttons, headings, error messages, empty states, settings, docs pages and help articles. Also load when naming, renaming or retiring a feature, when a message is said in more than one place, and when checking a draft against the glossary. Brand voice and visual identity go to {{display_name}}'s brand guidelines. Built from published text by content skill."
 license: MIT
 compatibility: "Python 3.9 or later, standard library only, for scripts/check_text.py."
 metadata:
@@ -10,7 +10,7 @@ metadata:
   evidence_captured: '{{captured_from}} to {{captured_to}}'
 ---
 
-> Unofficial: built from {{display_name}}'s public, first-party text by an outside reviewer, not by {{display_name}}.
+> Built by `content skill` from {{display_name}}'s published text. Its terms and patterns are suggestions until the team agrees them.
 
 ## Four principles for every draft
 
@@ -30,15 +30,15 @@ metadata:
 
 ## Don't load this skill for
 
-- Brand voice, visual identity, logos and color. Use {{display_name}}'s published Brand Hub{{brand_link}}.
-- Charts, graphs and data visuals. Use pplx-graph, {{display_name}}'s own chart skill.
+- Brand voice, visual identity, logos and color. Use {{display_name}}'s brand guidelines{{brand_link}}.
+- Charts, graphs and data visuals.
 - Marketing campaigns, ads and social posts. The glossary and patterns don't cover them.
 - New legal, privacy or policy commitments. Where a pattern already says one, such as whether connector data trains AI models, use its string.
 - The style of AI model answers.
 
 ## Routing
 
-This skill owns terms, shared strings and the text check. Voice and brand expression defer to the Brand Hub, and charts defer to pplx-graph. Where this skill and the Brand Hub disagree, the Brand Hub wins, because {{display_name}} published it.
+This skill owns terms, shared strings and the text check. Voice and brand expression defer to the brand guidelines. Where this skill and the brand guidelines disagree, the brand guidelines win, because {{display_name}} published them.
 
 ## Tracks: decide before writing
 
@@ -46,7 +46,7 @@ The surface decides the track, and the track decides what matters most.
 
 | Surface | Track | What matters most |
 | --- | --- | --- |
-| web-app, ios-app, comet | product | Short labels and buttons that name the result. Errors say what happened and what to do next. |
+| web-app, ios-app, desktop-app | product | Short labels and buttons that name the result. Errors say what happened and what to do next. |
 | docs | docs | Exact names for products, endpoints and settings. Code values stay as they are, in backticks. |
 | help | help | Task-first headings and steps. The same message in the same words on every article. |
 
@@ -82,7 +82,7 @@ The contract decides every later choice. Its values match the strings table, so 
 
 ```json
 {
-  "surface": "web-app | ios-app | comet | docs | help",
+  "surface": "web-app | ios-app | desktop-app | docs | help",
   "stage": "{{stages}}",
   "reader": "Who reads this, and what they're trying to get done.",
   "message": "The one thing this text must say.",
@@ -178,13 +178,13 @@ Short, direct sentences, each pointing to a fix.
 
 ### Review questions
 
-Ask these of any draft. They're an outside reviewer's reading of the five principles on {{display_name}}'s Brand Hub, not questions {{display_name}} published.
+Ask these of any draft. They're a reviewer's reading of the five principles in {{display_name}}'s brand guidelines, not questions {{display_name}} published.
 
-- Powerful, made simple: can someone act on this without knowing how it works?
-- Curious, not conventional: does it sound written for this reader, or like any technology company?
-- Coherent, not identical: does this place need its own wording of the message?
-- Honest about what it does: does it promise more than the product does?
-- Crafted, not decorated: does every word do a job?
+- Clear: does it use the words people already know, and the same name every time?
+- Brief: does it stop once the reader can act?
+- Calm: does it explain a problem without blame or alarm, and give the next step?
+- Honest: does it promise more than the product does?
+- Human: does it read the way a helpful colleague would say it?
 
 <<< references/output.md >>>
 
@@ -261,13 +261,13 @@ Use these to test the skill. Most have an answer that the glossary or a pattern 
 
 `content skill` generates the whole folder from `glossary.csv`, `patterns.csv` and the config's exceptions in the tools repo, and copies the check's own matching into `check_text.py`. Don't edit it by hand. Change the glossary, the patterns or the exceptions and generate it again, so the check and the skill judge text the same way.
 
-SKILL.md follows the order of {{display_name}}'s public pplx-graph skill: principles first, when to load it, routing, tracks, when to stop, a way of working and a QA report. The changelog, critique language and test prompts have their own files here, which keeps SKILL.md under 150 lines. No text, fonts or assets from that package are included.
+SKILL.md runs principles first, then when to load it, routing, tracks, when to stop, a way of working and a QA report. The changelog, critique language and test prompts have their own files here, which keeps SKILL.md under 150 lines.
 
 <<< instructions-for-other-tools.md >>>
 
 # {{skill_title}}: instructions for AI tools
 
-> Unofficial: built from {{display_name}}'s public, first-party text by an outside reviewer, not by {{display_name}}.
+> Built by `content skill` from {{display_name}}'s published text. Its terms and patterns are suggestions until the team agrees them.
 
 When you write, change or review user-facing text for {{display_name}}:
 

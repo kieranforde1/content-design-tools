@@ -5,8 +5,8 @@
   // so `content view` doesn't replace this check when it fills in the data.
   if (raw === "__PAGE" + "_DATA__") {
     document.querySelector("main").textContent =
-      "This is the viewer template, with no data in it. Run `uv run content view --target perplexity` " +
-      "and open viewer/perplexity/index.html, or run `uv run content review --target perplexity`.";
+      "This is the viewer template, with no data in it. Run `uv run content view --target fernway` " +
+      "and open viewer/fernway/index.html, or run `uv run content review --target fernway`.";
     return;
   }
   var data = JSON.parse(raw);
@@ -40,7 +40,7 @@
   // Plain names for the values in the data files. The files keep their own values.
   var SURFACE_LABELS = {
     docs: "Docs", help: "Help Center", pricing: "Pricing", blog: "Blog", brand: "Brand pages",
-    changelog: "Changelog", "web-app": "Web app", "ios-app": "iOS app", comet: "Comet", email: "Email"
+    changelog: "Changelog", "web-app": "Web app", "ios-app": "iOS app", "desktop-app": "Desktop app", email: "Email"
   };
   var CATEGORY_LABELS = {
     "capitalization": "Capital letters",
@@ -488,7 +488,7 @@
     });
   });
 
-  // Test a line of copy: the same matching as the pplx-content skill's check_text.py, run on pasted text.
+  // Test a line of copy: the same matching as the content-skill skill's check_text.py, run on pasted text.
   var tryText = document.getElementById("try-text");
   var tryStatus = document.getElementById("try-status");
   var tryResult = document.getElementById("try-result");
@@ -554,7 +554,7 @@
   var ruleSurfaces = {};
   rules.forEach(function (r) { r.surfaces.forEach(function (s) { ruleSurfaces[s] = true; }); });
   // The surfaces a person reads inside the product, as in view.py's PRODUCT_SURFACES.
-  var PRODUCT_SURFACES = ["web-app", "ios-app", "comet"];
+  var PRODUCT_SURFACES = ["web-app", "ios-app", "desktop-app"];
   var PRODUCT = "product";
   ruleSurface.appendChild(el("option", { value: PRODUCT, text: "In the product only" }));
   // A row cut down to its in-product strings, or null if it has none.
@@ -956,7 +956,7 @@
   }
 
   if (data.editable) {
-    var appSurfaces = data.allowed.surface.filter(function (v) { return ["web-app", "ios-app", "comet", "email"].indexOf(v) !== -1; });
+    var appSurfaces = data.allowed.surface.filter(function (v) { return ["web-app", "ios-app", "desktop-app", "email"].indexOf(v) !== -1; });
     fillSelect("s-kind", data.allowed.kind.filter(function (v) { return v !== "parameter"; }), "button");
     fillSelect("s-surface", appSurfaces, "web-app");
     fillSelect("s-stage", data.allowed.stage, "other");
@@ -1065,11 +1065,11 @@
     }
     var steps = document.getElementById("steps");
     [
-      step("Collect.", "I crawled " + plural(o.pages, "public Perplexity page", "public Perplexity pages") +
-        " and took text from my screenshots of the product. Then I split it all into strings: " +
+      step("Collect.", "I collected " + plural(o.pages, "public " + company + " page", "public " + company + " pages") +
+        " and the text from its apps. Then I split it all into strings: " +
         "sentences, headings, API parameters, buttons, and so on."),
-      step("Define.", "I built a glossary of the major terms used across Perplexity content, and took some " +
-        "informed guesses at their definitions, retired names, and a list of words to avoid."),
+      step("Define.", "I built a glossary of the major terms used across " + company + " content, with their " +
+        "definitions, retired names, and a list of words to avoid."),
       step("Check.", "I built checks that compare strings with the glossary and the patterns. " +
         plural(o.breaking_strings, "string has", "strings have") + " at least one problem, like using a word to avoid, " +
         "using a retired name, or using inconsistent capital letters and spelling."),
@@ -1077,8 +1077,8 @@
         "shared strings, then picked the real ones as prototype patterns."),
       step("Skills.", [
         document.createTextNode(" I also packaged the glossary and patterns as the "),
-        el("a", { href: "https://github.com/kieranforde1/perplexity-content-design-tools/tree/main/pplx-content",
-          target: "_blank", rel: "noopener noreferrer", text: "pplx-content skill" }),
+        el("a", { href: "https://github.com/kieranforde1/content-design-tools/tree/main/content-skill",
+          target: "_blank", rel: "noopener noreferrer", text: "content skill" }),
         document.createTextNode(", which helps a writer or an AI tool use the right words and shared strings. " +
           "Its script catches term problems in a draft, in code or in a code review, before they ship.")
       ])
@@ -1088,7 +1088,7 @@
   // About: its counts come from the data, so they stay right after a re-run.
   function renderAbout() {
     var about = data.about || {};
-    var counts = { candidates: about.candidates, terms: data.terms.length, sample: about.sample };
+    var counts = { candidates: about.candidates, terms: data.terms.length, sample: about.sample, drawn: about.drawn };
     Array.prototype.forEach.call(document.querySelectorAll("[data-about]"), function (span) {
       var n = counts[span.getAttribute("data-about")];
       span.textContent = n === undefined ? "" : formatNumber(n);

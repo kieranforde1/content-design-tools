@@ -22,7 +22,7 @@ ENTRIES = [
     {"term": "Help Panel", "status": "use", "use_instead": ""},
     {"term": "Deep Dive", "status": "use", "use_instead": ""},
     {"term": "AI assistants", "status": "use", "use_instead": ""},
-    {"term": "Pro Search", "status": "use", "use_instead": ""},
+    {"term": "Deep Search", "status": "use", "use_instead": ""},
     {"term": "Gadget", "status": "deprecated", "use_instead": "Tool"},
     {"term": "disabled", "status": "avoid", "use_instead": "turned off"},
     {"term": "Admin Portal", "status": "avoid", "use_instead": "Admin Console"},
@@ -37,7 +37,7 @@ The help panel opens on the right.
 # Using The help panel
 Open the Example Help Panel. Then try the Help-Panel.
 Ask the AI Assistant. Ask the AI assistants. Ask the AI Assistants.
-Run a Pro Searches job, then a pro-search, then ProSearch.
+Run a Deep Searches job, then a deep-search, then DeepSearch.
 The Gadget is old. A gadget is a general word. Two Gadgets.
 This is disabled. It was Disabled. Simply do it.
 The Admin Portal has a portal. See admin-portal.png and a portal/page.
@@ -103,14 +103,14 @@ def test_javascript_matches_the_skill_script() -> None:
 def test_javascript_matches_the_skill_script_on_the_real_rules() -> None:
     """The real glossary and exceptions, run over every committed excerpt, so a rule
     that only shows up in real text can't make the two checkers disagree."""
-    target = config.load("perplexity", REPO_ROOT)
+    target = config.load("fernway", REPO_ROOT)
     entries = glossary.read(target.glossary)
     exceptions = {t: list(p) for t, p in target.check.other_things.items()}
     with (target.data_dir / "strings.csv").open(newline="", encoding="utf-8") as f:
         excerpts = [r["excerpt"] for r in csv.DictReader(f) if r["excerpt"].strip()]
     text = "\n".join(" ".join(e.split()) for e in excerpts)
     expected, got = both_checkers(text, entries, target.display_name, exceptions)
-    assert len(expected) > 100, "real excerpts should break plenty of rules"
+    assert len(expected) > 50, "real excerpts should break plenty of rules"
     assert got == expected
 
 
@@ -127,7 +127,7 @@ def rule(kind: str, term: str, texts: list[str]) -> dict[str, object]:
 def test_chosen_samples_are_public_strings_with_a_problem(tmp_path: Path) -> None:
     """The page says the samples come from public pages, and a sample that passes the check
     would look broken."""
-    target = config.load("perplexity", REPO_ROOT)
+    target = config.load("fernway", REPO_ROOT)
     assert len(target.try_samples) == 3
     with target.public_strings.open(newline="", encoding="utf-8") as f:
         public = {r["excerpt"] for r in csv.DictReader(f) if r["method"] == "crawl"}
@@ -152,7 +152,7 @@ def test_samples_are_flagged_strings_from_the_rules() -> None:
         {"standard_id": "pattern:p1", "kind": "pattern", "term": "p1",
          "strings": [{"parts": [["Ask the AI Assistant.", False]]}]},
         rule("write", "Help Panel", ["Turn on the help Panel."]),
-        rule("write", "Pro Search", ["Run a ProSearch."]),
+        rule("write", "Deep Search", ["Run a DeepSearch."]),
         rule("avoid", "Admin Portal", ["The Admin Portal opens."]),
     ]
     script = (
@@ -187,17 +187,17 @@ def test_no_replacement_where_a_neighbor_is_already_the_replacement() -> None:
 @NODE
 def test_a_suggested_fix_keeps_the_form_of_the_flagged_word() -> None:
     cases = [
-        ("Spaces", "Space", "Project", "Projects"),
+        ("Folders", "Folder", "Collection", "Collections"),
         ("presets", "preset", "effort level", "effort levels"),
         ("enables", "enable", "turn on", "turns on"),
         ("enable", "enable", "lets", "let"),
         ("enables", "enable", "lets", "lets"),
         ("Workflow", "Workflows", "Skills", "Skill"),
         ("API Keys", "API key", "API key", "API keys"),
-        ("Pro searches", "Pro Search", "Pro Search", "Pro Searches"),
+        ("Deep searches", "Deep Search", "Deep Search", "Deep Searches"),
         ("seat tier cap", "seat-tier caps", "usage limits", "usage limit"),
         ("Focus", "Focus", "Choose sources", "Choose sources"),
-        ("Example API Portals", "API Portal", "API Console", "Example API Consoles"),
+        ("Example Dev Portals", "Dev Portal", "Developer Console", "Example Developer Consoles"),
         ("Example enables", "enable", "turn on", "Example turns on"),
         ("API platform", "Example API Platform", "Example API Platform", "API Platform"),
     ]

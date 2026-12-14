@@ -11,11 +11,11 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 
 
 def test_real_target_loads() -> None:
-    t = config.load("perplexity", REPO_ROOT)
+    t = config.load("fernway", REPO_ROOT)
     assert t.sources
     assert t.delay_seconds >= config.MIN_DELAY_SECONDS
-    assert t.stage_for("https://docs.perplexity.ai/docs/agent-api/quickstart.md") == "first-use"
-    assert t.stage_for("https://docs.perplexity.ai/docs/anything-else.md") == "other"
+    assert t.stage_for("https://fernway.example/docs/quickstart") == "first-use"
+    assert t.stage_for("https://fernway.example/docs/anything-else") == "other"
 
 
 def test_unknown_surface_is_an_error(tmp_path: Path) -> None:

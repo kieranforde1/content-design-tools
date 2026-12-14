@@ -1,7 +1,7 @@
 {
-  "connectors.off": "Turned off by your organization. Ask your organization admin to turn it on.",
+  "connectors.off": "Turned off by your workspace admin. Ask your workspace admin to turn on Connectors.",
   "settings.sharing.title": "Sharing",
-  "settings.sharing.help": "Turn on sharing to let your team see this project.",
-  "settings.api.help": "Create an APIkey in the API Portal.",
-  "projects.empty": "No projects yet. Create a project to keep your searches together."
+  "settings.sharing.help": "Turn on sharing to let your team see this collection.",
+  "settings.api.help": "Create an APIkey in the Dev Portal.",
+  "collections.empty": "No collections yet. Create a collection to keep your notes together."
 }

@@ -1,0 +1,98 @@
+key,form,type,pages,surfaces,in_title_or_nav,seed,decision,reason
+assistant,Assistant,name,32,blog brand changelog desktop-app docs help pricing web-app,yes,yes,proposed,in a page title or nav label
+workspace,Workspace,name,29,changelog docs help ios-app pricing web-app,yes,,rejected,"capitalized in only 3% of 37 mid-sentence uses, so probably a general word"
+fernway,Fernway,name,26,blog brand desktop-app docs help pricing web-app,yes,,rejected,the company name itself
+collection,Collections,name,19,blog changelog docs help ios-app pricing web-app,yes,yes,proposed,in a page title or nav label
+plan,Plans,name,18,blog docs email help ios-app pricing web-app,yes,,rejected,"capitalized in only 0% of 24 mid-sentence uses, so probably a general word"
+file,File,name,16,blog brand docs help ios-app web-app,yes,,rejected,"capitalized in only 0% of 21 mid-sentence uses, so probably a general word"
+what,What,name,16,brand changelog docs help pricing,yes,,rejected,"capitalized in only 0% of 9 mid-sentence uses, so probably a general word"
+routine,Routines,name,15,blog changelog docs help ios-app pricing web-app,yes,yes,proposed,in a page title or nav label
+create,Create,name,14,docs help web-app,yes,,rejected,on the not_terms list
+api,API,name,13,changelog docs,yes,,rejected,on the not_terms list
+setting,Settings,name,13,help web-app,yes,,rejected,on the not_terms list
+team,Fernway Team,name,13,blog brand docs help pricing web-app,,,rejected,"a third-party product, on the third_party list"
+connector,Connectors,name,11,docs help pricing web-app,yes,yes,proposed,in a page title or nav label
+deepsearch,Deep Search,name,11,changelog docs help ios-app pricing web-app,yes,yes,proposed,in a page title or nav label
+apikey,API Key,name,10,docs,,,proposed,on 10 pages
+folder,Folders,name,9,blog changelog docs help web-app,yes,,proposed,in a page title or nav label
+free,Free,name,9,docs help pricing web-app,,,proposed,on 9 pages
+plu,Fernway Plus,name,9,docs help pricing web-app,,,proposed,on 9 pages
+ai,AI,name,8,docs help pricing,,,rejected,on the not_terms list
+connect,Connect,name,7,blog help,,,rejected,on the not_terms list
+data,Data,name,7,help pricing,yes,,rejected,"capitalized in only 0% of 9 mid-sentence uses, so probably a general word"
+enterprise,Fernway Enterprise,name,7,docs help pricing,,,proposed,on 7 pages
+feature,Features,name,6,changelog docs help web-app,yes,,rejected,on the not_terms list
+automation,Automations,name,5,blog changelog docs help web-app,,,proposed,on 5 pages
+change,Change,name,5,blog docs help web-app,,,rejected,"capitalized in only 25% of 4 mid-sentence uses, so probably a general word"
+developerconsole,Developer Console,name,5,docs,,yes,proposed,on 5 pages
+error,Errors,name,5,docs,yes,,rejected,"capitalized in only 0% of 5 mid-sentence uses, so probably a general word"
+basic,Basic,name,4,docs email help,,,proposed,on 4 pages
+billing,Billing,name,4,help web-app,yes,,rejected,on the not_terms list
+mb,MB,name,4,docs help ios-app,,,rejected,a unit
+member,Members,name,4,help web-app,yes,,rejected,on the not_terms list
+sdk,SDK,name,4,docs,,,rejected,on the not_terms list
+slack,Slack,name,4,docs help,yes,,rejected,"a third-party product, on the third_party list"
+sso,SSO,name,4,docs help pricing,,,rejected,on the not_terms list
+true,True,name,4,changelog docs,,,rejected,"capitalized in only 25% of 4 mid-sentence uses, so probably a general word"
+upload,Upload,name,4,help ios-app,,,rejected,on the not_terms list
+deep,Deep,name,3,docs help ios-app,,,proposed,on 3 pages
+devportal,Dev Portal,name,3,docs,,,proposed,on 3 pages
+invite,Invite,name,3,help web-app,yes,,rejected,on the not_terms list
+march,March,name,3,changelog docs help,yes,,rejected,a month name
+september,September,name,3,changelog docs,,,rejected,a month name
+webhook,Webhooks,name,3,docs help,yes,,rejected,on the not_terms list
+apidashboard,API Dashboard,name,2,docs,,,proposed,on 2 pages
+assistantapi,Assistant API,name,2,changelog docs,yes,,proposed,in a page title or nav label
+cancel,Cancel,name,2,help web-app,yes,,proposed,in a page title or nav label
+changelog,Changelog,name,2,changelog,yes,,rejected,"never capitalized in running text, so a title or label, not a name"
+desktop,Desktop,name,2,changelog help,yes,,rejected,"never capitalized in running text, so a title or label, not a name"
+enterprisegrade,Enterprise-grade,name,2,help pricing,,,proposed,on 2 pages
+google,Google,name,2,help web-app,,,rejected,"a third-party product, on the third_party list"
+how,How,name,2,help,yes,,rejected,"never capitalized in running text, so a title or label, not a name"
+http,HTTP,name,2,docs,,,rejected,on the not_terms list
+january,January,name,2,changelog help,yes,,rejected,a month name
+mac,Mac,name,2,changelog help,,,rejected,on the not_terms list
+security,Security,name,2,help pricing,,,rejected,on the not_terms list
+single,Single,name,2,docs help,yes,,rejected,"never capitalized in running text, so a title or label, not a name"
+space,Space,name,2,desktop-app help,,,rejected,on the not_terms list
+window,Windows,name,2,changelog help,,,rejected,on the not_terms list
+authentication,Authentication,name,1,docs,yes,,rejected,"never capitalized in running text, so a title or label, not a name"
+authorization,Authorization,name,1,docs,,,rejected,on the not_terms list
+automationsapi,Automations API,name,1,changelog,,,rejected,"on 1 page only, and not in a title or nav label"
+build,Build,name,1,docs,yes,,rejected,"never capitalized in running text, so a title or label, not a name"
+cmd,Cmd,name,1,help,,,rejected,on the not_terms list
+collectionsapi,Collections API,name,1,docs,yes,,rejected,"never capitalized in running text, so a title or label, not a name"
+connectgithub,Connect GitHub,name,1,help,yes,,rejected,"never capitalized in running text, so a title or label, not a name"
+connectgoogledrive,Connect Google Drive,name,1,help,yes,,rejected,"never capitalized in running text, so a title or label, not a name"
+connectingslack,Connecting Slack,name,1,help,yes,,rejected,"never capitalized in running text, so a title or label, not a name"
+foldersapi,Folders API,name,1,docs,yes,,rejected,"never capitalized in running text, so a title or label, not a name"
+friday,Friday,name,1,blog,,,rejected,"on 1 page only, and not in a title or nav label"
+getting,Getting,name,1,help,yes,,rejected,"never capitalized in running text, so a title or label, not a name"
+googledrive,Google Drive,name,1,help,,,rejected,"a third-party product, on the third_party list"
+howfernway,How Fernway,name,1,brand,yes,,rejected,"never capitalized in running text, so a title or label, not a name"
+id,ID,name,1,docs,,,rejected,on the not_terms list
+integration,Integrations,name,1,help,,,rejected,"on 1 page only, and not in a title or nav label"
+introducingroutine,Introducing Routines,name,1,blog,yes,,rejected,"never capitalized in running text, so a title or label, not a name"
+ip,IP,name,1,docs,,,rejected,on the not_terms list
+microsoftteam,Microsoft Teams,name,1,help,yes,,rejected,"a third-party product, on the third_party list"
+migrate,Migrate,name,1,docs,yes,,rejected,"never capitalized in running text, so a title or label, not a name"
+node,Node,name,1,docs,,,rejected,on the not_terms list
+november,November,name,1,changelog,yes,,rejected,a month name
+pricing,Pricing,name,1,pricing,yes,,rejected,"never capitalized in running text, so a title or label, not a name"
+pythonsdk,Python SDK,name,1,docs,yes,,rejected,"never capitalized in running text, so a title or label, not a name"
+quickstart,Quickstart,name,1,docs,yes,,rejected,"never capitalized in running text, so a title or label, not a name"
+rate,Rate,name,1,docs,yes,,rejected,"never capitalized in running text, so a title or label, not a name"
+reconnect,Reconnect,name,1,help,,,rejected,on the not_terms list
+retryafter,Retry-After,name,1,docs,,,rejected,on the not_terms list
+role,Roles,name,1,help,yes,,rejected,"never capitalized in running text, so a title or label, not a name"
+routinesapi,Routines API,name,1,docs,yes,,rejected,"never capitalized in running text, so a title or label, not a name"
+saml,SAML,name,1,help,,,rejected,on the not_terms list
+scim,SCIM,name,1,help,,,rejected,on the not_terms list
+soc,SOC,name,1,help,,,rejected,on the not_terms list
+troubleshooting,Troubleshooting,name,1,help,yes,,rejected,"never capitalized in running text, so a title or label, not a name"
+typeii,Type II,name,1,help,,,rejected,on the not_terms list
+typescriptsdk,TypeScript SDK,name,1,docs,yes,,rejected,"never capitalized in running text, so a title or label, not a name"
+url,URL,name,1,docs,,,rejected,on the not_terms list
+utc,UTC,name,1,docs,,,rejected,on the not_terms list
+yourroutine,Your Routine,name,1,email,yes,,rejected,"never capitalized in running text, so a title or label, not a name"
+deepsearche,Deep Searches,name,0,,,,rejected,no uses

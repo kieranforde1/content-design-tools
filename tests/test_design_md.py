@@ -17,8 +17,8 @@ ORDER = [
     "Overview", "Colors", "Typography", "Layout", "Elevation & Depth", "Shapes",
     "Motion & Micro-interaction", "Voice & Content Strategy", "Components", "Do's and Don'ts",
 ]
-START = "<!-- generated from pplx-content/design-md-section.md by `content skill`: start -->\n"
-END = "\n<!-- generated from pplx-content/design-md-section.md by `content skill`: end -->"
+START = "<!-- generated from content-skill/design-md-section.md by `content skill`: start -->\n"
+END = "\n<!-- generated from content-skill/design-md-section.md by `content skill`: end -->"
 
 
 def luminance(hex_color: str) -> float:
@@ -62,5 +62,5 @@ def test_component_text_meets_contrast() -> None:
 
 
 def test_the_content_section_is_the_one_the_skill_generates() -> None:
-    generated = (REPO_ROOT / "pplx-content" / "design-md-section.md").read_text(encoding="utf-8")
+    generated = (REPO_ROOT / "content-skill" / "design-md-section.md").read_text(encoding="utf-8")
     assert START + generated.rstrip() + END in BODY

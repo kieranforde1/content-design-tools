@@ -1,0 +1,16 @@
+# Fernway API docs
+
+- [Quickstart](https://fernway.example/docs/quickstart): first request
+- [API keys](https://fernway.example/docs/api-keys): create and manage keys
+- [Authentication](https://fernway.example/docs/authentication): send your key
+- [Errors](https://fernway.example/docs/errors): error codes
+- [Rate limits](https://fernway.example/docs/rate-limits): limits by plan
+- [Assistant API](https://fernway.example/docs/assistant-api): ask questions over your notes
+- [Collections API](https://fernway.example/docs/collections-api): manage collections
+- [Routines API](https://fernway.example/docs/routines-api): scheduled routines
+- [Webhooks](https://fernway.example/docs/webhooks): events
+- [Python SDK](https://fernway.example/docs/sdk-python): Python
+- [TypeScript SDK](https://fernway.example/docs/sdk-typescript): TypeScript
+- [Slack bot](https://fernway.example/docs/integrations/slack-bot): build a Slack bot
+- [Migrate from the Folders API](https://fernway.example/docs/migrate-from-folders-api): move to Collections
+- [Cookbook: meeting notes app](https://fernway.example/docs/cookbook/meeting-notes): example app

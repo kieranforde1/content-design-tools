@@ -81,7 +81,7 @@ def uses_of(
 ) -> list[Use]:
     """Every use of a term in prose, in any spelling. Code parameters and matches inside
     file names, URLs or IDs don't count. Neither do matches inside a phrase that names
-    something else (the config's `other_things`), like "RTX PRO" for Perplexity Pro."""
+    something else (the config's `other_things`), like "main or master" for master."""
     pattern = form_pattern(term, company)
     words = strip_company(term.replace("-", " ").split(), company)
     first = words[0].lower()

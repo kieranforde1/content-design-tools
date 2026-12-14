@@ -6,18 +6,17 @@ when the eval has been run, with the date.
 
 ## 1. Precision of the check
 
-Status: run on 2026-12-02. The patterns were rewritten on 2026-12-03 and haven't been re-marked. The capitalization questions are open.
+Status: sample drawn on 2026-12-14, not marked yet.
 
 **Question.** When `content check` flags a string, is it a real problem?
 
-**Method.** `content sample` drew 102 flagged strings into
-`data/perplexity/precision_sample.csv`, spread across the terms and patterns. A person marks each one
+**Method.** `content sample` drew 99 flagged strings into
+`data/fernway/precision_sample.csv`, spread across the terms and patterns. A person marks each one
 in the review page's Precision sample tab: `right` is yes (a real problem) or no (the check
 is wrong), with a note where the answer isn't obvious. `content sample --score` counts the
 yes marks per term or pattern.
 
-**Reading the score.** The score is per kind of problem, not per term or pattern: 72 avoided term, 15
-capitalization, 6 retired name, 6 same message, 3 spelling or spacing. The smaller kinds
+**Reading the score.** The score is per kind of problem, not per term or pattern. Small kinds
 are too small to trust on their own, so `--score` prints a range beside each percentage
 (for 3 of 3 right it's 44% to 100%). Read the range, not the percentage. It also lists
 every string marked no with its note, which is the fix list.
@@ -30,36 +29,13 @@ won't redraw, since the file holds the owner's marks.
 **Limit.** One person marks, so there's no check on that person's own consistency. Say so
 when the number is shown.
 
-**Results (2026-12-02).** The owner marked 101 of the 102 strings. The one left blank is an
-`Organization settings` capitalization string.
-
-| Kind of problem | Right | Likely range |
-| --- | --- | --- |
-| Avoided term | 72 of 72 (100%) | 95% to 100% |
-| Retired name | 1 of 6 (17%) | 3% to 56% |
-| Spelling or spacing | 3 of 3 (100%) | 44% to 100% |
-| Capitalization | 11 of 14 (79%) | 52% to 92% |
-| Same message, different words | 1 of 6 (17%) | 3% to 56% |
-
-- **Words to avoid and spelling hold up.** The check is right on every one marked.
-- **Retired names were re-marked on 2026-12-03.** All six were first marked yes. Five were
-  "Fast Search", a current search type: only the code value `fast-search` is retired. The
-  owner had the five changed to no, which took the total from 93 to 88 of 101. "fast search"
-  is now an exception in the config. The first marks missed it because one person marked
-  and the glossary said the name was retired.
-- **Capitalization marks follow the glossary as it stands.** `AI models`, `File uploads` and
-  `Incognito mode` were marked no. The yes marks on `Comet Browser`, `File connectors`,
-  `Perplexity API Platform` and `MCP server` carry notes asking whether each is a branded
-  name. If the glossary changes, those marks need another look.
-- **Patterns are the weak spot.** In `plan-one-liners` the suggested string is much longer
-  than the strings it replaces. In `enterprise-data-protection` it joins two messages, so it
-  isn't equivalent to either. Both were narrowed to one message on 2026-12-03, after this
-  sample was marked.
-- **Limit.** One person marked, so there's no check on that person's own consistency.
+**Results.** Not marked yet. Fernway's pages were written with the problems in them, so
+on this site the sample mostly tests the config's exceptions, such as a Slack thread or a
+screen value.
 
 ## 2. Recall of the check
 
-Status: run on 2026-12-02 (`evals/recall.py`, fixtures in `tests/fixtures/recall_cases.csv`).
+Status: run on 2026-12-14 (`evals/recall.py`, fixtures in `tests/fixtures/recall_cases.csv`).
 
 **Question.** What does the check miss?
 
@@ -79,31 +55,25 @@ that vary in the public text but were never added. For that, count the accepted 
 `terms.csv` whose candidate wasn't covered by a glossary row when the term was proposed.
 That count is the share of the glossary that came late.
 
-**Results (2026-12-02).**
+**Results (2026-12-14).**
 
 | Test | Result |
 | --- | --- |
-| 52 invented sentences with the expected problems written next to them | All 43 planted problems found, 0 false alarms on the clean and edge lines |
-| 135 swaps of a word to avoid or a retired name into clean committed excerpts | 126 found (93%). Before the fix below, 125 |
+| 47 invented sentences with the expected problems written next to them | All 38 planted problems found, 0 false alarms on the clean and edge lines |
+| 87 swaps of a word to avoid or a retired name into clean committed excerpts | 87 found |
 
-- **Found and fixed.** An exception phrase such as "master the" matched inside "master they"
-  and hid the problem. Exceptions now match whole words (`spans_of` in `matching.py`,
-  `spansOf` in `viewer_check.js`, with a test).
-- **Found, not fixed.** The 9 misses are all lowercase terms with a hyphen: `fast-search`,
-  `seat-tier caps` and `auto top-up`. The check reads a lowercase hyphenated word as a code ID
-  ("sonar-pro"), so it skips them. For `auto top-up`, which is an avoided term, that is a real
-  gap, and the same rule lets a lowercase `enterprise-grade` through. The fix is to stop
-  skipping a hyphenated word that is itself the glossary term, only for avoided terms. It
-  changes `content check`, so it needs the full cache and a re-run of the findings.
+- **Known gap.** The check reads a lowercase word joined by a hyphen as a code ID, so it
+  skips it. A lowercase hyphenated word to avoid, such as "enterprise-grade", would get
+  through. Fernway's glossary has none in lowercase, so this run doesn't show it.
 - **Not measured.** The share of the glossary that came late. The invented sentences were
   written knowing the glossary, so they show the matching works, not what the glossary lacks.
 
 ## 3. Does the skill help a writer?
 
-Status: run on 2026-12-02 (`evals/writing_prompts.json`, answers in `evals/results/writing/`,
-scored by `evals/score_writing.py`).
+Status: not run yet on the Fernway glossary. The 20 briefs are in `evals/writing_prompts.json`,
+and `evals/score_writing.py` scores a set of answers.
 
-**Question.** Does text written with the pplx-content skill have fewer problems than text
+**Question.** Does text written with the skill have fewer problems than text
 written without it?
 
 **Method.**
@@ -112,7 +82,7 @@ written without it?
    settings label, a confirmation. Cover the glossary's use, avoid and retired terms.
 2. For each prompt, get one answer from a model with the skill and one without. Use a
    session that has no access to this repo, so the glossary can't leak in another way.
-3. Run `pplx-content/scripts/check_text.py` on every answer. Compare problems per answer
+3. Run `content-skill/scripts/check_text.py` on every answer. Compare problems per answer
    between the two sets.
 4. Second round: give each flagged answer back to the model with the script's output, and
    count how many problems it fixes without adding new ones.
@@ -127,29 +97,12 @@ text.
 shows the skill follows the glossary, not that the writing is better. Only step 5 speaks
 to quality, so report the two results side by side.
 
-**Results (2026-12-02).** Two Claude sessions answered the same 20 briefs. One read the skill's
-SKILL.md and references without running its script. The other had no access to the repo.
-
-| | Answers with a problem | Problems |
-| --- | --- | --- |
-| With the skill | 0 of 20 | 0 |
-| Without the skill | 4 of 20 | 4: `thread`, `Space`, `sidecar`, `robust` |
-
-- **Second round.** The four flagged answers went back with the script's messages. All four
-  came back clean with no new problem.
-- **Blind read.** Six pairs, order shuffled, read before looking at which was which. I picked the
-  skill's answer in four. The two I picked the other way were a shorter answer that used the
-  pattern string exactly, and a plainer one. One reader, six pairs.
-- **A miss inside the result.** In the second round the answer to brief 17 still says
-  "enterprise-grade", lowercase. The check doesn't flag it (see eval 2), so "clean" there is
-  the check's answer, not a clean answer.
-- **Limit.** Both sets came from one model, and the skill and the check share a glossary. The
-  briefs that contain a word to avoid (`enable`, `whitelist`, `Spaces`, `sidecar`,
-  `enterprise-grade`, `robust`) were the hard cases, and the skill's answers held on all of them.
+**Results.** Not run yet. Save each set of answers in `evals/results/writing/`.
 
 ## 4. How fast the check goes out of date
 
-Status: run on 2026-12-02 on the API docs pages only.
+Status: not run on Fernway, because its pages only change when someone edits
+`sample-site/`. `evals/drift.py` is kept for a real target.
 
 **Question.** How many problems appear or disappear when the same pages are fetched again
 later?
@@ -158,25 +111,9 @@ later?
 check on both versions with `--baseline`, and count problems gained and lost. This needs
 `FETCH_CONTACT` set and follows the fetch rules in AGENTS.md. Don't run it from CI.
 
-**Results (2026-12-02).** The Help Center, pricing and changelog pages couldn't be fetched
-again, because www.perplexity.ai challenges the crawler. The 212 API docs pages could. The
-first fetch was on 2026-11-25 and the second on 2026-12-02, so this is seven days, not weeks.
-Strings are compared by their hash.
-
-| | Count |
-| --- | --- |
-| Pages in both fetches | 210 (2 pages are new) |
-| Pages with any change | 12 (6%) |
-| Strings gone / new | 60 / 443, out of about 16,000 unique strings |
-| Problems lost / gained | 1 / 15 (9 of them `thread`, 4 `preset`) |
-
-- **Limit.** The lost count comes from the committed findings, which list string IDs, and the
-  gained count from running the check script on the new strings. Seven days on one section of
-  the site says little about the rest. Repeat it on the other pages once they can be fetched.
-
 ## Eval cases for the skill
 
-`evals/pplx-content.eval.json` holds 13 cases, each marked positive, negative or edge. The
+`evals/content-skill.eval.json` holds 13 cases, each marked positive, negative or edge. The
 nine `script` cases run the skill's check script on invented text, and `tests/test_evals.py`
 runs them on every build, so they hold the script to its expected problems. The four
 `writing` cases are prompts with what a good answer must do (pass the script, leave out a

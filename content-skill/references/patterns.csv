@@ -1,0 +1,8 @@
+pattern_id,message,shared_wording,how_to_use,question
+assistant-definition,One line says what Fernway Assistant does.,Fernway Assistant answers questions using your team's notes and files.,,"Should every page use the brand page's sentence, or does the API reference need to say it's an agent?"
+api-key-setup,"Before the first request, create an API key in the Developer Console.",Create an API key in the Developer Console.,,"Is the place called the Developer Console everywhere in the product, or does the API Dashboard still exist as its own page?"
+ask-workspace-admin,"When a feature is turned off, say who can turn it on and what to ask for.",Ask your workspace admin to turn on [feature].,,"Can members always see the feature's name when it's turned off, so they know what to ask for?"
+plans-that-include,Feature pages say which plans include the feature.,Available on all paid plans.,,Is each of these features on every paid plan? Name the plans only where some are left out.
+subscription-ends,"When a paid subscription ends, the workspace moves to the Free plan.","When your subscription ends, your workspace moves to the Free plan.",,Is the plan per workspace or per account? The pages say both.
+no-training,Pages about data say Fernway doesn't train AI models on it.,Fernway never uses your workspace's data to train AI models.,,"Is this commitment the same for every plan? If Enterprise has a contract term, link to it."
+file-too-large,An upload over the size limit says the limit and what to do.,This file is too large. Upload a file under 50 MB.,,Is 50 MB the limit on every plan and in every app?

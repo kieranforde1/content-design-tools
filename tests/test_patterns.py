@@ -262,10 +262,10 @@ def test_groups_that_only_differ_by_a_word_to_avoid_are_dropped(tmp_path: Path) 
 
 
 def test_plural_avoided_words_are_swapped_too() -> None:
-    swaps = patterns.avoided_words([{"term": "Space", "status": "deprecated",
-                                     "use_instead": "Project"}])
-    assert patterns.swap_avoided(("open", "your", "spaces"), swaps) == (
-        "open", "your", "projects",
+    swaps = patterns.avoided_words([{"term": "Folder", "status": "deprecated",
+                                     "use_instead": "Collection"}])
+    assert patterns.swap_avoided(("open", "your", "folders"), swaps) == (
+        "open", "your", "collections",
     )
 
 
