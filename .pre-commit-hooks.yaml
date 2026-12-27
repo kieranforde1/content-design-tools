@@ -12,4 +12,4 @@
   name: Check copy against the content-skill glossary
   entry: content-skill/scripts/check_text.py
   language: script
-  types_or: [markdown, json, text]
+  types_or: [markdown, json, plain-text]
