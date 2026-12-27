@@ -22,7 +22,7 @@ checked at all, for the rare line that has to quote a word as it is.
 The rules are the check's own (src/content/matching.py in the tools repo), pasted in below
 by `content skill`, so a word the check passes, this script passes too:
 - Words to avoid count in any case. Retired (deprecated) names count when capitalized,
-  because a lowercase "space" is the general word, not the old product name.
+  because a lowercase "folder" is the general word, not the old product name.
 - Terms to use are flagged when their capitals, spaces or hyphens differ from the
   glossary. All-lowercase uses are left alone: they may be the general word ("a
   project"), which only a person can tell. ALL CAPS is styling, so it's left alone too.
@@ -157,7 +157,7 @@ def title_case(text: str) -> str:
 
 
 def skips_lowercase(status: str, term: str, form: str) -> bool:
-    """A retired name is a name, so a lowercase "space" is the general word, not the old
+    """A retired name is a name, so a lowercase "folder" is the general word, not the old
     product. Words to avoid count in any case."""
     return status == "deprecated" and form == form.lower() and term != term.lower()
 

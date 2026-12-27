@@ -121,7 +121,7 @@ def title_case(text: str) -> str:
 
 
 def skips_lowercase(status: str, term: str, form: str) -> bool:
-    """A retired name is a name, so a lowercase "space" is the general word, not the old
+    """A retired name is a name, so a lowercase "folder" is the general word, not the old
     product. Words to avoid count in any case."""
     return status == "deprecated" and form == form.lower() and term != term.lower()
 
